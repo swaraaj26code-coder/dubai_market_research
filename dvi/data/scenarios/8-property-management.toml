@@ -1,0 +1,146 @@
+# Looks after rented homes for owners who live abroad, for one flat yearly fee.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Property management for owners who live abroad"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 416.67, unit = "AED incl. VAT", basis = "evidence", claim = "C-43", note = "5,000 a year divided by 12, treated as including VAT" }
+variable_cost = { value = 150, unit = "AED", basis = "illustrative" }
+churn = { value = 0.015, unit = "share", basis = "illustrative" }
+cac = { value = 600, unit = "AED", basis = "illustrative" }
+volume = { value = 10, unit = "count", basis = "illustrative" }
+ramp_months = { value = 8, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 900, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 2500, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 500, unit = "AED", basis = "illustrative" }
+gratuity = { value = 900, unit = "AED", basis = "illustrative" }
+technology = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2500, unit = "AED", basis = "illustrative" }
+insurance = { value = 800, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 1000, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 2000, unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 25000, unit = "AED", basis = "illustrative" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 20000, unit = "AED", basis = "illustrative" }
+equipment = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 12, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.6, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 329.17, unit = "AED incl. VAT", basis = "evidence", claim = "C-43", note = "3,950 a year divided by 12, treated as including VAT" }
+variable_cost = { value = 160, unit = "AED", basis = "illustrative" }
+churn = { value = 0.025, unit = "share", basis = "illustrative" }
+cac = { value = 900, unit = "AED", basis = "illustrative" }
+volume = { value = 6, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 583.33, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 170, unit = "AED", basis = "illustrative" }
+churn = { value = 0.01, unit = "share", basis = "illustrative" }
+cac = { value = 450, unit = "AED", basis = "illustrative" }
+volume = { value = 16, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 1800, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 45
+differentiation = 35
+
+[[risks]]
+category = "regulatory"
+description = "The regulator may ask for a deposit, an office or qualifications that this plan does not include"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Read the conditions first, or work under a licensed agency"
+owner = "Founder"
+residual = "Rules can change"
+warning_sign = "The regulator asks for more than the planned set-up money"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "competition"
+description = "Agencies already serve these owners and earn more from sales than from management (C-49)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work with brokers who do not want to manage homes, and share the fee"
+owner = "Founder"
+residual = "Price pressure stays"
+warning_sign = "Owners name an offer below AED 3,000 a year"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "cash_flow"
+description = "Money goes out for years before enough homes are managed"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Charge half a year in advance"
+owner = "Founder"
+residual = "The need stays above AED 500,000 in the base case"
+warning_sign = "Fewer than six new homes a month"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Owners abroad are hard to reach"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Go through brokers and communities of owners in one country"
+owner = "Founder"
+residual = "Referral fees cut the margin"
+warning_sign = "Cost per home above AED 900"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "One bad repair or an unpaid rent damages trust"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Send photos and the original bill for every repair"
+owner = "Founder"
+residual = "Some disputes remain"
+warning_sign = "An owner asks for a refund"
+critical = false
+stress = "S-5"
+
+[[risks]]
+category = "market"
+description = "Falling rents push owners to sell or to live in the home themselves (C-45)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Offer help with the sale through a partner"
+owner = "Founder"
+residual = "Some homes leave every year"
+warning_sign = "More than two homes in a hundred leave in a month"
+critical = false
+stress = "S-4"
+
+[[risks]]
+category = "execution"
+description = "The founder must handle tenants, owners and workers in several time zones"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Hire a property manager with local experience first"
+owner = "Founder"
+residual = "Dependence on that person"
+warning_sign = "Owners wait more than a day for an answer"
+critical = true
+stress = "S-1"

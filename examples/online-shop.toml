@@ -1,0 +1,87 @@
+# Reference case R-1 as a full idea. Every number is invented for testing and says nothing about a real market.
+# Copy this file, replace the numbers with your own, and change "basis" to say where each one comes from:
+#   evidence (needs a claim ID), founder_input, or illustrative.
+name = "Example online shop (invented numbers)"
+model = "orders"          # orders, subscription or marketplace
+start = "2027-01"
+# licensable = true       # add only when confirmed from an official source
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+# capital_aed = 150000    # leave out to test three illustrative amounts
+
+[inputs.base]
+price               = { value = 210,  unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost           = { value = 90,   unit = "AED",    basis = "illustrative" }
+delivery_cost       = { value = 18,   unit = "AED",    basis = "illustrative" }
+return_rate         = { value = 0.05, unit = "share",  basis = "illustrative" }
+recovered_share     = { value = 0.6,  unit = "share",  basis = "illustrative" }
+payment_fee_rate    = { value = 0.025, unit = "share", basis = "illustrative" }
+payment_fee_fixed   = { value = 1,    unit = "AED",    basis = "illustrative" }
+packaging           = { value = 4,    unit = "AED",    basis = "illustrative" }
+cac                 = { value = 120,  unit = "AED",    basis = "illustrative" }
+orders_per_customer = { value = 1.8,  unit = "count",  basis = "illustrative" }
+volume              = { value = 1500, unit = "count",  basis = "illustrative", note = "orders a month once ramped up" }
+inventory_months    = { value = 1,    unit = "months", basis = "illustrative" }
+ramp_months         = { value = 6,    unit = "months", basis = "illustrative" }
+growth_per_year     = { value = 0,    unit = "share",  basis = "illustrative" }
+reachable_volume    = { value = 1500, unit = "count",  basis = "illustrative" }
+
+# Fixed costs per month, AED 35,000 in total
+office_warehouse    = { value = 5000,  unit = "AED", basis = "illustrative" }
+staff               = { value = 10000, unit = "AED", basis = "illustrative" }
+founder_pay         = { value = 10000, unit = "AED", basis = "illustrative" }
+health_insurance    = { value = 500,   unit = "AED", basis = "illustrative" }
+gratuity            = { value = 800,   unit = "AED", basis = "illustrative" }
+technology          = { value = 1500,  unit = "AED", basis = "illustrative" }
+fixed_marketing     = { value = 3000,  unit = "AED", basis = "illustrative" }
+insurance           = { value = 500,   unit = "AED", basis = "illustrative" }
+accounting_audit    = { value = 1500,  unit = "AED", basis = "illustrative" }
+e_invoicing         = { value = 0,     unit = "AED", basis = "illustrative", note = "sells only to consumers, which is outside the mandate" }
+licence_renewal     = { value = 2200,  unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+fixed_cost_per_doubling    = { value = 0.5,  unit = "share", basis = "illustrative" }
+
+# Paid once, before the first month
+licence_setup       = { value = 30000, unit = "AED", basis = "illustrative" }
+visas_setup         = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup         = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment           = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36,  unit = "months", basis = "illustrative" }
+contingency_rate    = { value = 0.15,  unit = "share",  basis = "illustrative" }
+receivable_months   = { value = 0,     unit = "months", basis = "illustrative" }
+vat_share_of_costs  = { value = 0.6,   unit = "share",  basis = "illustrative" }
+weeks_to_licence    = { value = 6,     unit = "count",  basis = "illustrative" }
+
+[inputs.conservative]
+volume              = { value = 900,  unit = "count", basis = "illustrative" }
+price               = { value = 200,  unit = "AED incl. VAT", basis = "illustrative" }
+cac                 = { value = 150,  unit = "AED",   basis = "illustrative" }
+orders_per_customer = { value = 1.4,  unit = "count", basis = "illustrative" }
+unit_cost           = { value = 95,   unit = "AED",   basis = "illustrative" }
+ramp_months         = { value = 9,    unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+volume              = { value = 2200, unit = "count", basis = "illustrative" }
+price               = { value = 220,  unit = "AED incl. VAT", basis = "illustrative" }
+cac                 = { value = 90,   unit = "AED",   basis = "illustrative" }
+orders_per_customer = { value = 2.2,  unit = "count", basis = "illustrative" }
+unit_cost           = { value = 85,   unit = "AED",   basis = "illustrative" }
+ramp_months         = { value = 4,    unit = "months", basis = "illustrative" }
+
+[ratings]   # 0 to 100, your own judgement
+unmet_demand = 30
+differentiation = 20
+execution = 60
+
+[[risks]]
+category = "customer_acquisition"
+description = "Advertising costs rise as competitors bid for the same customers"
+likelihood_basis = "judgement"
+mitigation = "Stop paid adverts above a set cost per customer"
+owner = "Founder"
+residual = "Slower growth"
+warning_sign = "Cost per new customer up two months in a row"
+critical = true
+stress = "S-2"

@@ -1,0 +1,152 @@
+# Sells and installs home chargers for electric cars at one price, with the permit included.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Home chargers for electric cars"
+model = "orders"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 4500, unit = "AED incl. VAT", basis = "illustrative", note = "inside the published range of AED 2,500 to AED 7,000 (C-70)" }
+unit_cost = { value = 2900, unit = "AED", basis = "illustrative" }
+delivery_cost = { value = 80, unit = "AED", basis = "illustrative" }
+return_rate = { value = 0.02, unit = "share", basis = "illustrative" }
+recovered_share = { value = 0.5, unit = "share", basis = "illustrative" }
+payment_fee_rate = { value = 0.029, unit = "share", basis = "evidence", claim = "C-20", note = "2.9% as a share" }
+payment_fee_fixed = { value = 1, unit = "AED", basis = "evidence", claim = "C-20", note = "the fixed part of the same fee" }
+packaging = { value = 150, unit = "AED", basis = "illustrative" }
+cac = { value = 300, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.05, unit = "count", basis = "illustrative" }
+volume = { value = 25, unit = "count", basis = "illustrative" }
+inventory_months = { value = 1, unit = "months", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.15, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 60, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 2500, unit = "AED", basis = "illustrative" }
+staff = { value = 10000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 400, unit = "AED", basis = "illustrative" }
+gratuity = { value = 700, unit = "AED", basis = "illustrative" }
+technology = { value = 600, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2500, unit = "AED", basis = "illustrative" }
+insurance = { value = 1000, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 0, unit = "AED", basis = "illustrative", note = "sells only to consumers, who need no electronic invoice (C-03)" }
+licence_renewal = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 20000, unit = "AED", basis = "illustrative" }
+visas_setup = { value = 12000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 12000, unit = "AED", basis = "illustrative" }
+equipment = { value = 30000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 8, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.6, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 2500, unit = "AED incl. VAT", basis = "evidence", claim = "C-70" }
+unit_cost = { value = 1700, unit = "AED", basis = "illustrative" }
+cac = { value = 450, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1, unit = "count", basis = "illustrative" }
+volume = { value = 14, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 6000, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 3600, unit = "AED", basis = "illustrative" }
+cac = { value = 200, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.1, unit = "count", basis = "illustrative" }
+volume = { value = 45, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 110, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 40
+differentiation = 25
+
+[[risks]]
+category = "market"
+description = "Too few installations a month to pay for a team"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work without a team, as a partner of a contractor"
+owner = "Founder"
+residual = "Income stays small"
+warning_sign = "Fewer than 25 installations a month after nine months"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "supplier"
+description = "Prices of chargers and cable rise while customers compare offers"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Agree fixed prices with one supplier for six months"
+owner = "Founder"
+residual = "Imported goods stay exposed"
+warning_sign = "The supplier announces a new price list"
+critical = true
+stress = "S-5"
+
+[[risks]]
+category = "competition"
+description = "Approved contractors sell directly at the same price (C-70)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work for them instead of against them"
+owner = "Founder"
+residual = "No protection from rivals"
+warning_sign = "Offers below AED 3,000"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "regulatory"
+description = "The electricity authority approves only its own list of electricians"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Use an approved partner from the first day"
+owner = "Founder"
+residual = "The partner holds the power"
+warning_sign = "A permit is refused"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Each owner buys once"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Get customers from car dealers"
+owner = "Founder"
+residual = "Dealers ask for a share"
+warning_sign = "Cost per customer above AED 450"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "A faulty installation can cause a fire"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Test every installation and carry liability insurance"
+owner = "Founder"
+residual = "Responsibility for years"
+warning_sign = "A charger trips twice in a month"
+critical = true
+
+[[risks]]
+category = "cash_flow"
+description = "Stock and tools are paid before the first sale"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Order chargers only after the customer pays"
+owner = "Founder"
+residual = "Set-up money is lost if the plan fails"
+warning_sign = "Cash below four months of costs"
+critical = false
+stress = "S-3"

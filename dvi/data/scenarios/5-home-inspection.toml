@@ -1,0 +1,152 @@
+# Checks new homes before the owner takes the keys, and records the state of rented homes when tenants move.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Home inspections at handover and when tenants move"
+model = "orders"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 1575, unit = "AED incl. VAT", basis = "evidence", claim = "C-37", note = "Inside Realty's lowest price of 1,500 plus 5% VAT. Larger homes cost more, move-out reports less" }
+unit_cost = { value = 450, unit = "AED", basis = "illustrative" }
+delivery_cost = { value = 60, unit = "AED", basis = "illustrative" }
+return_rate = { value = 0.03, unit = "share", basis = "illustrative" }
+recovered_share = { value = 0, unit = "share", basis = "illustrative" }
+payment_fee_rate = { value = 0.029, unit = "share", basis = "evidence", claim = "C-20", note = "2.9% as a share" }
+payment_fee_fixed = { value = 1, unit = "AED", basis = "evidence", claim = "C-20", note = "the fixed part of the same fee" }
+packaging = { value = 15, unit = "AED", basis = "illustrative" }
+cac = { value = 300, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.2, unit = "count", basis = "illustrative" }
+volume = { value = 60, unit = "count", basis = "illustrative" }
+inventory_months = { value = 0, unit = "months", basis = "illustrative" }
+ramp_months = { value = 8, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 120, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 2000, unit = "AED", basis = "illustrative" }
+staff = { value = 7000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 400, unit = "AED", basis = "illustrative" }
+gratuity = { value = 500, unit = "AED", basis = "illustrative" }
+technology = { value = 1200, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 3000, unit = "AED", basis = "illustrative" }
+insurance = { value = 1500, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 20000, unit = "AED", basis = "illustrative" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment = { value = 25000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 8, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.6, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 840, unit = "AED incl. VAT", basis = "evidence", claim = "C-38", note = "the lowest price in the guide, 800, plus 5% VAT" }
+unit_cost = { value = 420, unit = "AED", basis = "illustrative" }
+cac = { value = 450, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1, unit = "count", basis = "illustrative" }
+volume = { value = 35, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 2100, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 550, unit = "AED", basis = "illustrative" }
+cac = { value = 200, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.5, unit = "count", basis = "illustrative" }
+volume = { value = 100, unit = "count", basis = "illustrative" }
+ramp_months = { value = 5, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 180, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 50
+differentiation = 35
+
+[[risks]]
+category = "competition"
+description = "Many small firms inspect homes, and prices start near AED 800 (C-38)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell through letting agents and landlords, not only through adverts"
+owner = "Founder"
+residual = "Price pressure stays"
+warning_sign = "The average price falls below AED 1,000"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "market"
+description = "Homes are finished later or in smaller numbers than announced (C-35)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Sell move-in and move-out reports all year"
+owner = "Founder"
+residual = "Quiet months remain"
+warning_sign = "Fewer handover notices two months in a row"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Buyers need this once, so each customer must be won anew"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work for referrals from owners' groups and letting agents"
+owner = "Founder"
+residual = "Adverts stay the main cost"
+warning_sign = "Cost per customer above AED 400"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "regulatory"
+description = "Inspecting homes may need an engineering approval"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Confirm the licence activity before paying for anything"
+owner = "Founder"
+residual = "Some reports may need a licensed engineer's signature"
+warning_sign = "The licensing authority asks for an engineer's certificate"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "operational"
+description = "A missed fault leads to a complaint or a claim"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Use one checklist, photos of every item and liability insurance"
+owner = "Founder"
+residual = "Some faults stay hidden behind walls"
+warning_sign = "More than one complaint in fifty inspections"
+critical = false
+
+[[risks]]
+category = "cash_flow"
+description = "Equipment and licence are paid before the first inspection"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Rent the thermal camera for the first two months"
+owner = "Founder"
+residual = "Set-up money is lost if the test fails"
+warning_sign = "Cash below four months of costs"
+critical = false
+stress = "S-3"
+
+[[risks]]
+category = "execution"
+description = "The founder must sell and also judge building work"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Let a freelance engineer inspect while you sell"
+owner = "Founder"
+residual = "Dependence on one engineer"
+warning_sign = "Reports take longer than two days"
+critical = true
+stress = "S-1"

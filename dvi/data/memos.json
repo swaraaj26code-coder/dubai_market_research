@@ -1,0 +1,1213 @@
+{
+ "1-e-invoicing": {
+  "customer_type": "Businesses",
+  "thesis": "A legal deadline forces small companies to change how they invoice by 1 July 2027 (C-01). That gives a new bookkeeping firm a reason to call, and a monthly contract keeps the customer after the deadline.",
+  "why_dubai": "The Dubai Chamber of Commerce had 292,486 active member companies (C-28), and small and medium companies are about 95% of all companies in the UAE (C-14).",
+  "why_now": "The dates are fixed by law: appoint a provider by 31 March 2027 and start by 1 July 2027 (C-01).",
+  "why_pay": "Missing the deadline costs up to AED 50,000 in twelve months (C-02). Bookkeeping is bought today at AED 550 to AED 1,000 a month (C-15, C-16).",
+  "gap": "Software and accredited providers are plentiful. What small companies lack is someone who sets it up, cleans their records and keeps them in order.",
+  "problem": "Owners of small companies must appoint a provider by 31 March 2027 and start by 1 July 2027 (C-01). Missing it costs up to AED 50,000 in twelve months (C-02).",
+  "segment": "Dubai companies with revenue below AED 50 million that sell to other businesses and have no accountant on staff.",
+  "competitors": [
+   {
+    "name": "Accredited e-invoicing providers",
+    "note": "The ministry lists 93 (C-34). They sell the connection, not the bookkeeping."
+   },
+   {
+    "name": "Accounting software",
+    "note": "Tally's example shows no extra charge for the provider (C-19), so the technical part is close to free."
+   },
+   {
+    "name": "Bookkeeping firms",
+    "note": "Meydan charges AED 1,000 a month (C-15) and BesTax starts at AED 550 (C-16). Prices reach AED 5,000 (C-18)."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "93 accredited providers (C-34), and bookkeeping starts at AED 550 a month (C-16)."
+  },
+  "revenue_model": "A monthly fee per customer. The base case uses AED 1,000, Meydan's published price (C-15). A one-off set-up fee is possible, since BesTax charges AED 1,000 (C-17), but it is left out of the forecast.",
+  "demand": "The need is written into law, which is stronger than a survey. Nobody has yet been asked to pay for this service, so willingness to pay is untested.",
+  "advantage": "None yet. The deadline helps every competitor equally. An advantage would have to come from serving one trade better than general firms do.",
+  "scalability": "Moderate. Each doubling of customers needs more bookkeepers, so costs grow with sales.",
+  "defensibility": "Weak at the start. Customers rarely change bookkeepers once their records are in order, which protects existing income but not new sales.",
+  "regulation": "Tax advice may need its own approval, and no official text on this was read. The licence activity must be confirmed first.",
+  "exit": "No evidence was collected on sales of bookkeeping firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Prospects ask only for software and will not pay for monthly bookkeeping.",
+   "Average prices settle near the AED 550 starting price instead of AED 1,000. The cautious case shows this never pays back.",
+   "The licensing authority requires a registered tax agent for the planned work."
+  ],
+  "questions": [
+   "What do 15 small companies pay for bookkeeping today, and who does it?",
+   "How many customers can one bookkeeper serve at this price?",
+   "Which licence activity covers bookkeeping and e-invoicing set-up?",
+   "What does it really cost to win one paying customer?"
+  ],
+  "next_steps": [
+   "Confirm the critical claims in this app against their sources.",
+   "Ask the licensing authority which activity and approvals are needed.",
+   "Interview 15 target companies, after checking the Dubai survey rules.",
+   "Offer a paid set-up to five companies through a licensed partner before spending on a licence."
+  ],
+  "test": {
+   "do": "Offer ten small companies a clean-up of their records and invoices for AED 1,500.",
+   "pass": "Four pay, and two of them ask for monthly bookkeeping."
+  },
+  "market": {
+   "growth": "C-29",
+   "tam": {
+    "factors": [
+     "C-28",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Every active Dubai Chamber member buying one basic plan. A ceiling, not a forecast."
+   },
+   "sam": {
+    "factors": [
+     "C-28",
+     "C-14",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Only small and medium members. Applies the UAE-wide share to Dubai, which is an assumption."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The customers this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "2-pet-shop": {
+  "customer_type": "Consumers",
+  "thesis": "Pet owners buy the same food every month, and one research firm puts pet food in the UAE at USD 237 million a year (C-31). Repeat orders could pay for the cost of winning a customer.",
+  "why_dubai": "Dubai had 858,000 households (C-30). No figure was found for how many keep a cat or a dog.",
+  "why_now": "Nothing speaks for this moment in particular. The market is expected to grow 7.22% a year (C-32), and existing shops share that growth.",
+  "why_pay": "Owners already pay existing shops. No reason was found why they would move to a new one.",
+  "gap": "None was found. Known brands are already sold online by large shops with their own delivery.",
+  "problem": "Pet owners want heavy, repeat purchases delivered without thinking about it. Existing shops already do this.",
+  "segment": "Dubai households with cats or dogs that buy premium food online.",
+  "competitors": [
+   {
+    "name": "The Petshop",
+    "note": "A research firm names it among the main companies. No sales figure could be used."
+   },
+   {
+    "name": "General online marketplaces",
+    "note": "They carry the same brands. No figures were collected."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "Established shops already sell the same brands online."
+  },
+  "revenue_model": "Margin on goods sold. The average basket of AED 300 and the AED 200 cost of goods are illustrations. Delivery costs AED 22 (C-21) and card fees 2.9% plus AED 1 (C-20).",
+  "demand": "People buy pet food in large amounts (C-31). That shows a market exists, not that buyers would switch to a new shop.",
+  "advantage": "None found. A new shop pays more for stock and delivery than a large one.",
+  "scalability": "Good in principle, since the same website serves more orders, but stock and delivery costs grow with every sale.",
+  "defensibility": "Very weak. The products, brands and delivery companies are the same for everyone.",
+  "regulation": "Imported pet food needs product approval. The official text was not found, so this is open.",
+  "exit": "No evidence was collected on sales of pet shops in the UAE, so no exit value is included.",
+  "breakers": [
+   "Break-even needs more orders than the plan says it can reach.",
+   "The margin on known brands does not cover delivery and adverts.",
+   "Product approval for imports takes longer than the cash lasts."
+  ],
+  "questions": [
+   "What wholesale price would two distributors offer a new shop?",
+   "Which products do large shops not carry?",
+   "Which approval does imported pet food need, and how long does it take?"
+  ],
+  "next_steps": [
+   "Do not invest in this version.",
+   "Ask two distributors for written price lists. Reopen the case only if the cost of goods falls well below two thirds of the price."
+  ],
+  "test": {
+   "do": "Ask two distributors for written wholesale prices on twenty products.",
+   "pass": "The cost of goods falls well below two thirds of the price."
+  },
+  "market": {
+   "growth": "C-32",
+   "tam": {
+    "factors": [
+     "C-31"
+    ],
+    "says": "All pet food sold in the UAE, by one research firm's estimate. Another firm puts all pet care, food included, at USD 285 million (C-111)."
+   },
+   "sam": {
+    "missing": "No reliable figure was found for Dubai's share or for the online share of pet food."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The orders this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "3-home-maintenance": {
+  "customer_type": "Consumers",
+  "thesis": "Every home in Dubai needs its air conditioning serviced, and yearly contracts give steady income. Home services booked outside India through one large app grew 66% in a year (C-80).",
+  "why_dubai": "Dubai had 858,000 households, 7.9% more than a year before (C-30), and homes are cooled for most of the year.",
+  "why_now": "Over 60,000 more homes are expected in 2027 (C-35). Each will need its first contract when the builder's guarantee ends.",
+  "why_pay": "A contract promises a visit in summer, when technicians are hardest to book. Prices of about AED 3,000 a year are published today (C-75).",
+  "gap": "Unproven. Many firms offer contracts, and no evidence was found that customers are unhappy with them.",
+  "problem": "Air conditioning fails in summer, when technicians are hardest to book. A contract promises a visit.",
+  "segment": "Villa owners and long-term tenants who pay for their own repairs.",
+  "competitors": [
+   {
+    "name": "Contract providers",
+    "note": "A yearly contract costs about AED 3,000–4,000 for a home with 1 bedroom (C-75) and starts at about AED 2,000 for a studio (C-76)."
+   },
+   {
+    "name": "Urban Company",
+    "note": "Sells single visits, from AED 99 to clean a filter (C-77). Its bookings outside India grew 66% in a year (C-80)."
+   },
+   {
+    "name": "Justlife",
+    "note": "Says it has passed 10 million bookings (C-33)."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "Single visits cost as little as AED 99 (C-77), and two large apps sell them (C-80, C-33)."
+  },
+  "revenue_model": "A yearly contract, counted per month. The base case uses AED 3,000 a year (C-75). Extra repairs are left out.",
+  "demand": "Bookings through a large app are growing fast (C-80). No figure was found for how many homes hold a yearly contract.",
+  "advantage": "Possibly density: serving a few villa communities cuts travel time. This is untested.",
+  "scalability": "Weak. More contracts need more technicians and vehicles.",
+  "defensibility": "Weak. Customers can change provider at each renewal.",
+  "regulation": "A mainland licence and municipal approval may be needed. No official text was read.",
+  "exit": "No evidence was collected on sales of maintenance firms, so no exit value is included.",
+  "breakers": [
+   "Hundreds of contracts are needed before the monthly result turns positive.",
+   "Customers buy single visits from AED 99 instead of a contract (C-77).",
+   "Summer call-outs cost more than the contract price covers."
+  ],
+  "questions": [
+   "What does one visit really cost, including travel and parts?",
+   "How many homes in one villa community already have a contract, and at what price?",
+   "Which licence and approvals are needed?"
+  ],
+  "next_steps": [
+   "Do not hire technicians yet.",
+   "Get written quotes per visit from two subcontractors.",
+   "Offer the contract to one villa community before buying a van."
+  ],
+  "test": {
+   "do": "Offer a yearly contract to 60 homes in one villa community, with the work done by a subcontractor.",
+   "pass": "Six homes pay for a year in advance."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No figure was found for the whole market. One app's bookings outside India grew 66% (C-80), which is not the market.",
+   "tam": {
+    "factors": [
+     "C-30",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Every Dubai household holding one contract. A ceiling, not a forecast, because many tenants do not pay for repairs."
+   },
+   "sam": {
+    "missing": "No figure was found for the number of homes that pay for their own maintenance."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The contracts this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "4-services-marketplace": {
+  "customer_type": "Consumers",
+  "thesis": "Bookings of home services through apps are growing fast (C-80), and a marketplace keeps a share of each one without employing the workers.",
+  "why_dubai": "Dubai had 858,000 households (C-30), many of them without a car full of tools or family nearby to help.",
+  "why_now": "Bookings outside India through the leading app grew 66% in a year (C-80). That growth goes to companies that are already here.",
+  "why_pay": "Customers pay today (C-80). They would need a reason to leave an app that works.",
+  "gap": "None was found. Large apps already cover cleaning, repairs and beauty.",
+  "problem": "Households want a trusted worker at a fixed price. Two large apps already solve this.",
+  "segment": "Dubai households that book cleaning and small repairs by phone.",
+  "competitors": [
+   {
+    "name": "Urban Company",
+    "note": "Bookings outside India grew 66% in a year to ₹267 crore a quarter (C-80). The report does not give the UAE alone. It kept ₹75 crore of that (C-81)."
+   },
+   {
+    "name": "Justlife",
+    "note": "Says it has passed 10 million bookings (C-33)."
+   }
+  ],
+  "intensity": {
+   "level": "Very high",
+   "why": "Two large apps lead (C-80, C-33), and the bigger one earns only 2.0% of bookings (C-82)."
+  },
+  "revenue_model": "A commission on each booking. The base case uses 28%, worked out from Urban Company's figures (C-81).",
+  "demand": "Customers pay and spend more each year (C-80). They already have somewhere to go. The figures come from a newspaper report of the company's results.",
+  "advantage": "None found.",
+  "scalability": "High once both sides are in place, since software serves more bookings at little cost.",
+  "defensibility": "Strong for the leaders and weak for a newcomer. Customers and workers go where the other side already is.",
+  "regulation": "Rules on worker status and home service permits were not read.",
+  "exit": "A large company could buy a successful app, but no evidence on sale values was collected, so none is included.",
+  "breakers": [
+   "The base case has still not returned its money after five years.",
+   "The market leader earns only 2.0% of bookings (C-82), so scale alone does not bring profit.",
+   "A rival can outspend this plan many times over."
+  ],
+  "questions": [
+   "Is there one service or area that the large apps serve badly?",
+   "What does it cost to win a customer and a worker?",
+   "What permits do home workers need?"
+  ],
+  "next_steps": [
+   "Do not invest in this version.",
+   "Look for one service that large apps refuse or do badly before spending more time on this."
+  ],
+  "test": {
+   "do": "Ask 40 households which home service the large apps refuse or do badly.",
+   "pass": "At least ten name the same service and would pay for it."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No figure was found for the whole market. One app's bookings outside India grew 66% (C-80), which is not the market.",
+   "tam": {
+    "missing": "No reliable figure was found for spending on home services in Dubai."
+   },
+   "sam": {
+    "missing": "This cannot be worked out without a total market figure."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The commission on the bookings this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "5-home-inspection": {
+  "customer_type": "Consumers",
+  "thesis": "About 55,600 homes should be finished in Dubai this year (C-35). Buyers already pay firms to find faults before they take the keys, and the published prices leave a good margin on each visit (C-37, C-38).",
+  "why_dubai": "Dubai is finishing the most homes since 2008 (C-35), and 82.9% of the homes due this year were already sold (C-36). More than four in ten property investors live elsewhere (C-40), so they cannot check the home themselves.",
+  "why_now": "Over 60,000 more homes are expected in 2027 (C-35). New rental contracts also rose 48.6% in one quarter, partly the usual summer moving season (C-44), so more rented homes change hands.",
+  "why_pay": "A fault is easier to get fixed before the keys change hands than after. The fee is small next to the price of a home.",
+  "gap": "Inspections before handover are well served. Few firms were found that sell a neutral, dated report when tenants move, although 2,350 rental disputes were settled in nine months (C-46).",
+  "problem": "Buyers have little time to find faults before they take the keys. Tenants and landlords argue later about who caused damage.",
+  "segment": "Buyers of new flats who live abroad, then landlords and letting agents with several homes.",
+  "competitors": [
+   {
+    "name": "Inside Realty",
+    "note": "Charges from AED 1,500 for a new studio (C-37)."
+   },
+   {
+    "name": "Other inspection firms",
+    "note": "A property guide puts prices at AED 800–2,500 for an apartment and AED 2,000–6,000 or more for a villa (C-38)."
+   },
+   {
+    "name": "The buyer or a friend",
+    "note": "Free, and probably the most common choice. No figure was found."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "Published prices differ widely (C-38), which points to many small firms and low barriers."
+  },
+  "revenue_model": "A fixed price per inspection. The base case uses the lowest price of one established firm with VAT added (C-37). Move-in and move-out reports would cost less.",
+  "demand": "Several firms publish prices for this service (C-37, C-38), so people already pay for it. How many buyers pay is not known.",
+  "advantage": "None yet. A library of typical faults by building and developer could become one after several hundred inspections.",
+  "scalability": "Moderate. Each inspector can visit only so many homes a day.",
+  "defensibility": "Weak. Anyone with an engineer and a camera can start.",
+  "regulation": "The licence activity for inspecting homes was not confirmed. An engineering approval may be needed.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "The average price falls towards AED 800 (C-38). The cautious case at that price never pays back.",
+   "Handovers slip into later years, and the busy season does not come (C-35).",
+   "Buyers ask a friend instead of paying."
+  ],
+  "questions": [
+   "What share of buyers in one new building pays for an inspection?",
+   "Would letting agents buy move-in reports in bulk, and at what price?",
+   "Which licence and which engineering approval are needed?",
+   "How many inspections can one person finish in a day, report included?"
+  ],
+  "next_steps": [
+   "Ask the licensing authority which activity and approvals are needed.",
+   "Offer 20 buyers with a handover in the next eight weeks an inspection at the normal price.",
+   "Use a freelance engineer for the first 20 jobs before hiring anyone."
+  ],
+  "test": {
+   "do": "Offer 20 buyers with a handover in the next eight weeks an inspection at the normal price.",
+   "pass": "At least five pay in advance."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No growth figure for inspections was found. Finished homes should rise from about 55,600 this year to over 60,000 in 2027 (C-35).",
+   "tam": {
+    "factors": [
+     "C-35",
+     "net_revenue"
+    ],
+    "says": "Every home finished this year buying one inspection. A ceiling, not a forecast."
+   },
+   "sam": {
+    "factors": [
+     "C-35",
+     "C-36",
+     "net_revenue"
+    ],
+    "says": "Only homes that are already sold. Uses the sold share of homes due in 2026, which is an assumption."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "6-aml-service": {
+  "customer_type": "Businesses",
+  "thesis": "Small brokerages must follow the same money-laundering rules as large ones (C-53), and inspectors now fine them: 495 breaches and AED 18.5 million in one half-year (C-52). The published service prices are made for bigger firms (C-54).",
+  "why_dubai": "Dubai has 9,785 registered brokerage offices (C-49) and 32,294 brokers (C-50). A typical office has about three brokers and nobody for compliance.",
+  "why_now": "Inspections have become strict. All sectors together had 1,063 breaches and over AED 42 million in fines in one half-year (C-51).",
+  "why_pay": "AED 18.5 million for 495 breaches (C-52) is about AED 37,000 each, roughly three years of fees at the planned price. That is reasoning, not proof that offices will pay.",
+  "gap": "Outsourced services cost AED 60,000–180,000 a year for mid-sized firms (C-54). No fixed price was found for an office with three brokers.",
+  "problem": "Small offices must keep written procedures, check customers, report suspicious deals and train staff (C-53). Often nobody in the team knows how.",
+  "segment": "Property brokerages in Dubai with two to ten brokers. Gold dealers and company service providers can follow.",
+  "competitors": [
+   {
+    "name": "ADZ and similar compliance firms",
+    "note": "ADZ puts outsourcing at AED 60,000–180,000 a year for a mid-sized firm (C-54)."
+   },
+   {
+    "name": "Law and accounting firms",
+    "note": "They write the procedures once. No prices were collected."
+   },
+   {
+    "name": "Screening software",
+    "note": "Free open-source tools exist, so this service must sell work and responsibility, not software."
+   }
+  ],
+  "intensity": {
+   "level": "Medium",
+   "why": "Several advisers serve larger firms (C-54), but no plan for small offices was found."
+  },
+  "revenue_model": "A monthly fee per office. The base case uses about a fifth of the lowest outsourced price for mid-sized firms (C-54). It has not been tested.",
+  "demand": "The duty and the fines are official (C-52, C-53). No small broker has been asked yet whether it would pay a monthly fee.",
+  "advantage": "One routine for one type of customer: the same files, checks and training for every small broker.",
+  "scalability": "Good. One set of procedures serves many offices, but a person still checks each file.",
+  "defensibility": "Moderate. Offices rarely change a provider that holds their files, but rivals can copy the offer.",
+  "regulation": "The rules ask for an independent compliance officer (C-53). Whether an outside person may fill that role for a small office was not confirmed. This decides the case.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "The ministry does not accept an outside compliance officer for small offices (C-53).",
+   "Offices buy a template once and refuse a monthly fee.",
+   "The average price settles near AED 700, as in the cautious case, which never pays back."
+  ],
+  "questions": [
+   "May an outside person act as compliance officer for a small brokerage?",
+   "What do ten small brokerages do today, and what does it cost them?",
+   "What did inspectors ask for in the last inspection?",
+   "How many files can one specialist check in a day?"
+  ],
+  "next_steps": [
+   "Ask the Ministry of Economy and Tourism in writing whether an outside officer is accepted.",
+   "Offer ten small brokerages a paid check of their files.",
+   "Hire or partner with a specialist before selling a monthly service."
+  ],
+  "test": {
+   "do": "Offer ten brokerages with fewer than ten brokers a check of their files for AED 1,500.",
+   "pass": "Four pay, and two of them ask for a monthly service."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No growth figure for compliance services was found.",
+   "tam": {
+    "factors": [
+     "C-49",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Every registered brokerage office in Dubai buying one plan. A ceiling. Gold dealers are not included."
+   },
+   "sam": {
+    "missing": "No figure was found for how many offices have nobody for compliance."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "7-invoice-chasing": {
+  "customer_type": "Businesses",
+  "thesis": "About two in five business invoices in the UAE are paid late (C-56). Small companies live from that money, yet few have anyone whose job is to ask for it.",
+  "why_dubai": "The Dubai Chamber of Commerce had 292,486 active member companies (C-28), 13.2% more than a year before (C-29). Late payment is a UAE-wide habit (C-56).",
+  "why_now": "Managing cash flow is a challenge for 36% of small companies asked (C-87), and banks help little: only about 4% of bank loans go to small and medium companies (C-94).",
+  "why_pay": "For a small company, money that arrives weeks earlier can be worth more than the fee. Others already pay 19.5% of the amount once an invoice has gone bad (C-57).",
+  "gap": "Software sends reminders (C-59), and collectors step in at the end (C-57). No service was found that phones politely in the client's name from the first day.",
+  "problem": "Owners dislike asking for money, do it late, and wait while their own bills fall due.",
+  "segment": "Companies with 5 to 50 people that sell to other companies on credit and have nobody for collections.",
+  "competitors": [
+   {
+    "name": "OCTA",
+    "note": "Automates invoice collection for small companies and raised $2.25 million (C-59)."
+   },
+   {
+    "name": "Oddcoll",
+    "note": "Takes 19.5% of what it recovers (C-57)."
+   },
+   {
+    "name": "The client's own accountant",
+    "note": "Does it last, when time is left. No figure was found."
+   }
+  ],
+  "intensity": {
+   "level": "Medium",
+   "why": "One funded software firm (C-59) and licensed collectors (C-57), but few offer daily calls."
+  },
+  "revenue_model": "A monthly fee per client. The amount is an illustration. A share of the money collected is easier to sell, but it may count as debt collection, which needs a licence (C-58).",
+  "demand": "The problem is documented by two surveys (C-56, C-87). Nobody has been asked yet to pay a monthly fee for reminders.",
+  "advantage": "Calling before the due date and in the customer's own language, in English, Arabic and Hindi.",
+  "scalability": "Moderate. Written reminders are automatic, but calls need people.",
+  "defensibility": "Weak to moderate. Knowing how each customer pays is useful, but a rival can learn it too.",
+  "regulation": "Collecting debts for others needs a licence (C-58). Where polite reminders end and collection begins was not confirmed.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "The authority treats reminder calls as debt collection (C-58).",
+   "Clients leave as soon as their old invoices are paid.",
+   "Software makes the same calls for far less money (C-59)."
+  ],
+  "questions": [
+   "Do reminder calls in the client's name need a debt collection licence?",
+   "How many days sooner do invoices get paid with a call before the due date?",
+   "Would owners rather pay a monthly fee or a share of the money?",
+   "How many clients can one caller serve?"
+  ],
+  "next_steps": [
+   "Ask the licensing authority in writing where reminders end and collection begins.",
+   "Chase 30 late invoices for three companies for four weeks.",
+   "Compare the days until payment with the same customers' past invoices."
+  ],
+  "test": {
+   "do": "Chase 30 late invoices for three companies for four weeks free of charge, then ask for the monthly fee.",
+   "pass": "Invoices are paid at least ten days sooner, and two of the three companies pay."
+  },
+  "market": {
+   "growth": "C-29",
+   "tam": {
+    "factors": [
+     "C-28",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Every active Dubai Chamber member buying one plan. A ceiling, not a forecast."
+   },
+   "sam": {
+    "missing": "No figure was found for how many companies sell on credit and have nobody for collections."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "8-property-management": {
+  "customer_type": "Consumers",
+  "thesis": "More than four in ten property investors live outside Dubai (C-40). Someone has to find their tenants, collect the rent and arrange repairs, year after year.",
+  "why_dubai": "About 193,100 people and companies invested in Dubai property in one year, 24% more than the year before (C-39).",
+  "why_now": "Rent went down in 21.4% of rental deals (C-45), and 55,600 more homes should be finished this year (C-35). Owners who care for tenants poorly may wait longer for the next one.",
+  "why_pay": "An owner abroad cannot show the flat, check a repair or visit a tenant. Agencies charge 5–8% of the yearly rent for it today (C-41).",
+  "gap": "Published fees are similar everywhere (C-41, C-42). Whether owners are unhappy enough with slow answers and mark-ups on repairs to change is not known.",
+  "problem": "Owners abroad depend on one agent for tenants, rent and repairs, and cannot check what was done.",
+  "segment": "Owners of one or two flats who live outside the UAE.",
+  "competitors": [
+   {
+    "name": "Engel & Völkers",
+    "note": "Puts its kind of fee at 5% to 7% of the rent collected (C-42)."
+   },
+   {
+    "name": "Other agencies",
+    "note": "Typically 5–8% of the yearly rent (C-41), or a fixed AED 3,950–5,000 a year for homes with lower rent (C-43)."
+   },
+   {
+    "name": "A friend or relative",
+    "note": "Free. No figure was found."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "Dubai has 9,785 brokerage offices (C-49), and any of them can offer this."
+  },
+  "revenue_model": "A flat yearly fee, counted per month. The base case uses the top of the fixed plans, AED 5,000 a year (C-43). Fees for finding tenants and for renewals are left out, so income could be higher.",
+  "demand": "Owners clearly pay for this service, since several guides publish its price (C-41, C-42, C-43). No figure was found for how many do.",
+  "advantage": "None yet. Charging no mark-up on repairs is a promise that anyone can copy.",
+  "scalability": "Moderate. One manager can look after perhaps 70 homes, by Claude's estimate.",
+  "defensibility": "Moderate. Owners rarely change while the rent arrives on time.",
+  "regulation": "Managing homes for others is likely to need approval from the real estate regulator. No official text was read.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Agencies manage homes for next to nothing to win the owner's next sale.",
+   "The licence needs more money or qualifications than planned.",
+   "Fewer than ten new homes a month sign up, and the money runs out before the fees cover the team."
+  ],
+  "questions": [
+   "Which licence, deposit and qualifications does the regulator ask for?",
+   "What do 15 owners abroad pay today, and what annoys them?",
+   "Would they pay a flat fee in advance?",
+   "How many homes can one manager look after well?"
+  ],
+  "next_steps": [
+   "Read the regulator's conditions for managing homes.",
+   "Interview 15 owners who live abroad.",
+   "Start under the licence of an existing agency before applying for one."
+  ],
+  "test": {
+   "do": "Offer 15 owners abroad a flat yearly fee, with the first three months paid in advance.",
+   "pass": "Five sign and pay."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No growth figure for management fees was found. The number of property investors grew 24% in a year (C-39).",
+   "tam": {
+    "factors": [
+     "C-39",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Everyone who invested in one year handing over one home. A rough ceiling, because many live in the home they bought."
+   },
+   "sam": {
+    "missing": "More than four in ten investors live elsewhere (C-40), but no figure shows how many of them rent out a home."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "9-tutoring": {
+  "customer_type": "Consumers",
+  "thesis": "Parents in Dubai already pay for tutors: in one study, 63% of final-year pupils had one (C-61). Finding a good one still works by word of mouth.",
+  "why_dubai": "Dubai's private schools have 406,563 pupils, 4.6% more than a year before (C-64). Exams decide which university a pupil can choose, so families spend on them.",
+  "why_now": "Families feel the cost: 88% of parents asked were under strain when school fees were due (C-67), and 57% of residents were switching to cheaper options (C-97). A checked tutor at a middle price fits that mood.",
+  "why_pay": "They already do. One parent was asked for AED 500 an hour and agreed on AED 350 (C-62).",
+  "gap": "Parents cannot easily check a tutor's permit, record or results. Whether they would pay an agency for that check is not known.",
+  "problem": "Parents choose a tutor on a friend's word, pay high prices and hear little about progress.",
+  "segment": "Parents of pupils in years 9 to 13 at private schools with middle fees.",
+  "competitors": [
+   {
+    "name": "Private tutors",
+    "note": "Found by word of mouth. One parent agreed on AED 350 an hour (C-62)."
+   },
+   {
+    "name": "Tutoring centres",
+    "note": "Part of a market that one research firm puts at USD 565.0 million a year (C-65). No price lists were collected."
+   },
+   {
+    "name": "Free AI tools",
+    "note": "They help with homework at no cost. No figure on their use by pupils was collected."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "Anyone with a free permit can offer lessons (C-63), so supply grows easily."
+  },
+  "revenue_model": "A price per lesson, of which the tutor keeps more than half. The base price of AED 250 is an illustration, set below the one known price (C-62).",
+  "demand": "This idea has the clearest sign of real spending (C-61). The report covers only the final year, and it gives neither the study's year nor its size.",
+  "advantage": "None yet. Results by tutor and subject could become one after two exam seasons.",
+  "scalability": "Moderate. Booking and payment run on software, but every lesson needs a tutor.",
+  "defensibility": "Weak. A family and a tutor can agree directly after the first lesson.",
+  "regulation": "Tutors need a permit, which is free and lasts two years (C-63). An agency may need its own approval from the education authority. No official text on that was read.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Tutors and parents leave the agency after the first lessons.",
+   "Parents do not pay more than the tutor would charge alone.",
+   "The education authority does not let an agency work with tutors on personal permits (C-63)."
+  ],
+  "questions": [
+   "May an agency place tutors who hold a personal permit?",
+   "What do 30 parents pay today, and how did they find the tutor?",
+   "What pay would keep a good tutor with the agency?",
+   "How many families book a second block of lessons?"
+  ],
+  "next_steps": [
+   "Ask the education authority whether an agency may place tutors with a personal permit.",
+   "Sell a first block of five lessons to 30 families from two schools.",
+   "Start with one subject and one exam."
+  ],
+  "test": {
+   "do": "Offer 30 families from two schools a first block of five lessons at AED 250 an hour.",
+   "pass": "Ten families pay, and seven of them book a second block."
+  },
+  "market": {
+   "growth": "C-66",
+   "tam": {
+    "factors": [
+     "C-65"
+    ],
+    "says": "All private tutoring in the UAE, by one research firm's estimate."
+   },
+   "sam": {
+    "missing": "No figure was found for Dubai's share or for pupils in years 9 to 13."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "10-ev-chargers": {
+  "customer_type": "Consumers",
+  "thesis": "The number of electric cars in Dubai grew 27.9% in a year (C-69), and villa owners want to charge at home. The forecast shows that growth alone does not make this a business.",
+  "why_dubai": "Dubai had 47,944 registered electric cars (C-68), and many families live in villas with their own parking.",
+  "why_now": "New electric cars arrive every month (C-69), and each new owner has to decide how to charge.",
+  "why_pay": "Charging overnight saves trips to a public point. An installation costs between AED 2,500 and AED 7,000 (C-70).",
+  "gap": "Owners must find a charger, an electrician and a permit on their own. One price for everything would help, but car dealers can offer it too.",
+  "problem": "New owners do not know which charger they need, who may install it and which approval is required.",
+  "segment": "Villa owners in Dubai with their first electric car.",
+  "competitors": [
+   {
+    "name": "Approved electrical contractors",
+    "note": "Prices run from AED 2,500 to AED 7,000 (C-70)."
+   },
+   {
+    "name": "Public charging points",
+    "note": "More than 1,860 (C-71), so some owners never need a charger at home."
+   },
+   {
+    "name": "Car makers and dealers",
+    "note": "Some include a charger with the car. No figures were collected."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "The published price range is wide (C-70), and electricians already hold the approvals."
+  },
+  "revenue_model": "One price per installation. The base case uses AED 4,500, inside the published range (C-70). The cost of the charger and the electrician is an illustration.",
+  "demand": "People pay for this today (C-70), and the number of cars grows (C-69). How many owners install a charger at home is not known.",
+  "advantage": "None found. The electrician holds the approval and the skill, so a newcomer only adds the sale.",
+  "scalability": "Weak. Every installation needs an electrician and a visit.",
+  "defensibility": "Weak. Any approved contractor can offer the same price.",
+  "regulation": "Only an electrician approved by the electricity authority may do the work. The approval rule could not be read, because the official file is locked.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Even the base case never returns its money. A team costs more each month than this many installations bring in.",
+   "Car makers include a charger with the car.",
+   "Only approved electricians may do the work, so a newcomer depends on a partner."
+  ],
+  "questions": [
+   "Would an approved contractor pay a fee for each customer?",
+   "What share of new owners installs a charger at home?",
+   "Do car dealers already have a fixed partner?"
+  ],
+  "next_steps": [
+   "Do not invest in this version.",
+   "Ask two approved contractors what they would pay for a customer. Reopen the idea as a sales partner without its own team if the fee is above AED 500."
+  ],
+  "test": {
+   "do": "Ask two approved contractors for a written fee per customer, and send them ten customers.",
+   "pass": "A fee of at least AED 500 per installation is paid."
+  },
+  "market": {
+   "growth": "C-69",
+   "tam": {
+    "factors": [
+     "C-68",
+     "C-69",
+     "net_revenue"
+    ],
+    "says": "New electric cars in a year, if last year's growth repeats, each buying one installation."
+   },
+   "sam": {
+    "missing": "No figure was found for how many owners have their own parking space."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "11-booking-desk": {
+  "customer_type": "Businesses",
+  "thesis": "Finding new customers is the challenge small companies name most, at 75% (C-86). Many already have enquiries and lose them because nobody answers in time.",
+  "why_dubai": "Dubai has 292,486 active Chamber members (C-28), and about 95% of UAE companies are small or medium (C-14). Customers write in many languages.",
+  "why_now": "Private companies in Dubai were growing in November (C-116), and 37,373 new ones joined the Chamber in nine months (C-92). All of them look for customers.",
+  "why_pay": "A few extra jobs a month can cover the fee. That is reasoning, not evidence.",
+  "gap": "Already 57% of owners asked use AI (C-88). What was not found is a service that answers every message, books the job and costs what a small firm can pay.",
+  "problem": "Owners answer the phone between two jobs. A customer who gets no answer calls the next firm.",
+  "segment": "Clinics, salons, repair firms and garages with 3 to 20 people.",
+  "competitors": [
+   {
+    "name": "Chat software",
+    "note": "Gets cheaper and better each month. No price lists were collected."
+   },
+   {
+    "name": "Marketing agencies",
+    "note": "They bring enquiries but leave the answers to the owner. No figures were collected."
+   },
+   {
+    "name": "The owner's own phone",
+    "note": "Free, and the usual answer today."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "More than half of owners asked already use AI (C-88), and chat software keeps improving."
+  },
+  "revenue_model": "A monthly fee per firm. No published price was found, so the price is only an illustration, and the score for profit is held down for that reason.",
+  "demand": "The need for customers is well documented (C-86). It comes from a payment firm's survey of 188 owners. Nobody has been asked to pay for this service.",
+  "advantage": "None yet. Knowing which answers lead to a booking in one trade could become one.",
+  "scalability": "Good, if software answers most messages and a person handles the rest.",
+  "defensibility": "Weak. A firm can change to another service within a month.",
+  "regulation": "Customer messages are personal data. The detailed data protection rules were not found.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Software answers as well as a person, for far less money.",
+   "Small firms cancel after one or two months.",
+   "Owners do not want strangers to speak for them."
+  ],
+  "questions": [
+   "How many enquiries does a small firm miss in a week?",
+   "How many of them become paid jobs when someone answers in two minutes?",
+   "What would five owners pay after a free trial?",
+   "Which part can software do alone?"
+  ],
+  "next_steps": [
+   "Count missed calls and messages at five firms for a week.",
+   "Answer for them for two weeks, then ask for the monthly fee.",
+   "Choose the one trade with the most missed jobs."
+  ],
+  "test": {
+   "do": "Answer all messages for five firms for two weeks, then ask for AED 800 a month.",
+   "pass": "Three of the five pay for the next month."
+  },
+  "market": {
+   "growth": "C-29",
+   "tam": {
+    "factors": [
+     "C-28",
+     "C-14",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Every small or medium Chamber member. Most take no bookings, so the real figure is far lower."
+   },
+   "sam": {
+    "missing": "No count of clinics, salons, repair firms and garages was found."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "12-restaurant-profit": {
+  "customer_type": "Businesses",
+  "thesis": "Delivery orders rose 17% in a summer (C-101), but each brings roughly 30% less than a meal eaten in (C-102). Restaurants grow in the channel that pays them worst.",
+  "why_dubai": "Delivery is part of daily life in the UAE, and orders keep rising while fewer people eat out (C-101).",
+  "why_now": "The shift to delivery happened within one summer (C-101). Menus and prices were made for guests at a table.",
+  "why_pay": "If the check finds five dishes that lose money, the saving can be larger than the fee. This has not been tested.",
+  "gap": "Delivery apps show sales. No service was found that shows a small restaurant what is left of each dish after commission, discounts and packaging.",
+  "problem": "Owners see a full order screen and an empty bank account, and cannot tell which dishes cause it.",
+  "segment": "Restaurants with one to ten branches where delivery is at least a third of sales.",
+  "competitors": [
+   {
+    "name": "Restaurant management software",
+    "note": "Joins the orders of several apps. One start-up in this field, jalebi.io, closed in 2026 (C-120)."
+   },
+   {
+    "name": "Bookkeepers",
+    "note": "Report the whole month, weeks later. Prices start at AED 550 a month (C-16)."
+   },
+   {
+    "name": "The delivery apps' own reports",
+    "note": "Free, but they leave out food and packaging. No figures were collected."
+   }
+  ],
+  "intensity": {
+   "level": "Medium",
+   "why": "Few direct rivals were found, and one funded start-up in the same field gave up (C-120)."
+  },
+  "revenue_model": "A monthly fee per branch. No published price was found, so the price is only an illustration.",
+  "demand": "The problem is visible in transaction data (C-101, C-102). No restaurant has been asked to pay, and the failure of jalebi.io is a warning (C-120).",
+  "advantage": "Comparing hundreds of menus could show which prices work. That needs many customers first.",
+  "scalability": "Good. The same calculation serves every restaurant, if the apps give access to the data.",
+  "defensibility": "Weak at first. The delivery apps could add the same report.",
+  "regulation": "No special licence is expected. That was not confirmed.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Restaurants cut software first when money is short. One start-up in this field has already closed (C-120).",
+   "The delivery apps refuse access to the data.",
+   "The result is used once, and the restaurant cancels."
+  ],
+  "questions": [
+   "Can a restaurant export order data from each app?",
+   "How much does the check save in the first month?",
+   "Would the owner pay again after the first menu change?",
+   "Why did jalebi.io close?"
+  ],
+  "next_steps": [
+   "Do the check by hand for ten branches with exported data.",
+   "Measure the profit before and after the menu change.",
+   "Speak to former customers of jalebi.io."
+  ],
+  "test": {
+   "do": "Check ten branches by hand for four weeks, free of charge.",
+   "pass": "Six branches gain more than AED 600 a month, and five agree to pay."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No growth figure for such services was found. Delivery orders rose 17% in a summer (C-101).",
+   "tam": {
+    "missing": "No reliable count of restaurants in Dubai was found. The figures seen contradict each other."
+   },
+   "sam": {
+    "missing": "This cannot be worked out without a count of restaurants."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "13-mould-cleaning": {
+  "customer_type": "Consumers",
+  "thesis": "Dust and damp in cooling ducts are a yearly problem, and one firm says requests doubled over the summer (C-79). Customers cannot see inside a duct, so proof could set a new firm apart.",
+  "why_dubai": "Homes are cooled for most of the year, and 858,000 households live in Dubai (C-30).",
+  "why_now": "Requests doubled at one firm between May and August (C-79). Over 60,000 more homes are expected in 2027 (C-35), each with several cooling units.",
+  "why_pay": "A bad smell or visible mould worries families. A large app already sells duct cleaning from AED 349 per unit (C-78).",
+  "gap": "Many firms clean. No offer was found that shows the inside of the duct before and after and comes back free of charge when the mould returns.",
+  "problem": "Customers pay for something they cannot see and do not know whether it was done well.",
+  "segment": "Families in older villas and flats, above all after a long summer holiday.",
+  "competitors": [
+   {
+    "name": "Urban Company",
+    "note": "Cleans ducts from AED 349 (C-78) and filters from AED 99 (C-77)."
+   },
+   {
+    "name": "Justlife",
+    "note": "Says it has passed 10 million bookings of home services (C-33)."
+   },
+   {
+    "name": "Small cleaning firms",
+    "note": "Many, with prices by phone. No price lists were collected."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "A large app sells the same visit at a low price (C-78), and its bookings outside India grew 66% in a year (C-80)."
+  },
+  "revenue_model": "A price per air conditioner. The base case assumes two units per visit at the price of the large app (C-78).",
+  "demand": "Two signs of demand: a large app grows fast (C-80), and one firm reports doubled requests (C-79). Both count all home services or one summer, not this service alone.",
+  "advantage": "Pictures before and after, and a second visit if the mould returns. A rival can copy both.",
+  "scalability": "Weak. Each visit needs two technicians and a van.",
+  "defensibility": "Weak. Customers have no reason to stay with one firm.",
+  "regulation": "Cleaning chemicals and pest control need approval from the municipality in some cases. No official text could be read.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Customers choose the lowest price and do not pay for proof (C-78).",
+   "Work comes only in summer, and the team is idle in winter.",
+   "At one unit per visit, as in the cautious case, the money never comes back."
+  ],
+  "questions": [
+   "What does one visit cost with two technicians, travel and chemicals?",
+   "How many customers pay more for pictures before and after?",
+   "How does demand differ between January and August?",
+   "Which chemicals need approval?"
+  ],
+  "next_steps": [
+   "Buy ten visits from a subcontractor and add the camera report.",
+   "Test two prices with 40 customers.",
+   "Ask the municipality which approvals are needed."
+  ],
+  "test": {
+   "do": "Sell 20 visits with a camera report at AED 450 per unit, done by a subcontractor.",
+   "pass": "At least 20 of 60 customers asked choose it over the cheaper offer."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No growth figure for this service was found. The number of households grew 7.9% in a year (C-30).",
+   "tam": {
+    "factors": [
+     "C-30",
+     "net_revenue"
+    ],
+    "says": "Every household in Dubai buying one visit a year. A ceiling, because many tenants never do."
+   },
+   "sam": {
+    "missing": "No figure was found for how many households pay for duct cleaning."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "14-aml-courses": {
+  "customer_type": "Businesses",
+  "thesis": "Brokers must train their staff on money-laundering rules (C-53), and Dubai has 32,294 registered brokers (C-50). The forecast shows that courses alone are too small to live from.",
+  "why_dubai": "The duty covers every brokerage, and there are 9,785 offices (C-49).",
+  "why_now": "Brokerages had 495 breaches and AED 18.5 million in fines in one half-year (C-52).",
+  "why_pay": "Inspectors can ask for proof of training, because it is part of the required procedures (C-53). A certificate is a cheap way to have it.",
+  "gap": "No short course made for property brokers in several languages was found. Only a few providers were looked at.",
+  "problem": "Brokers have to show that they were trained, but general courses are long and in English only.",
+  "segment": "Brokerage offices in Dubai with two to ten brokers.",
+  "competitors": [
+   {
+    "name": "Compliance firms",
+    "note": "Training is often part of the service. ADZ puts the whole service at AED 60,000–180,000 a year for a mid-sized firm (C-54)."
+   },
+   {
+    "name": "General course platforms",
+    "note": "Cheap and not made for brokers. No prices were collected."
+   },
+   {
+    "name": "The ministry's own guidance",
+    "note": "Free (C-53)."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "A course is easy to copy, and the ministry gives its guidance away (C-53)."
+  },
+  "revenue_model": "A price per person and year. It is an illustration, since no price list was collected.",
+  "demand": "The duty to train is official (C-53). That someone pays for a course is not shown by any source.",
+  "advantage": "None found. A course can be copied in weeks.",
+  "scalability": "Very good. One more person costs almost nothing.",
+  "defensibility": "Very weak alone. Better as a part of a compliance service.",
+  "regulation": "The rule asks for training (C-53). Whether a private certificate is accepted was not confirmed.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Even with 120 paying people a month, the base case never returns its money.",
+   "The ministry or a trade body offers the course free.",
+   "Offices train themselves with a slide deck."
+  ],
+  "questions": [
+   "Does an inspector accept a private certificate?",
+   "Would an office pay for training alone, or only for the whole service?"
+  ],
+  "next_steps": [
+   "Do not invest in this version.",
+   "Offer the course as a part of the compliance service for brokers instead."
+  ],
+  "test": {
+   "do": "Offer the course at AED 300 a person to the ten offices asked about compliance.",
+   "pass": "Five offices pay for all their brokers."
+  },
+  "market": {
+   "growth": null,
+   "growth_missing": "No growth figure was found.",
+   "tam": {
+    "factors": [
+     "C-50",
+     "net_revenue"
+    ],
+    "says": "Every registered broker in Dubai buying one course a year. A ceiling."
+   },
+   "sam": {
+    "missing": "No figure was found for how many offices buy training."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "15-first-year-package": {
+  "customer_type": "Businesses",
+  "thesis": "In nine months 37,373 companies joined the Dubai Chamber (C-92). Each has to register for tax and keep books, and the help of the set-up agent ends with the licence.",
+  "why_dubai": "Active Chamber membership grew 13.2% in a year (C-29), so new owners who do not know the rules arrive every month.",
+  "why_now": "Late corporate tax registration costs AED 10,000 (C-95), and companies below AED 50 million in revenue must appoint an e-invoicing provider by 31 March 2027 (C-01).",
+  "why_pay": "One missed date can cost more than a year of fees (C-95).",
+  "gap": "Bookkeeping is sold by many (C-15, C-16). A package that starts the day after the licence and covers every first-year duty was not found, but it is easy to put together.",
+  "problem": "New owners do not know which duties start when, and nobody tells them until a fine arrives.",
+  "segment": "Companies in Dubai in their first year, with an owner who has not run a company here before.",
+  "competitors": [
+   {
+    "name": "Meydan",
+    "note": "Offers bookkeeping for AED 1,000 a month next to its licences (C-15)."
+   },
+   {
+    "name": "BesTax",
+    "note": "Starts at AED 550 a month (C-16)."
+   },
+   {
+    "name": "Set-up agents and free zones",
+    "note": "They hold the customer first and can add the same package."
+   }
+  ],
+  "intensity": {
+   "level": "High",
+   "why": "Licence sellers such as Meydan already add bookkeeping (C-15)."
+  },
+  "revenue_model": "A monthly fee, between BesTax's starting price (C-16) and Meydan's price (C-15).",
+  "demand": "Bookkeeping is bought at these prices today (C-15, C-16). Whether a new owner buys before the first problem is not known.",
+  "advantage": "None yet. A partnership with several set-up agents could become one.",
+  "scalability": "Moderate. More customers need more bookkeepers.",
+  "defensibility": "Weak. After the first year the customer can move to any bookkeeper.",
+  "regulation": "Tax advice may need its own approval. No official text on that was read.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Set-up agents and free zones include the same package (C-15).",
+   "New companies close or run out of money within a year.",
+   "Prices settle near AED 550 (C-16). The cautious case at that price never pays back."
+  ],
+  "questions": [
+   "Would set-up agents pass on customers, and for what fee?",
+   "How many new companies pay for bookkeeping in the first three months?",
+   "How many leave after the first year?"
+  ],
+  "next_steps": [
+   "Speak to ten set-up agents about a referral fee.",
+   "Offer the package to 20 companies registered in the last month.",
+   "Compare the result with the e-invoicing and bookkeeping idea. They share the same team and are not separate bets."
+  ],
+  "test": {
+   "do": "Offer the package at AED 750 a month to 20 companies registered in the last month.",
+   "pass": "Four sign for six months."
+  },
+  "market": {
+   "growth": "C-29",
+   "tam": {
+    "factors": [
+     "C-92",
+     "net_revenue",
+     "12"
+    ],
+    "says": "Every company that joined the Chamber in nine months buying the package for a year. A ceiling."
+   },
+   "sam": {
+    "missing": "No figure was found for how many new companies have no accountant."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ },
+ "16-finance-manager": {
+  "customer_type": "Businesses",
+  "thesis": "Managing cash flow is a challenge for 36% of small companies asked (C-87). A company with 20 people needs someone who plans the money, but cannot pay for a full-time finance manager.",
+  "why_dubai": "Dubai has 292,486 active Chamber members (C-28), and their number grew 13.2% in a year (C-29).",
+  "why_now": "Two in five invoices are paid late (C-56), and banks lend small companies little: about 4% of their loans (C-94). Owners have to plan their cash more carefully.",
+  "why_pay": "A few days a month cost far less than a full-time salary. No price list was found to prove it.",
+  "gap": "Bookkeepers report the past, from AED 550 a month (C-16). Few offers were found that explain next month's cash to an owner in plain words.",
+  "problem": "Owners make decisions on the bank balance and see trouble too late.",
+  "segment": "Companies with 10 to 50 people that already have a bookkeeper.",
+  "competitors": [
+   {
+    "name": "Bookkeeping firms",
+    "note": "Outsourced bookkeeping costs AED 750 to AED 5,000 a month (C-18), and some add advice."
+   },
+   {
+    "name": "Freelance finance managers",
+    "note": "Found through contacts. No prices were collected."
+   },
+   {
+    "name": "The owner",
+    "note": "Does it alone, late in the evening."
+   }
+  ],
+  "intensity": {
+   "level": "Medium",
+   "why": "Many bookkeeping firms could add this (C-18), but it needs senior people."
+  },
+  "revenue_model": "A monthly fee for about three days of work. The price is an illustration, and the score for profit is held down for that reason.",
+  "demand": "Two surveys show the worry about cash (C-56, C-87). Neither asked whether owners would pay for a finance manager.",
+  "advantage": "Trust in one person. That is valuable and cannot be copied quickly.",
+  "scalability": "Weak. Growth depends on finding senior people.",
+  "defensibility": "Moderate. Clients stay with a person they trust, and leave when that person leaves.",
+  "regulation": "Advice on tax or investments may need its own approval. No official text on that was read.",
+  "exit": "No evidence was collected on sales of such firms in Dubai, so no exit value is included.",
+  "breakers": [
+   "Owners agree that it is useful and still do not pay.",
+   "The senior person leaves and takes the clients along.",
+   "Fewer than one new client a month signs up."
+  ],
+  "questions": [
+   "What would ten owners pay for three days a month?",
+   "Would bookkeepers recommend the service, or see it as a rival?",
+   "What does an experienced finance manager ask for per day?"
+  ],
+  "next_steps": [
+   "Offer five companies a one-page cash plan for a fixed price.",
+   "Ask two of them to continue every month.",
+   "Start with your own days before hiring anyone."
+  ],
+  "test": {
+   "do": "Sell a one-page cash plan to ten companies for AED 1,000 each.",
+   "pass": "Five pay, and two of them continue monthly."
+  },
+  "market": {
+   "growth": "C-29",
+   "tam": {
+    "missing": "No count of companies with 10 to 50 people was found, so any total would be a guess."
+   },
+   "sam": {
+    "missing": "This cannot be worked out without that count."
+   },
+   "som": {
+    "factors": [
+     "reachable_volume",
+     "net_revenue",
+     "12"
+    ],
+    "says": "The volume this plan assumes it can reach. Not tested."
+   }
+  }
+ }
+}

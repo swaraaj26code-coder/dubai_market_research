@@ -1,0 +1,176 @@
+# Sells known pet food brands online and delivers the next day.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Online pet food shop"
+model = "orders"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 300, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 200, unit = "AED", basis = "illustrative" }
+delivery_cost = { value = 22, unit = "AED", basis = "evidence", claim = "C-21" }
+return_rate = { value = 0.03, unit = "share", basis = "illustrative" }
+recovered_share = { value = 0.5, unit = "share", basis = "illustrative" }
+payment_fee_rate = { value = 0.029, unit = "share", basis = "evidence", claim = "C-20", note = "2.9% as a share" }
+payment_fee_fixed = { value = 1, unit = "AED", basis = "evidence", claim = "C-20", note = "the fixed part of the same fee" }
+packaging = { value = 3, unit = "AED", basis = "illustrative" }
+cac = { value = 90, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 4, unit = "count", basis = "illustrative" }
+volume = { value = 800, unit = "count", basis = "illustrative" }
+inventory_months = { value = 1, unit = "months", basis = "illustrative" }
+ramp_months = { value = 8, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.1, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 1500, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 6000, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 12000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 500, unit = "AED", basis = "illustrative" }
+gratuity = { value = 800, unit = "AED", basis = "illustrative" }
+technology = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 3000, unit = "AED", basis = "illustrative" }
+insurance = { value = 500, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 1200, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 0, unit = "AED", basis = "illustrative", note = "sells only to consumers, who need no electronic invoice (C-03)" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.7, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 6, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.4, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 270, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 195, unit = "AED", basis = "illustrative" }
+cac = { value = 130, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 2.5, unit = "count", basis = "illustrative" }
+volume = { value = 450, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 330, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 210, unit = "AED", basis = "illustrative" }
+cac = { value = 70, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 6, unit = "count", basis = "illustrative" }
+volume = { value = 1300, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 2000, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 20
+differentiation = 10
+
+[[risks]]
+category = "competition"
+description = "Large sellers offer the same brands with free delivery"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Stock products they do not carry"
+owner = "Founder"
+residual = "Thin margins on known brands"
+warning_sign = "Average basket or margin falls"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "supplier"
+description = "Brand owners set the wholesale price"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Agree terms with two suppliers"
+owner = "Founder"
+residual = "Little buying power at the start"
+warning_sign = "A supplier raises prices"
+critical = false
+stress = "S-5"
+
+[[risks]]
+category = "regulatory"
+description = "Imported pet food needs product approval. The official text was not found"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Buy from local distributors first"
+owner = "Founder"
+residual = "Smaller choice of products"
+warning_sign = "A shipment is held"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "market"
+description = "Published market sizes differ by more than half, so demand is uncertain (C-31)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Test with one product line before buying stock"
+owner = "Founder"
+residual = "The market may be smaller than planned"
+warning_sign = "Repeat orders below plan"
+critical = false
+stress = "S-1"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Paid adverts compete with large shops for the same buyers"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work with vets and groomers instead of adverts"
+owner = "Founder"
+residual = "Growth is slower"
+warning_sign = "Cost per customer above plan for two months"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "Late or damaged deliveries lose customers in a repeat business"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Use two delivery companies"
+owner = "Founder"
+residual = "Some late orders in peak months"
+warning_sign = "More than 3% of orders returned"
+critical = false
+stress = "S-4"
+
+[[risks]]
+category = "cash_flow"
+description = "Stock ties up money before it is sold"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Agree payment terms with suppliers"
+owner = "Founder"
+residual = "Expired stock is lost"
+warning_sign = "More than six weeks of stock on hand"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "technology"
+description = "A ready-made online shop is enough, so this risk is small"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Use an established shop platform"
+owner = "Founder"
+residual = "Platform fees can rise"
+warning_sign = "Checkout failures"
+critical = false
+
+[[risks]]
+category = "execution"
+description = "Buying, storing and delivering stock needs retail experience"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Hire or partner with someone who has run a shop"
+owner = "Founder"
+residual = "Dependence on that person"
+warning_sign = "Stock counts do not match"
+critical = true
+stress = "S-1"

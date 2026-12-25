@@ -1,0 +1,152 @@
+# Matches pupils with tutors whose permit and record were checked, at a fixed price per lesson.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Mid-price tutoring with checked tutors"
+model = "orders"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 250, unit = "AED incl. VAT", basis = "illustrative", note = "below the AED 350 an hour that one parent agreed to pay (C-62)" }
+unit_cost = { value = 145, unit = "AED", basis = "illustrative" }
+delivery_cost = { value = 0, unit = "AED", basis = "illustrative" }
+return_rate = { value = 0.03, unit = "share", basis = "illustrative" }
+recovered_share = { value = 0, unit = "share", basis = "illustrative" }
+payment_fee_rate = { value = 0.029, unit = "share", basis = "evidence", claim = "C-20", note = "2.9% as a share" }
+payment_fee_fixed = { value = 1, unit = "AED", basis = "evidence", claim = "C-20", note = "the fixed part of the same fee" }
+packaging = { value = 5, unit = "AED", basis = "illustrative" }
+cac = { value = 350, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 25, unit = "count", basis = "illustrative" }
+volume = { value = 800, unit = "count", basis = "illustrative" }
+inventory_months = { value = 0, unit = "months", basis = "illustrative" }
+ramp_months = { value = 10, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 1500, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 3000, unit = "AED", basis = "illustrative" }
+staff = { value = 10000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 500, unit = "AED", basis = "illustrative" }
+gratuity = { value = 800, unit = "AED", basis = "illustrative" }
+technology = { value = 2000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 3000, unit = "AED", basis = "illustrative" }
+insurance = { value = 500, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 1000, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 0, unit = "AED", basis = "illustrative", note = "sells only to consumers, who need no electronic invoice (C-03)" }
+licence_renewal = { value = 2000, unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 25000, unit = "AED", basis = "illustrative" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 15000, unit = "AED", basis = "illustrative" }
+equipment = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 12, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.4, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 200, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 125, unit = "AED", basis = "illustrative" }
+cac = { value = 500, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 15, unit = "count", basis = "illustrative" }
+volume = { value = 450, unit = "count", basis = "illustrative" }
+ramp_months = { value = 14, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 350, unit = "AED incl. VAT", basis = "evidence", claim = "C-62" }
+unit_cost = { value = 200, unit = "AED", basis = "illustrative" }
+cac = { value = 250, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 40, unit = "count", basis = "illustrative" }
+volume = { value = 1200, unit = "count", basis = "illustrative" }
+ramp_months = { value = 7, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 2400, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 45
+differentiation = 35
+
+[[risks]]
+category = "market"
+description = "Tutors and parents agree directly and leave the agency out"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Give both sides something they lose by leaving: a replacement tutor, reports and steady bookings"
+owner = "Founder"
+residual = "Some always leave"
+warning_sign = "Fewer than half of the families book a second block"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "competition"
+description = "Free permits bring more tutors, and prices fall (C-63)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell checked quality and small groups, not the lowest price"
+owner = "Founder"
+residual = "Price pressure stays"
+warning_sign = "Tutors in the same subject offer less than AED 200 an hour"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "regulatory"
+description = "The education authority may not allow agencies for tutors on personal permits (C-63)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Get a written answer first"
+owner = "Founder"
+residual = "Rules for minors can become stricter"
+warning_sign = "The authority asks for a training centre licence"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "supplier"
+description = "Good tutors ask for more pay"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Offer them full weeks instead of higher rates"
+owner = "Founder"
+residual = "The margin stays thin"
+warning_sign = "Average pay above AED 160 an hour"
+critical = true
+stress = "S-5"
+
+[[risks]]
+category = "customer_acquisition"
+description = "The cost of winning a family is a guess"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Start through two parents' groups instead of adverts"
+owner = "Founder"
+residual = "Growth depends on recommendations"
+warning_sign = "Cost per family above AED 500"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "A bad experience with a tutor harms a child and the name"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Check every tutor's record and let a parent be present"
+owner = "Founder"
+residual = "No check finds everything"
+warning_sign = "Any complaint about conduct"
+critical = true
+
+[[risks]]
+category = "cash_flow"
+description = "Lessons stop in the summer holidays while costs go on"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell summer courses and keep the fixed team small"
+owner = "Founder"
+residual = "July and August stay weak"
+warning_sign = "Cash below four months of costs in May"
+critical = false
+stress = "S-3"

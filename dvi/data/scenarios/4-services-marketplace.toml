@@ -1,0 +1,172 @@
+# Connects homes with cleaners and technicians and keeps a share of each booking.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Home services marketplace"
+model = "marketplace"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+gmv = { value = 600000, unit = "AED", basis = "illustrative" }
+refund_rate = { value = 0.03, unit = "share", basis = "illustrative" }
+take_rate = { value = 0.28, unit = "share", basis = "evidence", claim = "C-81", note = "75 divided by 267, for all bookings outside India" }
+payment_fee_rate = { value = 0.029, unit = "share", basis = "evidence", claim = "C-20", note = "2.9% as a share. The AED 1.00 per payment is inside platform costs" }
+platform_costs = { value = 20000, unit = "AED", basis = "illustrative" }
+acquisition = { value = 90000, unit = "AED", basis = "illustrative" }
+acquisition_payback_months = { value = 9, unit = "months", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.2, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 1500000, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 6000, unit = "AED", basis = "illustrative" }
+staff = { value = 45000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 18000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 2000, unit = "AED", basis = "illustrative" }
+gratuity = { value = 3500, unit = "AED", basis = "illustrative" }
+technology = { value = 8000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 10000, unit = "AED", basis = "illustrative" }
+insurance = { value = 1500, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 2000, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 0, unit = "AED", basis = "illustrative", note = "sells only to consumers, who need no electronic invoice (C-03)" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 25000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 60000, unit = "AED", basis = "illustrative" }
+equipment = { value = 20000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.4, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+gmv = { value = 300000, unit = "AED", basis = "illustrative" }
+take_rate = { value = 0.2, unit = "share", basis = "illustrative" }
+acquisition = { value = 70000, unit = "AED", basis = "illustrative" }
+platform_costs = { value = 15000, unit = "AED", basis = "illustrative" }
+refund_rate = { value = 0.05, unit = "share", basis = "illustrative" }
+ramp_months = { value = 18, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+gmv = { value = 1200000, unit = "AED", basis = "illustrative" }
+take_rate = { value = 0.28, unit = "share", basis = "illustrative" }
+acquisition = { value = 130000, unit = "AED", basis = "illustrative" }
+platform_costs = { value = 32000, unit = "AED", basis = "illustrative" }
+refund_rate = { value = 0.02, unit = "share", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 2600000, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 20
+differentiation = 15
+
+[[risks]]
+category = "competition"
+description = "Urban Company is large, grew 66% in a year outside India and still earns only 2.0% of bookings (C-80, C-82)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Start with one service that it does not offer well"
+owner = "Founder"
+residual = "A funded rival can copy it"
+warning_sign = "Workers leave for other apps"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Customers and workers must both be won at the same time"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Launch in one area with a fixed budget"
+owner = "Founder"
+residual = "Slow growth"
+warning_sign = "Cost per booking does not fall after six months"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "cash_flow"
+description = "Losses last until bookings are large"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Set a stopping point before launch"
+owner = "Founder"
+residual = "Set-up money cannot be recovered"
+warning_sign = "Cash below six months of costs"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "market"
+description = "Demand exists, but large apps already serve it (C-80, C-33)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Serve one unmet need in one area"
+owner = "Founder"
+residual = "Large apps can add it"
+warning_sign = "Bookings fall when a rival discounts"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "operational"
+description = "Poor work by one contractor damages the whole brand"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Check identity and skills, and pay after the job is accepted"
+owner = "Founder"
+residual = "Some bad jobs"
+warning_sign = "More than 3% of bookings refunded"
+critical = false
+stress = "S-4"
+
+[[risks]]
+category = "regulatory"
+description = "Rules on worker status and home service permits were not read"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Ask the licensing authority before launch"
+owner = "Founder"
+residual = "Some services may need permits"
+warning_sign = "A contractor is fined"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "supplier"
+description = "Workers can use several apps and move to the one that pays more"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Guarantee hours to the best workers"
+owner = "Founder"
+residual = "Higher cost per job"
+warning_sign = "Workers decline bookings"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "technology"
+description = "An app must be built and kept running"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Take bookings by web page and phone first"
+owner = "Founder"
+residual = "Rebuild cost later"
+warning_sign = "Failed bookings"
+critical = false
+stress = "S-3"
+
+[[risks]]
+category = "execution"
+description = "Two sides must grow in step, which few teams have done"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Bring in someone who has run a marketplace"
+owner = "Founder"
+residual = "Dependence on that person"
+warning_sign = "One side waits for the other"
+critical = true
+stress = "S-1"

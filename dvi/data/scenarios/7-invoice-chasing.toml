@@ -1,0 +1,145 @@
+# Reminds the customers of small companies to pay, politely and in the company's own name, for a monthly fee.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Chasing late invoices for small companies"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 1050, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 400, unit = "AED", basis = "illustrative" }
+churn = { value = 0.045, unit = "share", basis = "illustrative" }
+cac = { value = 1000, unit = "AED", basis = "illustrative" }
+volume = { value = 5, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 200, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 700, unit = "AED", basis = "illustrative" }
+technology = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2000, unit = "AED", basis = "illustrative" }
+insurance = { value = 500, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.7, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 735, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 380, unit = "AED", basis = "illustrative" }
+churn = { value = 0.07, unit = "share", basis = "illustrative" }
+cac = { value = 1500, unit = "AED", basis = "illustrative" }
+volume = { value = 4, unit = "count", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 1575, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 460, unit = "AED", basis = "illustrative" }
+churn = { value = 0.03, unit = "share", basis = "illustrative" }
+cac = { value = 800, unit = "AED", basis = "illustrative" }
+volume = { value = 9, unit = "count", basis = "illustrative" }
+ramp_months = { value = 4, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 400, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 55
+differentiation = 35
+
+[[risks]]
+category = "regulatory"
+description = "Reminder calls may count as debt collection, which needs a licence (C-58)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Get a written answer before the first paid client"
+owner = "Founder"
+residual = "The rule can be read more strictly later"
+warning_sign = "The authority asks for a collection licence"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "market"
+description = "Clients leave once their old invoices are paid"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Report each month how many days sooner money arrived"
+owner = "Founder"
+residual = "Many clients stay less than two years"
+warning_sign = "Fewer than half of the first ten clients stay for six months"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "competition"
+description = "Software automates the same reminders at a lower price (C-59)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Use such software yourself and sell the calls and the follow-up"
+owner = "Founder"
+residual = "Prices fall as software learns to phone"
+warning_sign = "Prospects ask for a price below AED 500"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "customer_acquisition"
+description = "The cost of winning a client is a guess"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Sell through accountants who already know who pays late"
+owner = "Founder"
+residual = "Accountants may want a share"
+warning_sign = "Cost per client above AED 1,500"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "An impolite call can cost the client a customer"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Agree one script per client and record the calls with consent"
+owner = "Founder"
+residual = "Some customers complain anyway"
+warning_sign = "A client asks to stop the calls"
+critical = false
+
+[[risks]]
+category = "cash_flow"
+description = "Losses run for more than a year before enough clients stay"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Release money in stages and set a stopping point"
+owner = "Founder"
+residual = "Money already spent is not recovered"
+warning_sign = "Cash below six months of costs"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "execution"
+description = "The founder needs good callers in three languages"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Start with one caller and one language"
+owner = "Founder"
+residual = "People in this job leave often"
+warning_sign = "A caller leaves within three months"
+critical = false
+stress = "S-5"

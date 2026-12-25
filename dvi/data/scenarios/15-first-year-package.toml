@@ -1,0 +1,145 @@
+# Keeps the books, tax dates and registrations of newly registered companies in one monthly package.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "First-year package for new companies"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 788, unit = "AED incl. VAT", basis = "illustrative", note = "between BesTax's starting price of 550 (C-16) and Meydan's 1,000 (C-15), because new companies are small" }
+variable_cost = { value = 300, unit = "AED", basis = "illustrative" }
+churn = { value = 0.06, unit = "share", basis = "illustrative" }
+cac = { value = 700, unit = "AED", basis = "illustrative" }
+volume = { value = 8, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 250, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 700, unit = "AED", basis = "illustrative" }
+technology = { value = 1000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 1500, unit = "AED", basis = "illustrative" }
+insurance = { value = 300, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.7, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 550, unit = "AED incl. VAT", basis = "evidence", claim = "C-16", note = "BesTax's starting price, treated as including VAT" }
+variable_cost = { value = 290, unit = "AED", basis = "illustrative" }
+churn = { value = 0.09, unit = "share", basis = "illustrative" }
+cac = { value = 1000, unit = "AED", basis = "illustrative" }
+volume = { value = 5, unit = "count", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 1000, unit = "AED incl. VAT", basis = "evidence", claim = "C-15", note = "Meydan's basic plan, treated as including VAT" }
+variable_cost = { value = 330, unit = "AED", basis = "illustrative" }
+churn = { value = 0.045, unit = "share", basis = "illustrative" }
+cac = { value = 550, unit = "AED", basis = "illustrative" }
+volume = { value = 12, unit = "count", basis = "illustrative" }
+ramp_months = { value = 4, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 450, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 40
+differentiation = 25
+
+[[risks]]
+category = "competition"
+description = "Licence sellers add the package themselves (C-15)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Become the partner of agents who have no accountants"
+owner = "Founder"
+residual = "Agents can change partner"
+warning_sign = "Two large agents launch the same package"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "market"
+description = "New companies have little money and many stop early"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Charge three months in advance"
+owner = "Founder"
+residual = "Many leave within the first year"
+warning_sign = "More than six in a hundred leave in a month"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "customer_acquisition"
+description = "New owners are hard to find in the days after the licence"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Pay set-up agents per customer"
+owner = "Founder"
+residual = "Dependence on a few agents"
+warning_sign = "Cost per customer above AED 1,000"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "regulatory"
+description = "Tax advice may need its own approval"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Confirm the licence activity before selling"
+owner = "Founder"
+residual = "Some work may need a registered tax agent"
+warning_sign = "The authority asks for another approval"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "operational"
+description = "A missed date costs the client AED 10,000 (C-95)"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Use one calendar with two people checking it"
+owner = "Founder"
+residual = "Clients send papers late"
+warning_sign = "A client is fined"
+critical = true
+
+[[risks]]
+category = "cash_flow"
+description = "Small fees take long to cover the team"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Release money in stages and set a stopping point"
+owner = "Founder"
+residual = "Money already spent is not recovered"
+warning_sign = "Fewer than eight new clients a month"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "execution"
+description = "The founder needs a qualified accountant from the start"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Hire one first if you are not one"
+owner = "Founder"
+residual = "Dependence on one person"
+warning_sign = "Month-end work runs late"
+critical = false
+stress = "S-5"

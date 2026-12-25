@@ -1,0 +1,169 @@
+# Sells yearly contracts for air conditioning and small repairs to homes.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Yearly home maintenance contracts"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 250, unit = "AED incl. VAT", basis = "evidence", claim = "C-75", note = "3,000 a year divided by 12" }
+variable_cost = { value = 105, unit = "AED", basis = "illustrative" }
+churn = { value = 0.02, unit = "share", basis = "illustrative" }
+cac = { value = 350, unit = "AED", basis = "illustrative" }
+volume = { value = 25, unit = "count", basis = "illustrative" }
+ramp_months = { value = 8, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 2000, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 4000, unit = "AED", basis = "illustrative" }
+staff = { value = 22000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 1200, unit = "AED", basis = "illustrative" }
+gratuity = { value = 1800, unit = "AED", basis = "illustrative" }
+technology = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 4000, unit = "AED", basis = "illustrative" }
+insurance = { value = 1200, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 1000, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 0, unit = "AED", basis = "illustrative", note = "sells only to consumers, who need no electronic invoice (C-03)" }
+licence_renewal = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 20000, unit = "AED", basis = "illustrative" }
+visas_setup = { value = 18000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 15000, unit = "AED", basis = "illustrative" }
+equipment = { value = 60000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 8, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.7, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 166.67, unit = "AED incl. VAT", basis = "evidence", claim = "C-76", note = "2,000 a year divided by 12" }
+variable_cost = { value = 95, unit = "AED", basis = "illustrative" }
+churn = { value = 0.035, unit = "share", basis = "illustrative" }
+cac = { value = 500, unit = "AED", basis = "illustrative" }
+volume = { value = 15, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 333.33, unit = "AED incl. VAT", basis = "evidence", claim = "C-75", note = "4,000 a year divided by 12" }
+variable_cost = { value = 130, unit = "AED", basis = "illustrative" }
+churn = { value = 0.015, unit = "share", basis = "illustrative" }
+cac = { value = 280, unit = "AED", basis = "illustrative" }
+volume = { value = 38, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 3400, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 35
+differentiation = 20
+
+[[risks]]
+category = "operational"
+description = "Most call-outs come in summer, when technicians are scarce"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Limit contracts per technician and service early in the year"
+owner = "Founder"
+residual = "Some late visits in July and August"
+warning_sign = "Visits later than two days"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "competition"
+description = "Large apps sell single visits from AED 99, so a contract looks expensive (C-77)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Focus on a few villa communities to cut travel"
+owner = "Founder"
+residual = "Price pressure stays"
+warning_sign = "More customers leave at renewal"
+critical = false
+stress = "S-6"
+
+[[risks]]
+category = "regulatory"
+description = "The activity may need a mainland licence and municipal approval. No official text was read"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Confirm with the licensing authority first"
+owner = "Founder"
+residual = "Duct cleaning may need its own approval"
+warning_sign = "The authority asks for more approvals"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "market"
+description = "It is not known how many homes buy yearly contracts (C-30 counts all homes)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Ask one building or villa community first"
+owner = "Founder"
+residual = "Tenants may leave repairs to the landlord"
+warning_sign = "Fewer than one in twenty visits leads to a contract"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Low prices leave little to spend on winning a customer"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell through building managers"
+owner = "Founder"
+residual = "Managers ask for commission"
+warning_sign = "Cost per customer above plan for two months"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "cash_flow"
+description = "The business loses money until hundreds of contracts are signed"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Subcontract the work until volume is proven"
+owner = "Founder"
+residual = "Lower margin on subcontracted work"
+warning_sign = "Cash below six months of costs"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "supplier"
+description = "Spare parts prices are outside your control"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Charge parts separately from the contract"
+owner = "Founder"
+residual = "Disputes about what is covered"
+warning_sign = "Parts cost above 10% of revenue"
+critical = false
+stress = "S-5"
+
+[[risks]]
+category = "technology"
+description = "Scheduling software is widely available, so this risk is small"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Use an existing scheduling tool"
+owner = "Founder"
+residual = "None that matters"
+warning_sign = "Missed visits"
+critical = false
+
+[[risks]]
+category = "execution"
+description = "Technicians need training and daily supervision"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Start with two experienced technicians"
+owner = "Founder"
+residual = "Staff leave for larger firms"
+warning_sign = "Repeat visits for the same fault"
+critical = true
+stress = "S-3"

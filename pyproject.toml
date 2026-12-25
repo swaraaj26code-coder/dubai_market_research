@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dvi"
+version = "0.2.0"
+description = "Dubai Venture Intelligence: stored evidence and investment calculations for business ideas"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.115", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "uvicorn>=0.30", "httpx>=0.27", "pypdf>=5"]
+
+[project.scripts]
+dvi = "dvi.cli:main"
+
+[tool.setuptools]
+packages = ["dvi"]
+
+[tool.setuptools.package-data]
+dvi = ["uae_params.toml", "static/*", "data/*", "data/scenarios/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["later"]
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

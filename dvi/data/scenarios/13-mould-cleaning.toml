@@ -1,0 +1,153 @@
+# Cleans air conditioner ducts and removes mould, with camera pictures before and after.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Mould and duct cleaning with proof"
+model = "orders"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2C"
+
+[inputs.base]
+price = { value = 698, unit = "AED incl. VAT", basis = "evidence", claim = "C-78", note = "two air conditioners at AED 349 each" }
+unit_cost = { value = 220, unit = "AED", basis = "illustrative" }
+delivery_cost = { value = 40, unit = "AED", basis = "illustrative" }
+return_rate = { value = 0.04, unit = "share", basis = "illustrative" }
+recovered_share = { value = 0, unit = "share", basis = "illustrative" }
+payment_fee_rate = { value = 0.029, unit = "share", basis = "evidence", claim = "C-20", note = "2.9% as a share" }
+payment_fee_fixed = { value = 1, unit = "AED", basis = "evidence", claim = "C-20", note = "the fixed part of the same fee" }
+packaging = { value = 10, unit = "AED", basis = "illustrative" }
+cac = { value = 120, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.3, unit = "count", basis = "illustrative" }
+volume = { value = 160, unit = "count", basis = "illustrative" }
+inventory_months = { value = 0, unit = "months", basis = "illustrative" }
+ramp_months = { value = 8, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 350, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 3500, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 1000, unit = "AED", basis = "illustrative" }
+gratuity = { value = 1200, unit = "AED", basis = "illustrative" }
+technology = { value = 1000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 4000, unit = "AED", basis = "illustrative" }
+insurance = { value = 1000, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 1000, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 0, unit = "AED", basis = "illustrative", note = "sells only to consumers, who need no electronic invoice (C-03)" }
+licence_renewal = { value = 1500, unit = "AED", basis = "illustrative" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 20000, unit = "AED", basis = "illustrative" }
+visas_setup = { value = 18000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 12000, unit = "AED", basis = "illustrative" }
+equipment = { value = 45000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 8, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.6, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 349, unit = "AED incl. VAT", basis = "evidence", claim = "C-78", note = "one air conditioner" }
+unit_cost = { value = 160, unit = "AED", basis = "illustrative" }
+cac = { value = 170, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.1, unit = "count", basis = "illustrative" }
+volume = { value = 90, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 1100, unit = "AED incl. VAT", basis = "illustrative" }
+unit_cost = { value = 300, unit = "AED", basis = "illustrative" }
+cac = { value = 90, unit = "AED", basis = "illustrative" }
+orders_per_customer = { value = 1.6, unit = "count", basis = "illustrative" }
+volume = { value = 260, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 550, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 45
+differentiation = 30
+
+[[risks]]
+category = "competition"
+description = "A large app sells the same visit from AED 349 (C-78)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell the proof and the guarantee, not the cleaning"
+owner = "Founder"
+residual = "Price pressure stays"
+warning_sign = "More than half of the customers mention the app's price"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "market"
+description = "Demand is high in summer and low in winter (C-79)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Offer yearly visits in spring at a lower price"
+owner = "Founder"
+residual = "Winter stays weak"
+warning_sign = "Bookings fall by half in November"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "operational"
+description = "Two technicians and a van stand still between visits"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Serve one group of communities a day"
+owner = "Founder"
+residual = "Traffic takes time"
+warning_sign = "Fewer than three visits a day per team"
+critical = true
+stress = "S-5"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Search adverts for home services are expensive"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Work with building managers and property managers"
+owner = "Founder"
+residual = "Partners ask for a share"
+warning_sign = "Cost per customer above AED 170"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "regulatory"
+description = "Chemicals against mould may need approval"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Confirm the approved products before buying any"
+owner = "Founder"
+residual = "Rules differ by product"
+warning_sign = "The municipality asks for a pest control licence"
+critical = false
+stress = "S-7"
+
+[[risks]]
+category = "cash_flow"
+description = "Van and machines are paid before the first visit"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Use a subcontractor for the first season"
+owner = "Founder"
+residual = "Set-up money is lost if the test fails"
+warning_sign = "Cash below four months of costs"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "supplier"
+description = "Good technicians leave for a large app"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Pay per finished visit with a bonus for good ratings"
+owner = "Founder"
+residual = "Training starts again with each new person"
+warning_sign = "A technician leaves within six months"
+critical = false
+stress = "S-5"

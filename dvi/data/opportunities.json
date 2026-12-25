@@ -1,0 +1,4965 @@
+[
+ {
+  "id": "O-001",
+  "name": "Home inspections at handover and when tenants move",
+  "sector": "Property services",
+  "customer": "Buyers of new homes, landlords and tenants",
+  "need": "A buyer has little time to find faults before taking the keys, and tenants and landlords argue later about who caused damage.",
+  "struggle": "Inspectors mostly serve buyers of new homes. Few offer a neutral, dated report for tenants and landlords at a low price.",
+  "earns": "A fixed price per inspection. Published prices start at AED 1,500 for a new studio (C-37).",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Independent inspectors check new homes, and separate inventory clerks record the state of a rental at move-in and move-out.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Sell to buyers during the record handovers, then offer cheaper move-in and move-out reports to the same landlords.",
+  "against": "Many firms already inspect new homes. Handovers may fall after 2027, and tenants may refuse to pay for a report.",
+  "reopen": "If deposit rules change, or when 2027 handover figures appear.",
+  "evidence": {
+   "demand": [
+    "C-35",
+    "C-36",
+    "C-44",
+    "C-46"
+   ],
+   "market": [
+    "C-35",
+    "C-39"
+   ],
+   "whitespace": [
+    "C-37",
+    "C-38"
+   ],
+   "profit": [
+    "C-37",
+    "C-38"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 72,
+   "market": 62,
+   "whitespace": 45,
+   "profit": 60,
+   "capital": 75,
+   "operations": 65,
+   "scale": 45,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "5-home-inspection"
+ },
+ {
+  "id": "O-002",
+  "name": "Property management for owners who live abroad",
+  "sector": "Property services",
+  "customer": "Owners of one or two homes who live outside Dubai",
+  "need": "More than four in ten investors live elsewhere (C-40). They need someone to find tenants, collect rent and handle repairs.",
+  "struggle": "Agencies earn more from sales than from management, so small owners may get slow answers and surprise mark-ups on repairs.",
+  "earns": "A yearly fee per home, today 5–8% of the rent (C-41) or a fixed AED 3,950–5,000 (C-43).",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online letting agents charge a flat fee and show every repair quote to the owner.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A flat yearly fee, no mark-up on repairs, photos after each visit and reports in Hindi, Russian or Mandarin.",
+  "against": "Fees are low, rents are falling, and the real estate regulator must license the activity.",
+  "reopen": "If rents fall further, or once the licence conditions are confirmed.",
+  "evidence": {
+   "demand": [
+    "C-39",
+    "C-40"
+   ],
+   "market": [
+    "C-35",
+    "C-39"
+   ],
+   "whitespace": [
+    "C-41",
+    "C-42",
+    "C-43"
+   ],
+   "profit": [
+    "C-43",
+    "C-41"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 68,
+   "market": 68,
+   "whitespace": 40,
+   "profit": 45,
+   "capital": 55,
+   "operations": 50,
+   "scale": 55,
+   "regulation": 40
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "8-property-management"
+ },
+ {
+  "id": "O-003",
+  "name": "One-stop help for tenants who change homes",
+  "sector": "Property services",
+  "customer": "Tenants moving to a cheaper or better home",
+  "need": "New rental contracts jumped 48.6% in a quarter (C-44). Movers juggle the lease, utilities, movers, cleaning and the old deposit.",
+  "struggle": "Each step has its own provider and nobody owns the whole move.",
+  "earns": "A package price plus commission from movers and cleaners.",
+  "abroad": {
+   "country": "United States",
+   "model": "Moving concierges are paid by landlords and suppliers to arrange a tenant's whole move.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Start with moves inside one group of communities and add the move-out report.",
+  "against": "People move rarely, so every customer must be won anew. Commissions from movers are small.",
+  "reopen": "If movers or landlords agree to pay per customer.",
+  "evidence": {
+   "demand": [
+    "C-44",
+    "C-45"
+   ],
+   "market": [
+    "C-44"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 55,
+   "whitespace": 50,
+   "profit": 35,
+   "capital": 75,
+   "operations": 55,
+   "scale": 35,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-004",
+  "name": "Rent checks and lower-rent letters for tenants",
+  "sector": "Property services",
+  "customer": "Tenants with a renewal in the next three months",
+  "need": "Rents are falling, and 21.4% of deals already ended lower (C-45), but most tenants do not know what to ask for.",
+  "struggle": "Free rent calculators show a range. They do not write to the landlord or follow up.",
+  "earns": "A small fixed fee, or a share of the first year's saving.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Tenant services claim back excess rent and keep a share of the money.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Send the evidence and a letter in English and Arabic within a day, and pass disputes to a licensed lawyer.",
+  "against": "Legal advice needs a licence, tenants can ask for free, and the need ends when rents rise again.",
+  "reopen": "Each quarter, while the share of lower rents keeps rising.",
+  "evidence": {
+   "demand": [
+    "C-45"
+   ],
+   "market": [
+    "C-45"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 40,
+   "whitespace": 55,
+   "profit": 40,
+   "capital": 80,
+   "operations": 60,
+   "scale": 40,
+   "regulation": 35
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-005",
+  "name": "Yearly checks of building service charges for owners",
+  "sector": "Property services",
+  "customer": "Owners' groups in towers and villa communities",
+  "need": "Owners often do not know whether the yearly building charge is fair or what it pays for.",
+  "struggle": "Auditors work for management companies, not for single owners.",
+  "earns": "A fixed fee per building, or a share of what is saved.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Surveyors challenge service charges for groups of flat owners.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Compare a building's budget with the official index and explain it in plain words.",
+  "against": "Owners rarely act together, and the regulator already approves budgets.",
+  "reopen": "If several owners' groups ask for it.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 40,
+   "whitespace": 60,
+   "profit": 45,
+   "capital": 75,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-006",
+  "name": "Short-let management for single owners",
+  "sector": "Property services",
+  "customer": "Owners who rent by the night",
+  "need": "Dubai has 33,795 short-let listings (C-47), and many owners cannot clean, price and answer guests themselves.",
+  "struggle": "Large managers struggle when travel stops. Silkhaus reportedly planned to stop managing holiday homes in the UAE (C-48).",
+  "earns": "A share of the booking income.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Local hosts manage neighbours' homes for a share of each booking.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Only take homes that also suit monthly stays, so income does not stop when tourists do.",
+  "against": "Visitors fell from 19.59 million in 2025 (C-113) to 9.68 million in ten months of 2026 (C-112). A funded rival left.",
+  "reopen": "When occupancy stays above 75% for two quarters.",
+  "evidence": {
+   "demand": [
+    "C-47",
+    "C-112"
+   ],
+   "market": [
+    "C-47",
+    "C-113"
+   ],
+   "whitespace": [
+    "C-48",
+    "C-47"
+   ],
+   "profit": [
+    "C-41"
+   ]
+  },
+  "ratings": {
+   "demand": 38,
+   "market": 40,
+   "whitespace": 35,
+   "profit": 40,
+   "capital": 60,
+   "operations": 45,
+   "scale": 40,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-007",
+  "name": "Monthly rent payments without cheques",
+  "sector": "Property services",
+  "customer": "Tenants who cannot pay a quarter or a year in advance",
+  "need": "Rent is often due in one to four cheques, which strains families.",
+  "struggle": "Banks and a few start-ups offer monthly plans, with checks and fees.",
+  "earns": "A fee of a few percent on each payment.",
+  "abroad": {
+   "country": "United States",
+   "model": "Rent-splitting services pay the landlord on time and collect from the tenant in parts.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Would need a licensed finance partner that carries the risk.",
+  "against": "Lending is regulated, needs large capital and a funded local firm already does it.",
+  "reopen": "If a licensed bank looks for a partner to bring tenants.",
+  "evidence": {},
+  "ratings": {
+   "demand": 60,
+   "market": 55,
+   "whitespace": 25,
+   "profit": 40,
+   "capital": 10,
+   "operations": 30,
+   "scale": 60,
+   "regulation": 15
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-008",
+  "name": "Defect repair crews for newly built homes",
+  "sector": "Construction and infrastructure",
+  "customer": "Developers and buyers after an inspection",
+  "need": "About 55,600 homes are due this year (C-35), and each inspection ends in a list of faults someone must fix.",
+  "struggle": "Contractors have moved to the next site, so small faults wait for months.",
+  "earns": "A price per item, or a day rate paid by the developer.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Specialist after-care teams fix defects for house builders.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Offer developers a team that closes a fault list within a set number of days.",
+  "against": "Developers hold contractors responsible and pay late. The work ends when handovers slow down.",
+  "reopen": "If a developer offers a paid trial.",
+  "evidence": {
+   "demand": [
+    "C-35",
+    "C-36"
+   ],
+   "market": [
+    "C-35"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 58,
+   "whitespace": 50,
+   "profit": 45,
+   "capital": 45,
+   "operations": 40,
+   "scale": 35,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-009",
+  "name": "Renovation at a fixed price with staged payments",
+  "sector": "Construction and infrastructure",
+  "customer": "Owners who refresh a flat or villa",
+  "need": "Owners fear paying a contractor in advance and seeing the work stop.",
+  "struggle": "Small contractors quote loosely, change the price and rarely give a written programme.",
+  "earns": "A margin on each project.",
+  "abroad": {
+   "country": "United States",
+   "model": "Online renovation firms fix the price, vet contractors and release payment in stages.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Start with bathrooms and kitchens in two building types, so prices can be standard.",
+  "against": "Every home differs, faults eat the margin, and permits from the building slow the work.",
+  "reopen": "If ten owners accept a standard price list.",
+  "evidence": {},
+  "ratings": {
+   "demand": 55,
+   "market": 55,
+   "whitespace": 40,
+   "profit": 40,
+   "capital": 40,
+   "operations": 30,
+   "scale": 35,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-010",
+  "name": "Second opinions on contractor quotes",
+  "sector": "Construction and infrastructure",
+  "customer": "Villa owners planning building work",
+  "need": "Owners cannot tell whether a quote of six figures is fair.",
+  "struggle": "Consultants serve large projects and ignore small ones.",
+  "earns": "A fixed fee per quote checked.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Quantity surveyors sell one-off checks to home owners.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Answer within two days with a line-by-line comparison.",
+  "against": "Few people do large works each year, and many ask friends for free.",
+  "reopen": "If contractors' platforms want to offer it to their users.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 35,
+   "whitespace": 60,
+   "profit": 50,
+   "capital": 85,
+   "operations": 65,
+   "scale": 35,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "LOW",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-011",
+  "name": "Site photo and progress records for small contractors",
+  "sector": "Construction and infrastructure",
+  "customer": "Contractors with 5 to 50 workers",
+  "need": "Payment disputes turn on proof of what was done and when.",
+  "struggle": "Large construction systems are too complex, so teams use chat groups and lose the record.",
+  "earns": "A monthly fee per user.",
+  "abroad": {
+   "country": "United States",
+   "model": "Photo apps for contractors sort site pictures by project and date.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Work through WhatsApp in Hindi, Urdu and Malayalam, because crews already use it.",
+  "against": "Foreign apps are cheap, and small contractors resist monthly fees.",
+  "reopen": "If five contractors pay for a three-month trial.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 45,
+   "whitespace": 35,
+   "profit": 45,
+   "capital": 60,
+   "operations": 60,
+   "scale": 60,
+   "regulation": 80
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-012",
+  "name": "Shared pool of rental machines for small contractors",
+  "sector": "Construction and infrastructure",
+  "customer": "Contractors who need a machine for days",
+  "need": "Small contractors either buy machines that stand idle or call many yards for a price.",
+  "struggle": "Rental yards are scattered and quote by phone.",
+  "earns": "Commission on each rental.",
+  "abroad": {
+   "country": "United States",
+   "model": "Online rental brokers find the nearest machine at one price.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Start with access platforms and generators in two industrial areas.",
+  "against": "Yards guard their customers, and damage disputes are costly.",
+  "reopen": "If three yards agree to publish live prices.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 50,
+   "whitespace": 45,
+   "profit": 40,
+   "capital": 55,
+   "operations": 45,
+   "scale": 50,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-013",
+  "name": "Certified temporary technicians for building works",
+  "sector": "Construction and infrastructure",
+  "customer": "Contractors short of skilled workers",
+  "need": "Contractors need skilled people for short peaks.",
+  "struggle": "Informal labour brings fines, and formal agencies serve large orders.",
+  "earns": "A margin on the day rate.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Labour-hire apps send licensed trades to sites for a shift.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Would need a labour supply licence and accommodation rules.",
+  "against": "Supplying workers is tightly licensed and needs a large bank guarantee.",
+  "reopen": "If a licensed labour supplier wants a digital partner.",
+  "evidence": {},
+  "ratings": {
+   "demand": 55,
+   "market": 55,
+   "whitespace": 40,
+   "profit": 45,
+   "capital": 10,
+   "operations": 25,
+   "scale": 45,
+   "regulation": 15
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-014",
+  "name": "One-day quotes for building materials",
+  "sector": "Business buying and procurement",
+  "customer": "Small contractors and fit-out firms",
+  "need": "Small contractors call many traders for each order and pay more than large firms.",
+  "struggle": "Traders give credit only to known customers, and prices change daily.",
+  "earns": "A margin on each order.",
+  "abroad": {
+   "country": "Saudi Arabia",
+   "model": "BRKZ sells building materials online and secured $31 million (C-105).",
+   "basis": "C-105"
+  },
+  "dubai": "Focus on fit-out materials for flats, which large platforms treat as small orders.",
+  "against": "A funded Gulf rival can undercut, and customers want credit that a small firm cannot give.",
+  "reopen": "If BRKZ or a trader wants a Dubai partner for small orders.",
+  "evidence": {
+   "demand": [
+    "C-105"
+   ],
+   "market": [
+    "C-35"
+   ],
+   "whitespace": [
+    "C-105"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 60,
+   "whitespace": 30,
+   "profit": 35,
+   "capital": 20,
+   "operations": 40,
+   "scale": 50,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-015",
+  "name": "Joint buying for independent restaurants",
+  "sector": "Business buying and procurement",
+  "customer": "Restaurants with one to five branches",
+  "need": "Delivery orders bring roughly 30% less than meals eaten in (C-102), so independents must cut costs.",
+  "struggle": "Large chains get better prices. Single restaurants have no buying power.",
+  "earns": "A membership fee and rebates from suppliers.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Ordering apps connect restaurants and suppliers and charge suppliers.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Begin with packaging and oil, which everyone uses and which keep well.",
+  "against": "Owners change suppliers for tiny savings, and suppliers dislike open prices.",
+  "reopen": "If 20 restaurants commit to a first joint order.",
+  "evidence": {
+   "demand": [
+    "C-102"
+   ],
+   "market": [
+    "C-101"
+   ]
+  },
+  "ratings": {
+   "demand": 52,
+   "market": 50,
+   "whitespace": 45,
+   "profit": 38,
+   "capital": 60,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-016",
+  "name": "Checks on suppliers before paying a deposit",
+  "sector": "Business buying and procurement",
+  "customer": "Small importers and online sellers",
+  "need": "A small buyer who sends a deposit to an unknown trader has little protection.",
+  "struggle": "Credit reports are priced for large firms and say little about small traders.",
+  "earns": "A fee per check.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Credit agencies sell instant reports on companies of any size.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Confirm the licence, the address and past disputes, with a visit if needed.",
+  "against": "Public records are limited, and a wrong report brings a legal claim.",
+  "reopen": "If open licence data become available for commercial use.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 40,
+   "whitespace": 50,
+   "profit": 42,
+   "capital": 75,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-017",
+  "name": "Company cleaning and upkeep contracts by open tender",
+  "sector": "Business buying and procurement",
+  "customer": "Offices, clinics and shops",
+  "need": "Managers renew cleaning contracts without comparing prices.",
+  "struggle": "Prices are hidden and offers cannot be compared.",
+  "earns": "Commission from the winning supplier.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online brokers run quick tenders for office cleaning.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Use one standard list of tasks so that offers are comparable.",
+  "against": "Suppliers go round the platform after the first year.",
+  "reopen": "If suppliers accept a commission for the whole contract period.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 45,
+   "whitespace": 45,
+   "profit": 42,
+   "capital": 70,
+   "operations": 55,
+   "scale": 40,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-018",
+  "name": "Workwear and uniforms on quick reorder",
+  "sector": "Business buying and procurement",
+  "customer": "Clinics, salons and cleaning firms",
+  "need": "New staff need the same uniform within days, in small numbers.",
+  "struggle": "Tailors want large orders, and stock shops do not print logos quickly.",
+  "earns": "A margin on each item.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online workwear shops store a customer's logo and ship single items.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Keep blanks in stock and print the logo within two days.",
+  "against": "Easy to copy, low prices and stock that goes out of date.",
+  "reopen": "If ten clinics share their yearly orders.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 40,
+   "whitespace": 40,
+   "profit": 40,
+   "capital": 50,
+   "operations": 55,
+   "scale": 35,
+   "regulation": 80
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-019",
+  "name": "Office pantry and supplies on one monthly bill",
+  "sector": "Business buying and procurement",
+  "customer": "Offices with 10 to 100 people",
+  "need": "Office managers buy from many shops and collect receipts.",
+  "struggle": "Grocery apps are made for homes, and wholesalers want large orders.",
+  "earns": "A margin on goods and a monthly fee.",
+  "abroad": {
+   "country": "Singapore",
+   "model": "Pantry services restock offices each week.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One weekly visit, one tax invoice, no empty shelves.",
+  "against": "Grocery apps add business accounts at no cost.",
+  "reopen": "If offices ask for it during visits for another service.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 42,
+   "whitespace": 30,
+   "profit": 30,
+   "capital": 50,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-020",
+  "name": "Shared storage and packing for small online sellers",
+  "sector": "Logistics and supply chain",
+  "customer": "Sellers with 5 to 50 orders a day",
+  "need": "Small sellers store goods at home, and warehouse rents rose 5.9% (C-100).",
+  "struggle": "Fulfilment firms want volume and long contracts.",
+  "earns": "A fee per shelf and per order packed.",
+  "abroad": {
+   "country": "United States",
+   "model": "Fulfilment networks store and ship for thousands of small shops.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Pay per shelf and per order, with no minimum, next to a self-storage site.",
+  "against": "Needs rent and staff before the first customer. Large firms can lower their minimum.",
+  "reopen": "If 15 sellers sign letters of intent.",
+  "evidence": {
+   "demand": [
+    "C-98"
+   ],
+   "market": [
+    "C-100"
+   ],
+   "whitespace": [
+    "C-98"
+   ],
+   "profit": [
+    "C-21"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 55,
+   "whitespace": 42,
+   "profit": 42,
+   "capital": 30,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-021",
+  "name": "Monitoring devices for delivery bike fleets",
+  "sector": "Logistics and supply chain",
+  "customer": "Dubai's delivery companies",
+  "need": "All delivery bikes must carry smart monitoring after June 2027 (C-72). Dubai has 2,948 delivery companies (C-73).",
+  "struggle": "Small fleets have no technical staff to fit devices and read reports.",
+  "earns": "An installation fee per bike and a monthly report fee.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Dash-cam and tracker installers serve small vehicle fleets.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Fit the approved device and send owners a weekly list of risky riders.",
+  "against": "The transport authority runs the monitoring platform itself. It may name its own supplier and give the reports free of charge.",
+  "reopen": "When the authority publishes who may supply and fit the devices.",
+  "evidence": {
+   "demand": [
+    "C-72",
+    "C-73"
+   ],
+   "market": [
+    "C-73"
+   ],
+   "regulation": [
+    "C-72"
+   ]
+  },
+  "ratings": {
+   "demand": 66,
+   "market": 52,
+   "whitespace": 35,
+   "profit": 45,
+   "capital": 55,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-022",
+  "name": "Returns handling for online shops",
+  "sector": "Logistics and supply chain",
+  "customer": "Online shops selling fashion and electronics",
+  "need": "Returned goods must be collected, checked and put back on sale.",
+  "struggle": "Couriers bring parcels back but do not check or repack them.",
+  "earns": "A fee per returned item.",
+  "abroad": {
+   "country": "United States",
+   "model": "Return networks collect, check and sort items for many shops.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Add it to shared storage rather than sell it alone.",
+  "against": "Too few returns per shop, and large shops do it themselves.",
+  "reopen": "If a courier wants a partner.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 42,
+   "whitespace": 45,
+   "profit": 38,
+   "capital": 45,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-023",
+  "name": "Customs paperwork for first-time importers",
+  "sector": "Logistics and supply chain",
+  "customer": "Small traders and online sellers",
+  "need": "A first import fails on product codes, approvals and registration.",
+  "struggle": "Customs brokers serve regular shippers and explain little.",
+  "earns": "A fixed fee per shipment.",
+  "abroad": {
+   "country": "Singapore",
+   "model": "Digital forwarders guide small importers step by step.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A checklist and a named person for each product type.",
+  "against": "Brokers must be licensed, and customers import only a few times.",
+  "reopen": "If a licensed broker offers a referral fee.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 45,
+   "whitespace": 45,
+   "profit": 45,
+   "capital": 70,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 40
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-024",
+  "name": "Chilled delivery for small food makers",
+  "sector": "Logistics and supply chain",
+  "customer": "Home bakers and small food brands",
+  "need": "Small food makers lose stock when it travels without cooling.",
+  "struggle": "Chilled couriers have high minimum orders.",
+  "earns": "A fee per drop.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Chilled courier networks share vans between small brands.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Fixed routes twice a day in three districts.",
+  "against": "Vehicles need approval, and half-empty vans lose money.",
+  "reopen": "If 20 brands on one route sign up.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 42,
+   "whitespace": 45,
+   "profit": 32,
+   "capital": 30,
+   "operations": 35,
+   "scale": 35,
+   "regulation": 40
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "HIGH",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-025",
+  "name": "Home nursing and care for older residents",
+  "sector": "Healthcare and wellness",
+  "customer": "Families with a parent aged 60 or over",
+  "need": "Dubai has 144,032 residents aged 60 and above (C-84), and families want care at home.",
+  "struggle": "Care is sold by the visit, with changing nurses and little news for the family.",
+  "earns": "Monthly care packages.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Technology-led home care firms plan visits and warn families early.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Named carers, a weekly note to the children, and doctors as partners.",
+  "against": "Licensed companies already grew from 203 to 249 in a year (C-83). Licences, nurses and a medical director cost a lot.",
+  "reopen": "If a licensed operator wants a partner for families.",
+  "evidence": {
+   "demand": [
+    "C-83",
+    "C-84"
+   ],
+   "market": [
+    "C-83",
+    "C-84"
+   ],
+   "whitespace": [
+    "C-83"
+   ]
+  },
+  "ratings": {
+   "demand": 64,
+   "market": 52,
+   "whitespace": 30,
+   "profit": 45,
+   "capital": 15,
+   "operations": 25,
+   "scale": 45,
+   "regulation": 20
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-026",
+  "name": "Weight-loss support next to prescribed medicine",
+  "sector": "Healthcare and wellness",
+  "customer": "Adults on weight-loss medicine",
+  "need": "Pills cost about $150 a month (C-85) and work best with changes in food and habits.",
+  "struggle": "Clinics prescribe and then leave patients alone.",
+  "earns": "A monthly fee, sold with a licensed clinic.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online clinics combine medicine with coaching for a monthly price.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Coaching in several languages for the clinic's own patients.",
+  "against": "Health advice and adverts are regulated, and clinics can add coaching themselves.",
+  "reopen": "If a licensed clinic pays for a pilot.",
+  "evidence": {
+   "demand": [
+    "C-121"
+   ],
+   "market": [
+    "C-121"
+   ],
+   "profit": [
+    "C-85"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 58,
+   "whitespace": 45,
+   "profit": 50,
+   "capital": 55,
+   "operations": 40,
+   "scale": 50,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-027",
+  "name": "Care for parents in India, paid for from Dubai",
+  "sector": "Healthcare and wellness",
+  "customer": "Indian residents of Dubai with parents at home",
+  "need": "Children abroad worry about parents who live alone and cannot check on them.",
+  "struggle": "Relatives help until they cannot. Local agencies do not report to children abroad.",
+  "earns": "A monthly fee per parent.",
+  "abroad": {
+   "country": "India",
+   "model": "Elder-care firms offer visits, doctors and emergency help to families abroad.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Sell in Dubai, deliver through an Indian partner, and report after each visit.",
+  "against": "Indian firms already sell directly to families abroad.",
+  "reopen": "If an Indian care firm wants a sales partner in the Gulf.",
+  "evidence": {},
+  "ratings": {
+   "demand": 58,
+   "market": 58,
+   "whitespace": 40,
+   "profit": 45,
+   "capital": 70,
+   "operations": 45,
+   "scale": 55,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "HIGH",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-028",
+  "name": "Therapy in South Asian languages",
+  "sector": "Healthcare and wellness",
+  "customer": "Residents who prefer Hindi, Urdu, Malayalam or Tagalog",
+  "need": "Talking about stress is easier in one's own language.",
+  "struggle": "Clinics are costly and mostly work in English and Arabic.",
+  "earns": "A price per session, and contracts with employers.",
+  "abroad": {
+   "country": "India",
+   "model": "Online therapy platforms match people by language and price.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Work through a licensed clinic, with sessions in the evening.",
+  "against": "Only licensed professionals may treat, and they are scarce.",
+  "reopen": "If employers agree to pay for a trial group.",
+  "evidence": {},
+  "ratings": {
+   "demand": 55,
+   "market": 50,
+   "whitespace": 55,
+   "profit": 42,
+   "capital": 45,
+   "operations": 35,
+   "scale": 45,
+   "regulation": 20
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "HIGH",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-029",
+  "name": "Physiotherapy visits for warehouses and offices",
+  "sector": "Healthcare and wellness",
+  "customer": "Employers with desk or lifting jobs",
+  "need": "Back pain costs working days.",
+  "struggle": "Clinics wait for patients to come, long after the pain started.",
+  "earns": "A day rate paid by the employer.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Occupational health firms visit work sites each month.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Start with logistics firms in one industrial zone.",
+  "against": "Employers see it as a benefit they can cut first.",
+  "reopen": "If an insurer offers to share the cost.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 38,
+   "whitespace": 50,
+   "profit": 42,
+   "capital": 50,
+   "operations": 40,
+   "scale": 35,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-030",
+  "name": "Stress and health checks for companies",
+  "sector": "Healthcare and wellness",
+  "customer": "Employers with 50 to 500 people",
+  "need": "Staff stress leads to absence and people leaving.",
+  "struggle": "Yearly wellness days change little.",
+  "earns": "A yearly contract per employee.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Employers buy mental health check-ins as a service.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Short surveys, manager training and a licensed clinic behind it.",
+  "against": "Benefits are hard to prove, and they are the first thing cut in a weak year (C-115).",
+  "reopen": "If employers must report on it by law.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 45,
+   "whitespace": 40,
+   "profit": 45,
+   "capital": 60,
+   "operations": 50,
+   "scale": 50,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-031",
+  "name": "Mid-price tutoring with checked tutors",
+  "sector": "Education and training",
+  "customer": "Parents of pupils in years 9 to 13",
+  "need": "In one study 63% of final-year pupils had private tutoring (C-61). One parent was asked for AED 500 an hour (C-62).",
+  "struggle": "Parents find tutors by word of mouth and cannot check their permit, record or results.",
+  "earns": "A price per lesson, of which the tutor keeps most.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online tutoring platforms check tutors and publish prices and reviews.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Only tutors with the free permit (C-63), small groups to halve the price, and a report after each lesson.",
+  "against": "Good tutors go round the agency, and established centres already compete.",
+  "reopen": "Before each exam season.",
+  "evidence": {
+   "demand": [
+    "C-61",
+    "C-64"
+   ],
+   "market": [
+    "C-65",
+    "C-66",
+    "C-64"
+   ],
+   "whitespace": [
+    "C-62"
+   ],
+   "profit": [
+    "C-62"
+   ],
+   "capital": [
+    "C-10"
+   ],
+   "regulation": [
+    "C-63"
+   ]
+  },
+  "ratings": {
+   "demand": 72,
+   "market": 66,
+   "whitespace": 40,
+   "profit": 45,
+   "capital": 70,
+   "operations": 55,
+   "scale": 45,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "9-tutoring"
+ },
+ {
+  "id": "O-032",
+  "name": "Homework clubs inside residential communities",
+  "sector": "Education and training",
+  "customer": "Parents who both work",
+  "need": "Children finish school hours before their parents finish work.",
+  "struggle": "After-school clubs sit at school, and nannies cannot help with homework.",
+  "earns": "A monthly fee per child.",
+  "abroad": {
+   "country": "Singapore",
+   "model": "Student care centres in housing blocks look after pupils until evening.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Rent a community room in the afternoon and keep groups small.",
+  "against": "Working with children needs approval from the education authority and safe rooms.",
+  "reopen": "If a community developer offers a room.",
+  "evidence": {
+   "demand": [
+    "C-64",
+    "C-67"
+   ],
+   "market": [
+    "C-64"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 55,
+   "whitespace": 58,
+   "profit": 42,
+   "capital": 45,
+   "operations": 40,
+   "scale": 45,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-033",
+  "name": "Learning-support assistants for pupils with extra needs",
+  "sector": "Education and training",
+  "customer": "Parents of children who need one-to-one help",
+  "need": "Families often pay for a support assistant on top of school fees.",
+  "struggle": "Assistants are found informally, with uneven training and no cover when ill.",
+  "earns": "A placement fee and a monthly service fee.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Funded programmes pay trained support workers for children.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Train and check assistants, and guarantee a replacement within a day.",
+  "against": "Families already carry high costs, and rules on who may work in schools differ.",
+  "reopen": "If schools agree on one standard for assistants.",
+  "evidence": {},
+  "ratings": {
+   "demand": 58,
+   "market": 45,
+   "whitespace": 55,
+   "profit": 40,
+   "capital": 60,
+   "operations": 40,
+   "scale": 40,
+   "regulation": 35
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "HIGH",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-034",
+  "name": "Entrance exam coaching for Indian pupils in small groups",
+  "sector": "Education and training",
+  "customer": "Pupils preparing for Indian entrance exams",
+  "need": "Pupils need weekly coaching to compete with those in India.",
+  "struggle": "Large centres teach in big groups far from home.",
+  "earns": "A yearly course fee.",
+  "abroad": {
+   "country": "India",
+   "model": "Coaching chains prepare hundreds of thousands of pupils.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Local groups of six with recorded lessons from India.",
+  "against": "The large Indian chains already teach in the Gulf and own the brand.",
+  "reopen": "If a chain looks for local partners.",
+  "evidence": {
+   "demand": [
+    "C-64"
+   ],
+   "market": [
+    "C-64"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 50,
+   "whitespace": 25,
+   "profit": 45,
+   "capital": 50,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-035",
+  "name": "Online courses on money-laundering rules",
+  "sector": "Education and training",
+  "customer": "Property brokers and gold dealers",
+  "need": "Dubai has 32,294 registered brokers (C-50), and staff training is part of the required procedures (C-53).",
+  "struggle": "Courses are general, in English only, and give no proof for inspectors.",
+  "earns": "A price per person per year.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online providers sell short yearly courses to estate agents.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Forty minutes, five languages, and a certificate file ready for an inspector.",
+  "against": "Cheap to copy, and the authority may offer free training.",
+  "reopen": "If it can be bundled with the compliance service.",
+  "evidence": {
+   "demand": [
+    "C-53",
+    "C-52"
+   ],
+   "market": [
+    "C-50"
+   ],
+   "capital": [
+    "C-10"
+   ],
+   "regulation": [
+    "C-53"
+   ]
+  },
+  "ratings": {
+   "demand": 62,
+   "market": 48,
+   "whitespace": 45,
+   "profit": 50,
+   "capital": 85,
+   "operations": 70,
+   "scale": 55,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": "14-aml-courses"
+ },
+ {
+  "id": "O-036",
+  "name": "Short practical courses for repair technicians",
+  "sector": "Education and training",
+  "customer": "Technicians and the firms that hire them",
+  "need": "Repair firms cannot find people who can diagnose modern air conditioners.",
+  "struggle": "Training centres teach theory, or belong to one brand.",
+  "earns": "A course fee paid by employers.",
+  "abroad": {
+   "country": "India",
+   "model": "Skill centres train repair workers in weeks and place them.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Two-week courses in Hindi and Urdu with a job at the end.",
+  "against": "Training institutes need approval, a workshop and equipment.",
+  "reopen": "If two large repair firms promise to hire.",
+  "evidence": {},
+  "ratings": {
+   "demand": 52,
+   "market": 45,
+   "whitespace": 50,
+   "profit": 40,
+   "capital": 30,
+   "operations": 40,
+   "scale": 40,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-037",
+  "name": "E-invoicing and monthly bookkeeping for small companies",
+  "sector": "Financial and professional services",
+  "customer": "Small companies that sell to other companies",
+  "need": "Small firms must appoint an e-invoicing provider by 31 March 2027 and start by 1 July 2027 (C-01).",
+  "struggle": "Software is easy to buy. Few people sort out messy records and stay to keep them right.",
+  "earns": "A monthly fee. Meydan charges AED 1,000 (C-15) and BesTax starts at AED 550 (C-16).",
+  "abroad": {
+   "country": "Singapore",
+   "model": "Online accounting firms combine software and accountants for a monthly price.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Use the legal deadline as the reason to call, and serve one trade only.",
+  "against": "93 accredited providers (C-34) and many bookkeepers compete, and the deadline passes in July 2027.",
+  "reopen": "After the July 2027 deadline.",
+  "evidence": {
+   "demand": [
+    "C-01",
+    "C-02",
+    "C-89"
+   ],
+   "market": [
+    "C-28",
+    "C-29",
+    "C-14"
+   ],
+   "whitespace": [
+    "C-34",
+    "C-16"
+   ],
+   "profit": [
+    "C-15",
+    "C-16"
+   ],
+   "capital": [
+    "C-10",
+    "C-11"
+   ],
+   "regulation": [
+    "C-01"
+   ]
+  },
+  "ratings": {
+   "demand": 74,
+   "market": 68,
+   "whitespace": 35,
+   "profit": 60,
+   "capital": 60,
+   "operations": 60,
+   "scale": 50,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": "1-e-invoicing"
+ },
+ {
+  "id": "O-038",
+  "name": "Money-laundering compliance for brokers and gold dealers",
+  "sector": "Financial and professional services",
+  "customer": "Property brokers, gold dealers and company service providers",
+  "need": "Inspectors found 1,063 breaches in one half-year and fined over AED 42 million (C-51). Brokers need written procedures (C-53).",
+  "struggle": "Services are priced for mid-sized firms, from AED 60,000 a year (C-54). A typical broker office has a handful of people.",
+  "earns": "A monthly fee for files, checks, training and reports.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Specialists run identity checks and files for estate agents, where 194 agents were fined in six months (C-55).",
+   "basis": "C-55"
+  },
+  "dubai": "A small fixed monthly price, made for offices with fewer than ten brokers, with files ready for an inspection.",
+  "against": "The independent officer may have to be a person inside the firm, and free screening software exists.",
+  "reopen": "When the ministry clarifies who may act as an outside officer.",
+  "evidence": {
+   "demand": [
+    "C-51",
+    "C-52",
+    "C-53"
+   ],
+   "market": [
+    "C-49",
+    "C-50"
+   ],
+   "whitespace": [
+    "C-54"
+   ],
+   "profit": [
+    "C-54"
+   ],
+   "capital": [
+    "C-10"
+   ],
+   "regulation": [
+    "C-53"
+   ]
+  },
+  "ratings": {
+   "demand": 76,
+   "market": 60,
+   "whitespace": 58,
+   "profit": 60,
+   "capital": 65,
+   "operations": 55,
+   "scale": 55,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "6-aml-service"
+ },
+ {
+  "id": "O-039",
+  "name": "Chasing late invoices for small companies",
+  "sector": "Financial and professional services",
+  "customer": "Small companies that sell on credit",
+  "need": "About two in five business invoices are paid late (C-56), and 36% of small firms name cash flow as a challenge (C-87).",
+  "struggle": "Owners dislike asking for money, and debt collectors step in only when the relationship is over.",
+  "earns": "A monthly fee for polite reminders, or a share of what is collected. One collector takes 19.5% (C-57).",
+  "abroad": {
+   "country": "Saudi Arabia",
+   "model": "Ebra, a platform for collecting debts, raised $2 million (C-60).",
+   "basis": "C-60"
+  },
+  "dubai": "Call before the due date in the client's name, in English, Arabic and Hindi, and stop before it becomes debt collection.",
+  "against": "Collecting debts needs a licence (C-58), and funded software firms such as OCTA automate reminders (C-59).",
+  "reopen": "If small firms refuse a monthly fee but accept a share.",
+  "evidence": {
+   "demand": [
+    "C-56",
+    "C-87"
+   ],
+   "market": [
+    "C-28"
+   ],
+   "whitespace": [
+    "C-57",
+    "C-59"
+   ],
+   "profit": [
+    "C-57"
+   ],
+   "capital": [
+    "C-10"
+   ],
+   "regulation": [
+    "C-58"
+   ]
+  },
+  "ratings": {
+   "demand": 70,
+   "market": 62,
+   "whitespace": 50,
+   "profit": 55,
+   "capital": 70,
+   "operations": 60,
+   "scale": 50,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "7-invoice-chasing"
+ },
+ {
+  "id": "O-040",
+  "name": "Low-cost corporate tax returns",
+  "sector": "Financial and professional services",
+  "customer": "Companies under AED 3 million in revenue",
+  "need": "About 640,000 firms are registered for corporate tax (C-89) and must file every year.",
+  "struggle": "Little is wrong with today's offers. Prices are already very low.",
+  "earns": "A fee per return.",
+  "abroad": {
+   "country": "India",
+   "model": "Online tax filing firms earn from extra services, not from the return.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Only useful as a way to win bookkeeping customers.",
+  "against": "One firm files for AED 500 (C-90) and another for free (C-91).",
+  "reopen": "Only together with bookkeeping.",
+  "evidence": {
+   "demand": [
+    "C-89",
+    "C-95"
+   ],
+   "market": [
+    "C-89"
+   ],
+   "whitespace": [
+    "C-90",
+    "C-91"
+   ],
+   "profit": [
+    "C-90",
+    "C-91"
+   ],
+   "regulation": [
+    "C-95"
+   ]
+  },
+  "ratings": {
+   "demand": 68,
+   "market": 62,
+   "whitespace": 10,
+   "profit": 15,
+   "capital": 75,
+   "operations": 60,
+   "scale": 40,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-041",
+  "name": "Part-time finance manager for growing firms",
+  "sector": "Financial and professional services",
+  "customer": "Companies with 10 to 50 people",
+  "need": "Rising costs and cash flow are common worries (C-87), but a full-time finance manager is too expensive.",
+  "struggle": "Accountants report the past. Few explain next month's cash.",
+  "earns": "A monthly fee for a fixed number of days.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Virtual finance chiefs serve several small firms at once.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A one-page cash forecast every week, on top of the client's own bookkeeper.",
+  "against": "It depends on a few senior people, and trust takes time.",
+  "reopen": "If bookkeeping clients ask for more.",
+  "evidence": {
+   "demand": [
+    "C-87"
+   ],
+   "market": [
+    "C-28",
+    "C-29"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 58,
+   "whitespace": 48,
+   "profit": 58,
+   "capital": 80,
+   "operations": 55,
+   "scale": 35,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": "16-finance-manager"
+ },
+ {
+  "id": "O-042",
+  "name": "Wills and estate papers for expatriate families",
+  "sector": "Financial and professional services",
+  "customer": "Families with property or children in Dubai",
+  "need": "Without papers, a death can freeze accounts and leave children's care unclear.",
+  "struggle": "Law firms are expensive, and cheap templates may not be accepted.",
+  "earns": "A fixed fee per will and a yearly update fee.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online will writers turned a legal visit into a short form and a call.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A guided form and a licensed lawyer who signs off.",
+  "against": "Legal advice needs a licence, and people put the topic off.",
+  "reopen": "If a licensed law firm wants a partner for simple cases.",
+  "evidence": {},
+  "ratings": {
+   "demand": 55,
+   "market": 48,
+   "whitespace": 40,
+   "profit": 50,
+   "capital": 65,
+   "operations": 50,
+   "scale": 45,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-043",
+  "name": "Loan and grant applications for small companies",
+  "sector": "Financial and professional services",
+  "customer": "Small companies refused by a bank",
+  "need": "Only about 4% of bank loans go to small and medium companies (C-94).",
+  "struggle": "Brokers promise approval and ask for money first.",
+  "earns": "A fee when the loan is paid out.",
+  "abroad": {
+   "country": "India",
+   "model": "Loan platforms prepare a file once and send it to many lenders.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Prepare a clean file and send it to lenders who accept small firms.",
+  "against": "Lenders say no whoever prepares the file, and brokers may need a licence.",
+  "reopen": "If two lenders agree to pay for good files.",
+  "evidence": {
+   "demand": [
+    "C-94",
+    "C-87"
+   ],
+   "market": [
+    "C-94"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 55,
+   "whitespace": 42,
+   "profit": 42,
+   "capital": 75,
+   "operations": 50,
+   "scale": 45,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-044",
+  "name": "Insurance comparison for small companies",
+  "sector": "Financial and professional services",
+  "customer": "Companies buying health and liability cover",
+  "need": "Owners renew cover without comparing it.",
+  "struggle": "Comparison sites focus on cars and private health.",
+  "earns": "Commission from insurers.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Comparison sites cover business insurance as well as cars.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Would have to work under a licensed broker.",
+  "against": "Broker licences need capital, and established sites can add the product.",
+  "reopen": "If a licensed broker offers a share.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 50,
+   "whitespace": 30,
+   "profit": 45,
+   "capital": 25,
+   "operations": 40,
+   "scale": 55,
+   "regulation": 15
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-045",
+  "name": "Answering and booking service for small service firms",
+  "sector": "Help for small companies",
+  "customer": "Clinics, salons, repair firms and garages",
+  "need": "Finding new customers is the challenge small firms name most, at 75% (C-86), yet calls and messages go unanswered in busy hours.",
+  "struggle": "Agencies sell adverts and leave the replies to the owner. Chat software needs someone to set it up.",
+  "earns": "A monthly fee per firm, and a price per extra booking.",
+  "abroad": {
+   "country": "United States",
+   "model": "Messaging platforms for local firms answer enquiries and ask for reviews.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Answer WhatsApp and calls in four languages within two minutes, with software and a person behind it.",
+  "against": "Software gets cheaper each month, 57% already use AI (C-88), and small firms cancel quickly.",
+  "reopen": "If trial firms keep paying after three months.",
+  "evidence": {
+   "demand": [
+    "C-86"
+   ],
+   "market": [
+    "C-28",
+    "C-92"
+   ],
+   "whitespace": [
+    "C-88"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 68,
+   "market": 64,
+   "whitespace": 38,
+   "profit": 50,
+   "capital": 75,
+   "operations": 60,
+   "scale": 55,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "11-booking-desk"
+ },
+ {
+  "id": "O-046",
+  "name": "Customer finding paid per finished job",
+  "sector": "Help for small companies",
+  "customer": "Repair, cleaning and moving firms",
+  "need": "Small firms want customers, not adverts (C-86).",
+  "struggle": "Agencies charge whether or not a customer comes.",
+  "earns": "A fixed fee for each finished job.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Trade platforms sell leads to local tradespeople.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Charge only when the job is done and paid.",
+  "against": "Adverts cost money first, large apps bid for the same searches, and proof of the job is hard.",
+  "reopen": "If the booking service shows what a job is worth.",
+  "evidence": {
+   "demand": [
+    "C-86",
+    "C-80"
+   ],
+   "market": [
+    "C-28",
+    "C-80"
+   ],
+   "whitespace": [
+    "C-80"
+   ]
+  },
+  "ratings": {
+   "demand": 62,
+   "market": 60,
+   "whitespace": 30,
+   "profit": 40,
+   "capital": 55,
+   "operations": 50,
+   "scale": 50,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-047",
+  "name": "Finding and keeping Emirati staff",
+  "sector": "Help for small companies",
+  "customer": "Private companies with 50 workers or more",
+  "need": "Each unfilled target job costs AED 108,000 (C-93).",
+  "struggle": "Recruiters fill the seat and leave. Nobody helps the new hire and the manager stay together.",
+  "earns": "A fee per hire who stays, and a monthly support fee.",
+  "abroad": {
+   "country": "Saudi Arabia",
+   "model": "Agencies recruit and coach nationals under similar hiring targets.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Three months of coaching for the hire and the manager, paid only if the person stays.",
+  "against": "Recruitment needs its own licence and guarantee, and the government runs a free matching platform.",
+  "reopen": "Each December and June, when targets fall due.",
+  "evidence": {
+   "demand": [
+    "C-93"
+   ],
+   "regulation": [
+    "C-93"
+   ]
+  },
+  "ratings": {
+   "demand": 68,
+   "market": 50,
+   "whitespace": 38,
+   "profit": 55,
+   "capital": 40,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-048",
+  "name": "First-year package for new companies",
+  "sector": "Help for small companies",
+  "customer": "Owners of newly registered companies",
+  "need": "In nine months 37,373 companies joined the Dubai Chamber (C-92). Each must register for tax, open an account and keep books.",
+  "struggle": "Set-up agents finish once the licence is issued.",
+  "earns": "A yearly package paid monthly.",
+  "abroad": {
+   "country": "Singapore",
+   "model": "Company secretaries sell set-up and the first year's duties together.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Begin the day after the licence, with a calendar of duties and fines (C-95).",
+  "against": "Free zones, banks and set-up agents add the same package, and new firms have little money.",
+  "reopen": "If set-up agents pay for referrals.",
+  "evidence": {
+   "demand": [
+    "C-92",
+    "C-95"
+   ],
+   "market": [
+    "C-92",
+    "C-29"
+   ],
+   "whitespace": [
+    "C-15"
+   ],
+   "profit": [
+    "C-15",
+    "C-16"
+   ],
+   "capital": [
+    "C-10"
+   ],
+   "regulation": [
+    "C-95"
+   ]
+  },
+  "ratings": {
+   "demand": 64,
+   "market": 64,
+   "whitespace": 30,
+   "profit": 48,
+   "capital": 65,
+   "operations": 60,
+   "scale": 50,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": "15-first-year-package"
+ },
+ {
+  "id": "O-049",
+  "name": "Payroll and leave records for small teams",
+  "sector": "Help for small companies",
+  "customer": "Companies with 5 to 20 people",
+  "need": "Small firms calculate leave and end-of-service pay by hand and get it wrong.",
+  "struggle": "Software exists, but owners do not set it up.",
+  "earns": "A monthly fee per employee.",
+  "abroad": {
+   "country": "India",
+   "model": "Payroll software includes the local rules for a few dollars a month.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Only as an extra for bookkeeping customers.",
+  "against": "Software for five people costs less than a lunch, so there is no room for a service fee.",
+  "reopen": "Only together with bookkeeping.",
+  "evidence": {},
+  "ratings": {
+   "demand": 50,
+   "market": 50,
+   "whitespace": 20,
+   "profit": 25,
+   "capital": 80,
+   "operations": 65,
+   "scale": 45,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-050",
+  "name": "Closing a company the right way",
+  "sector": "Help for small companies",
+  "customer": "Owners who stop trading",
+  "need": "A company left open collects fines and blocks the owner's visa.",
+  "struggle": "Agents quote low and add fees later.",
+  "earns": "A fixed price per closure.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Low-cost closure services handle small solvent companies online.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One price with every authority included, agreed in writing.",
+  "against": "A one-time customer who is short of money.",
+  "reopen": "If company closures rise in the official figures.",
+  "evidence": {},
+  "ratings": {
+   "demand": 52,
+   "market": 42,
+   "whitespace": 50,
+   "profit": 48,
+   "capital": 80,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-051",
+  "name": "Government tender help",
+  "sector": "Help for small companies",
+  "customer": "Small suppliers new to public contracts",
+  "need": "Tender rules and forms put small firms off.",
+  "struggle": "Advisers serve large bidders.",
+  "earns": "A fee per bid and a success fee.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Bid writers prepare public tenders for small firms.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Find suitable tenders and prepare the file.",
+  "against": "The best-known support programme is for Emirati-owned firms only, and payment is slow.",
+  "reopen": "If open tenders for small foreign-owned firms grow.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 45,
+   "whitespace": 45,
+   "profit": 42,
+   "capital": 75,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-052",
+  "name": "One-day automation visits for small firms",
+  "sector": "AI, software and automation",
+  "customer": "Owners who tried AI and stopped",
+  "need": "Already 57% of small firms use AI (C-88), mostly for simple writing.",
+  "struggle": "Courses teach tools. Nobody fixes the owner's own three slowest tasks.",
+  "earns": "A day rate and a small monthly upkeep fee.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Freelance automation advisers build small workflows for local firms.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Three finished automations in one day, or no payment.",
+  "against": "It depends on one skilled person, and tools soon do this alone.",
+  "reopen": "If five firms buy a second visit.",
+  "evidence": {
+   "demand": [
+    "C-88",
+    "C-86"
+   ],
+   "market": [
+    "C-28"
+   ],
+   "whitespace": [
+    "C-88"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 55,
+   "whitespace": 42,
+   "profit": 50,
+   "capital": 88,
+   "operations": 60,
+   "scale": 30,
+   "regulation": 80
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-053",
+  "name": "Arabic and English papers for property offices",
+  "sector": "AI, software and automation",
+  "customer": "Broker offices with fewer than ten people",
+  "need": "Brokers write listings, offers and letters in two languages all day. Dubai has 9,785 broker offices (C-49).",
+  "struggle": "General chat tools make mistakes in names, numbers and legal words.",
+  "earns": "A monthly fee per broker.",
+  "abroad": {
+   "country": "United States",
+   "model": "Estate agents pay for writing tools made for listings.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Fill the official forms from one conversation and keep a record for inspections.",
+  "against": "Portals and general tools can copy it quickly.",
+  "reopen": "If the compliance service needs the same records.",
+  "evidence": {
+   "demand": [
+    "C-49",
+    "C-50"
+   ],
+   "market": [
+    "C-49",
+    "C-50"
+   ]
+  },
+  "ratings": {
+   "demand": 54,
+   "market": 50,
+   "whitespace": 40,
+   "profit": 48,
+   "capital": 60,
+   "operations": 60,
+   "scale": 55,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-054",
+  "name": "Lease checks for tenants before signing",
+  "sector": "AI, software and automation",
+  "customer": "People about to sign a rental contract",
+  "need": "Tenants sign without knowing which clauses are unusual. The disputes centre settled 2,350 cases in nine months (C-46).",
+  "struggle": "Lawyers cost too much for one lease.",
+  "earns": "A few dirhams per check, or free for partners.",
+  "abroad": {
+   "country": "United States",
+   "model": "Contract review tools mark risky clauses in minutes.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Compare with the standard contract and explain each change in the tenant's language.",
+  "against": "It is legal advice in disguise, people pay once, and general chat tools do it free.",
+  "reopen": "As a free extra for move-in reports.",
+  "evidence": {
+   "demand": [
+    "C-46",
+    "C-44"
+   ],
+   "market": [
+    "C-44"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 42,
+   "whitespace": 40,
+   "profit": 25,
+   "capital": 80,
+   "operations": 60,
+   "scale": 45,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-055",
+  "name": "Job sheets from voice notes for repair teams",
+  "sector": "AI, software and automation",
+  "customer": "Repair and cleaning firms with 5 to 30 staff",
+  "need": "Technicians hate forms, so invoices go out late or incomplete.",
+  "struggle": "Field software is made for offices, in English.",
+  "earns": "A monthly fee per technician.",
+  "abroad": {
+   "country": "United States",
+   "model": "Field service software runs whole repair companies.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A voice note in Hindi or Urdu becomes a job sheet and an invoice.",
+  "against": "Hard to sell to very small firms, and large products add voice.",
+  "reopen": "If the booking service has 30 repair firms as customers.",
+  "evidence": {},
+  "ratings": {
+   "demand": 50,
+   "market": 48,
+   "whitespace": 48,
+   "profit": 50,
+   "capital": 60,
+   "operations": 50,
+   "scale": 60,
+   "regulation": 80
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-056",
+  "name": "Receipt sorting for tax returns",
+  "sector": "AI, software and automation",
+  "customer": "Freelancers and small shops",
+  "need": "Paper and photo receipts pile up before each tax period.",
+  "struggle": "Accounting software already reads receipts.",
+  "earns": "A monthly fee.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Receipt apps feed accounting software.",
+   "basis": "general knowledge"
+  },
+  "dubai": "None that existing tools do not already offer.",
+  "against": "Crowded and close to free.",
+  "reopen": "Only together with bookkeeping.",
+  "evidence": {
+   "demand": [
+    "C-04"
+   ],
+   "market": [
+    "C-28"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 50,
+   "whitespace": 15,
+   "profit": 25,
+   "capital": 70,
+   "operations": 65,
+   "scale": 50,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-057",
+  "name": "Data-protection packs for small companies",
+  "sector": "AI, software and automation",
+  "customer": "Companies that hold customer data",
+  "need": "A data protection law exists, but its detailed rules could not be found, so nobody can say what a small firm must do.",
+  "struggle": "Large firms buy advice. Small ones wait.",
+  "earns": "A fixed price for documents and a yearly review.",
+  "abroad": {
+   "country": "Germany",
+   "model": "External data protection officers serve many small firms.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Ready texts, a register and one training, in plain words.",
+  "against": "Few will pay before the detailed rules are published.",
+  "reopen": "On the day the detailed rules are published.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 52,
+   "whitespace": 55,
+   "profit": 50,
+   "capital": 85,
+   "operations": 60,
+   "scale": 50,
+   "regulation": 20
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-058",
+  "name": "Delivery profit checks for restaurants",
+  "sector": "Food and grocery",
+  "customer": "Restaurants where delivery is a large part of sales",
+  "need": "Delivery orders rose 17% (C-101) but bring roughly 30% less each (C-102).",
+  "struggle": "Delivery apps report sales, not what is left after commission, discounts and packaging.",
+  "earns": "A monthly fee per branch.",
+  "abroad": {
+   "country": "Belgium",
+   "model": "Software joins orders from all delivery apps into one view.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A weekly list of the five dishes that lose money, and the changed menu to upload.",
+  "against": "Restaurants cut software first when money is short, and one start-up in this field, jalebi.io, has closed (C-120).",
+  "reopen": "If ten branches save more than the fee in a free test.",
+  "evidence": {
+   "demand": [
+    "C-101",
+    "C-102"
+   ],
+   "market": [
+    "C-101"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 60,
+   "market": 58,
+   "whitespace": 52,
+   "profit": 50,
+   "capital": 78,
+   "operations": 58,
+   "scale": 50,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "12-restaurant-profit"
+ },
+ {
+  "id": "O-059",
+  "name": "Selling surplus food at the end of the day",
+  "sector": "Food and grocery",
+  "customer": "Bakeries, cafés and supermarkets",
+  "need": "Food service causes 24% of 1.3 million tonnes of wasted food (C-103).",
+  "struggle": "Shops throw food away because selling it cheaply takes effort.",
+  "earns": "A small commission per bag.",
+  "abroad": {
+   "country": "Denmark",
+   "model": "Too Good To Go sells surprise bags of unsold food in many countries.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Start with bakeries in dense districts where people walk.",
+  "against": "A few dirhams per bag, driving distances are long, and the market leader could enter.",
+  "reopen": "If a mall operator wants it in one building.",
+  "evidence": {
+   "demand": [
+    "C-103",
+    "C-97"
+   ],
+   "market": [
+    "C-103"
+   ]
+  },
+  "ratings": {
+   "demand": 56,
+   "market": 50,
+   "whitespace": 45,
+   "profit": 25,
+   "capital": 40,
+   "operations": 45,
+   "scale": 55,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-060",
+  "name": "Food-waste measuring for hotel kitchens",
+  "sector": "Food and grocery",
+  "customer": "Hotels and large canteens",
+  "need": "Kitchens do not know what they throw away.",
+  "struggle": "Known systems are priced for large hotels.",
+  "earns": "A monthly fee per kitchen.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Winnow weighs and photographs waste so that chefs can plan better.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "A simple scale and weekly report for smaller kitchens.",
+  "against": "The leading firm already works in Dubai.",
+  "reopen": "If reporting of waste becomes a duty.",
+  "evidence": {
+   "demand": [
+    "C-103"
+   ],
+   "market": [
+    "C-103",
+    "C-114"
+   ]
+  },
+  "ratings": {
+   "demand": 52,
+   "market": 45,
+   "whitespace": 30,
+   "profit": 45,
+   "capital": 45,
+   "operations": 50,
+   "scale": 50,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-061",
+  "name": "Meal plans for people with diabetes",
+  "sector": "Food and grocery",
+  "customer": "Adults told to change their diet",
+  "need": "People need meals that fit medical advice.",
+  "struggle": "Meal-plan firms sell weight and fitness, not a condition.",
+  "earns": "A weekly subscription.",
+  "abroad": {
+   "country": "Saudi Arabia",
+   "model": "Calo sells personal meal plans in five Gulf states (C-122) and raised $39 million (C-108).",
+   "basis": "C-108"
+  },
+  "dubai": "Cook through a licensed kitchen, with a dietitian's sign-off.",
+  "against": "Health claims are regulated, food spoils, and a funded firm can add such a plan.",
+  "reopen": "If a clinic sends its patients.",
+  "evidence": {
+   "demand": [
+    "C-108"
+   ],
+   "market": [
+    "C-108"
+   ],
+   "whitespace": [
+    "C-122"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 55,
+   "whitespace": 32,
+   "profit": 38,
+   "capital": 30,
+   "operations": 35,
+   "scale": 40,
+   "regulation": 30
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-062",
+  "name": "Regional Indian meals by subscription",
+  "sector": "Food and grocery",
+  "customer": "Single workers and young couples from India",
+  "need": "Newcomers miss food from their own region.",
+  "struggle": "Home cooks work without a licence, and restaurants are general.",
+  "earns": "A weekly price for lunch or dinner.",
+  "abroad": {
+   "country": "India",
+   "model": "Tiffin services deliver home-style meals every day.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One region at a time, cooked in a licensed shared kitchen.",
+  "against": "Very low prices, many informal cooks and thin margins.",
+  "reopen": "If offices order for groups.",
+  "evidence": {},
+  "ratings": {
+   "demand": 52,
+   "market": 45,
+   "whitespace": 30,
+   "profit": 28,
+   "capital": 45,
+   "operations": 40,
+   "scale": 30,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-063",
+  "name": "Licensed shared kitchen for home cooks",
+  "sector": "Food and grocery",
+  "customer": "Home cooks who want to sell legally",
+  "need": "Home cooks cannot afford their own licensed kitchen.",
+  "struggle": "Cloud kitchens want long leases.",
+  "earns": "Rent by the hour.",
+  "abroad": {
+   "country": "United States",
+   "model": "Shared kitchens rent space by the hour with permits included.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Hourly slots, shared storage and help with approvals.",
+  "against": "High fit-out cost before the first cook arrives, and many cooks stop within a year.",
+  "reopen": "If an empty licensed kitchen can be rented cheaply.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 42,
+   "whitespace": 45,
+   "profit": 38,
+   "capital": 15,
+   "operations": 40,
+   "scale": 40,
+   "regulation": 40
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-064",
+  "name": "Fresh baby food",
+  "sector": "Food and grocery",
+  "customer": "Parents of babies from six months",
+  "need": "Working parents want fresh food without cooking tiny portions.",
+  "struggle": "Shops sell long-life pouches.",
+  "earns": "A weekly box.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Start-ups deliver frozen, fresh-made baby food.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Frozen cubes in familiar flavours such as lentils and rice.",
+  "against": "Few buyers at a time: the UAE has 9.819 births a year for each 1,000 residents (C-119). Food for babies is strictly controlled.",
+  "reopen": "If nurseries want to buy it.",
+  "evidence": {
+   "demand": [
+    "C-119"
+   ],
+   "market": [
+    "C-118",
+    "C-119"
+   ]
+  },
+  "ratings": {
+   "demand": 45,
+   "market": 38,
+   "whitespace": 52,
+   "profit": 40,
+   "capital": 30,
+   "operations": 35,
+   "scale": 40,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "HIGH",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-065",
+  "name": "Yearly home maintenance contracts",
+  "sector": "Home services",
+  "customer": "Villa owners and long-term tenants",
+  "need": "Air conditioning fails in summer, when technicians are hardest to book.",
+  "struggle": "Contracts look alike, and visits are late in summer.",
+  "earns": "A yearly contract, about AED 3,000–4,000 for a home with 1 bedroom (C-75).",
+  "abroad": {
+   "country": "United States",
+   "model": "Home warranty firms sell yearly plans and most customers renew.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "A few villa communities only, so that travel stays short.",
+  "against": "Technicians and vehicles cost money before contracts arrive, and large apps sell single visits from AED 99 (C-77).",
+  "reopen": "If a subcontractor offers a fixed price per visit.",
+  "evidence": {
+   "demand": [
+    "C-79",
+    "C-80"
+   ],
+   "market": [
+    "C-30",
+    "C-35"
+   ],
+   "whitespace": [
+    "C-75",
+    "C-77"
+   ],
+   "profit": [
+    "C-75",
+    "C-76"
+   ],
+   "capital": [
+    "C-12"
+   ]
+  },
+  "ratings": {
+   "demand": 60,
+   "market": 62,
+   "whitespace": 30,
+   "profit": 45,
+   "capital": 40,
+   "operations": 40,
+   "scale": 40,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": "3-home-maintenance"
+ },
+ {
+  "id": "O-066",
+  "name": "Home services marketplace",
+  "sector": "Home services",
+  "customer": "Households that book cleaning and repairs by phone",
+  "need": "People want a trusted worker at a fixed price.",
+  "struggle": "Large apps already do this well.",
+  "earns": "Commission on each booking.",
+  "abroad": {
+   "country": "India",
+   "model": "Urban Company's bookings outside India grew 66% in a year (C-80).",
+   "basis": "C-80"
+  },
+  "dubai": "None found that the large apps do not already offer.",
+  "against": "The leader keeps a margin of only 2.0% of bookings (C-82), and it can outspend any newcomer.",
+  "reopen": "If one service is refused by the large apps.",
+  "evidence": {
+   "demand": [
+    "C-80",
+    "C-33"
+   ],
+   "market": [
+    "C-80",
+    "C-30"
+   ],
+   "whitespace": [
+    "C-80",
+    "C-33"
+   ],
+   "profit": [
+    "C-81",
+    "C-82"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 72,
+   "market": 66,
+   "whitespace": 8,
+   "profit": 15,
+   "capital": 15,
+   "operations": 30,
+   "scale": 60,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "LOW",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "HIGH",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": "4-services-marketplace"
+ },
+ {
+  "id": "O-067",
+  "name": "Mould and duct cleaning with proof",
+  "sector": "Home services",
+  "customer": "Families who return to a damp or dusty home",
+  "need": "One firm says requests for duct cleaning and mould removal doubled over the summer (C-79).",
+  "struggle": "Customers cannot see inside a duct, so they cannot tell good work from bad.",
+  "earns": "A price per air conditioner. Urban Company charges from AED 349 (C-78).",
+  "abroad": {
+   "country": "United States",
+   "model": "Certified mould firms test before and after and give a report.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Camera pictures before and after, a humidity reading and a second visit if the mould returns.",
+  "against": "A large app sells the same visit cheaply, demand peaks in summer, and chemicals may need approval.",
+  "reopen": "Each May, before the season.",
+  "evidence": {
+   "demand": [
+    "C-79",
+    "C-80"
+   ],
+   "market": [
+    "C-30"
+   ],
+   "whitespace": [
+    "C-78",
+    "C-77"
+   ],
+   "profit": [
+    "C-78"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 62,
+   "market": 60,
+   "whitespace": 42,
+   "profit": 48,
+   "capital": 62,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "13-mould-cleaning"
+ },
+ {
+  "id": "O-068",
+  "name": "Care of empty homes during long holidays",
+  "sector": "Home services",
+  "customer": "Families away for four to eight weeks",
+  "need": "Homes closed for weeks come back with smells, leaks and mould (C-79).",
+  "struggle": "Neighbours and building guards help, without a record.",
+  "earns": "A fixed price per week away.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "House-sitting and home-check firms visit empty homes.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Two visits a week with photos, water run and the air conditioner checked.",
+  "against": "The season is short and the price is low.",
+  "reopen": "As an extra service of the mould cleaner or property manager.",
+  "evidence": {
+   "demand": [
+    "C-79"
+   ],
+   "market": [
+    "C-30"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 42,
+   "whitespace": 58,
+   "profit": 35,
+   "capital": 85,
+   "operations": 60,
+   "scale": 35,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-069",
+  "name": "House help within minutes",
+  "sector": "Home services",
+  "customer": "Busy households",
+  "need": "People want an hour of help now, not next week.",
+  "struggle": "Agencies sell half-days booked in advance.",
+  "earns": "A price per short visit.",
+  "abroad": {
+   "country": "India",
+   "model": "Instant house-help apps such as Snabbit and Pronto grow fast and lose money.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Workers wait inside dense towers.",
+  "against": "Idle time destroys the margin, domestic work is strictly regulated, and large apps test the same idea.",
+  "reopen": "If a large app stops offering it.",
+  "evidence": {
+   "demand": [
+    "C-80"
+   ],
+   "market": [
+    "C-30",
+    "C-80"
+   ],
+   "whitespace": [
+    "C-80"
+   ]
+  },
+  "ratings": {
+   "demand": 60,
+   "market": 58,
+   "whitespace": 22,
+   "profit": 20,
+   "capital": 15,
+   "operations": 25,
+   "scale": 45,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "HIGH",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-070",
+  "name": "Pet grooming and sitting at home",
+  "sector": "Home services",
+  "customer": "Cat and dog owners",
+  "need": "Owners want calm care at home and help when they travel.",
+  "struggle": "Sitters are informal, and vans are fully booked at weekends.",
+  "earns": "A price per visit. Urban Company grooms a dog from AED 189 (C-106).",
+  "abroad": {
+   "country": "United States",
+   "model": "Pet-sitting platforms check sitters and insure visits.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Sitting and grooming by the same person, with daily photos.",
+  "against": "Large apps already sell grooming, and good groomers leave to work alone.",
+  "reopen": "If a vet chain wants a partner.",
+  "evidence": {
+   "demand": [
+    "C-106",
+    "C-111"
+   ],
+   "market": [
+    "C-111"
+   ],
+   "whitespace": [
+    "C-106"
+   ],
+   "profit": [
+    "C-106"
+   ]
+  },
+  "ratings": {
+   "demand": 56,
+   "market": 48,
+   "whitespace": 35,
+   "profit": 42,
+   "capital": 55,
+   "operations": 45,
+   "scale": 35,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-071",
+  "name": "Smart-home set-up and repair",
+  "sector": "Home services",
+  "customer": "Villa owners with many devices",
+  "need": "Cameras, locks and lights from different makers stop working together.",
+  "struggle": "Shops sell devices and do not come back.",
+  "earns": "A visit fee and a yearly plan.",
+  "abroad": {
+   "country": "United States",
+   "model": "Home technology firms install and support devices for a fee.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One visit that puts everything in one app, and remote help later.",
+  "against": "Devices get easier to set up, and security cameras need approval.",
+  "reopen": "If a developer hands over homes with such systems.",
+  "evidence": {
+   "demand": [
+    "C-35"
+   ],
+   "market": [
+    "C-35"
+   ]
+  },
+  "ratings": {
+   "demand": 45,
+   "market": 45,
+   "whitespace": 42,
+   "profit": 42,
+   "capital": 65,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-072",
+  "name": "Home chargers for electric cars",
+  "sector": "Automotive and mobility",
+  "customer": "Owners of electric cars who live in villas",
+  "need": "Dubai had 47,944 electric cars, 27.9% more than a year before (C-68). Villa owners want to charge overnight.",
+  "struggle": "Buyers must find an approved electrician, a charger and a permit on their own.",
+  "earns": "A fixed price per installation, today AED 2,500 to AED 7,000 (C-70).",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Installers sell a charger, the fitting and the paperwork at one price.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One price with the charger, permit and test, sold through car dealers and villa communities.",
+  "against": "Only approved electricians may do it, car makers include chargers, and public points exceed 1,860 (C-71).",
+  "reopen": "When yearly car registrations are published.",
+  "evidence": {
+   "demand": [
+    "C-68",
+    "C-69"
+   ],
+   "market": [
+    "C-68",
+    "C-69"
+   ],
+   "whitespace": [
+    "C-70",
+    "C-71"
+   ],
+   "profit": [
+    "C-70"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 66,
+   "market": 58,
+   "whitespace": 42,
+   "profit": 45,
+   "capital": 58,
+   "operations": 45,
+   "scale": 40,
+   "regulation": 40
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": "10-ev-chargers"
+ },
+ {
+  "id": "O-073",
+  "name": "Used-car checks at the seller's door",
+  "sector": "Automotive and mobility",
+  "customer": "People buying a used car from a private seller",
+  "need": "Buyers fear hidden accident repairs.",
+  "struggle": "Workshops want the car brought to them, which sellers refuse.",
+  "earns": "A fixed price. Workshops charge AED 199 to AED 400 (C-74).",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Mobile mechanics inspect a car before purchase and send a report.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Go to the seller the same day and send a video report.",
+  "against": "Prices are low, one visit takes half a day with travel, and sales platforms offer checks themselves.",
+  "reopen": "If a sales platform wants an outside inspector.",
+  "evidence": {
+   "demand": [
+    "C-74"
+   ],
+   "whitespace": [
+    "C-74"
+   ],
+   "profit": [
+    "C-74"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 48,
+   "whitespace": 38,
+   "profit": 38,
+   "capital": 75,
+   "operations": 55,
+   "scale": 40,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-074",
+  "name": "Battery health reports for used electric cars",
+  "sector": "Automotive and mobility",
+  "customer": "Buyers and dealers of used electric cars",
+  "need": "A weak battery can cost more than the car is worth, and buyers cannot see it.",
+  "struggle": "Workshops check the body and engine, not the battery.",
+  "earns": "A fee per test.",
+  "abroad": {
+   "country": "Austria",
+   "model": "Independent battery tests come with a certificate that dealers show to buyers.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Test cars for dealers first, then for private buyers.",
+  "against": "Few used electric cars are sold so far, and car makers may lock the data.",
+  "reopen": "When yearly used sales pass a few thousand cars.",
+  "evidence": {
+   "demand": [
+    "C-68",
+    "C-69"
+   ],
+   "market": [
+    "C-68",
+    "C-69"
+   ]
+  },
+  "ratings": {
+   "demand": 52,
+   "market": 45,
+   "whitespace": 62,
+   "profit": 42,
+   "capital": 60,
+   "operations": 50,
+   "scale": 50,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-075",
+  "name": "Charging for apartment buildings",
+  "sector": "Automotive and mobility",
+  "customer": "Owners and managers of towers",
+  "need": "Most residents live in towers without a charger in their parking bay.",
+  "struggle": "Building managers fear cost and power limits.",
+  "earns": "A fee per unit of electricity, shared with the building.",
+  "abroad": {
+   "country": "Norway",
+   "model": "Operators equip shared garages and bill each driver.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Fund the equipment and share the income with the building.",
+  "against": "Selling electricity is regulated, equipment is expensive and payback is slow.",
+  "reopen": "If the electricity authority opens licences to small operators.",
+  "evidence": {
+   "demand": [
+    "C-68",
+    "C-69"
+   ],
+   "market": [
+    "C-68"
+   ],
+   "whitespace": [
+    "C-71"
+   ]
+  },
+  "ratings": {
+   "demand": 60,
+   "market": 60,
+   "whitespace": 45,
+   "profit": 42,
+   "capital": 5,
+   "operations": 30,
+   "scale": 60,
+   "regulation": 15
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-076",
+  "name": "Bike upkeep on a monthly plan for delivery fleets",
+  "sector": "Automotive and mobility",
+  "customer": "Delivery companies with 5 to 100 bikes",
+  "need": "A bike off the road earns nothing. Dubai has 2,948 delivery companies (C-73).",
+  "struggle": "Small workshops work without fixed prices or times.",
+  "earns": "A monthly fee per bike.",
+  "abroad": {
+   "country": "India",
+   "model": "Fleet service firms look after two-wheelers under contract.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Service bikes at night at the rider's base, and fit the monitoring device too (C-72).",
+  "against": "Fleet owners bargain hard and pay late, and electric bikes need less service.",
+  "reopen": "Together with the monitoring rule in 2027.",
+  "evidence": {
+   "demand": [
+    "C-73"
+   ],
+   "market": [
+    "C-73"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 52,
+   "whitespace": 48,
+   "profit": 42,
+   "capital": 40,
+   "operations": 45,
+   "scale": 40,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-077",
+  "name": "Mobile tyre and battery change",
+  "sector": "Automotive and mobility",
+  "customer": "Drivers with a flat tyre or dead battery",
+  "need": "Drivers are stuck and need help within the hour.",
+  "struggle": "Many firms offer it, with unclear prices.",
+  "earns": "A price per visit and a margin on parts.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Mobile tyre fitters come to the home or office.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Little that existing providers do not offer.",
+  "against": "Crowded, needs stock and vans, and search adverts are expensive.",
+  "reopen": "If a fleet offers a fixed contract.",
+  "evidence": {},
+  "ratings": {
+   "demand": 55,
+   "market": 50,
+   "whitespace": 20,
+   "profit": 32,
+   "capital": 35,
+   "operations": 45,
+   "scale": 35,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-078",
+  "name": "Shared school runs between parents",
+  "sector": "Automotive and mobility",
+  "customer": "Parents who drive the same route",
+  "need": "School traffic costs parents hours each week.",
+  "struggle": "School buses are costly and take long routes.",
+  "earns": "A monthly fee per family.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Carpool apps match parents of the same school.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Matching only, without any payment between parents.",
+  "against": "Paid transport of children without a permit is not allowed, and trust is hard to build.",
+  "reopen": "If a school wants to run it.",
+  "evidence": {
+   "demand": [
+    "C-64"
+   ],
+   "market": [
+    "C-64"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 45,
+   "whitespace": 50,
+   "profit": 15,
+   "capital": 65,
+   "operations": 40,
+   "scale": 45,
+   "regulation": 10
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "HIGH",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-079",
+  "name": "Online pet food shop",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Owners of cats and dogs",
+  "need": "Owners want heavy, repeat purchases delivered.",
+  "struggle": "Existing shops already deliver the same brands.",
+  "earns": "A margin on goods sold.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Online pet shops grew on repeat orders and very large scale.",
+   "basis": "general knowledge"
+  },
+  "dubai": "None found that existing shops do not already offer.",
+  "against": "The same brands are sold by large shops, and delivery costs AED 22 a parcel (C-21).",
+  "reopen": "If a distributor offers much lower prices.",
+  "evidence": {
+   "demand": [
+    "C-31",
+    "C-111"
+   ],
+   "market": [
+    "C-31",
+    "C-32",
+    "C-111"
+   ],
+   "profit": [
+    "C-21",
+    "C-20"
+   ],
+   "capital": [
+    "C-10"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 52,
+   "whitespace": 12,
+   "profit": 20,
+   "capital": 40,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 40
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "HIGH",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": "2-pet-shop"
+ },
+ {
+  "id": "O-080",
+  "name": "Checked second-hand phones and laptops",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Residents who want to spend less",
+  "need": "In a survey 57% were switching to cheaper options (C-97).",
+  "struggle": "Private sellers give no warranty, and buyers fear fakes.",
+  "earns": "A margin on each device.",
+  "abroad": {
+   "country": "France",
+   "model": "Back Market sold goods worth over 3.5 billion euros in 2025 (C-107).",
+   "basis": "C-107"
+  },
+  "dubai": "One-year warranty, battery test and pick-up of the old device.",
+  "against": "Funded local shops exist, stock loses value monthly, and faults eat the margin.",
+  "reopen": "If a company offers its used laptops in bulk.",
+  "evidence": {
+   "demand": [
+    "C-97",
+    "C-107"
+   ],
+   "market": [
+    "C-107"
+   ],
+   "whitespace": [
+    "C-107"
+   ]
+  },
+  "ratings": {
+   "demand": 64,
+   "market": 60,
+   "whitespace": 32,
+   "profit": 35,
+   "capital": 25,
+   "operations": 40,
+   "scale": 45,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-081",
+  "name": "House clearance for people leaving Dubai",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Residents who leave within weeks",
+  "need": "Leavers must sell or give away a whole household in days.",
+  "struggle": "Classified adverts bring many messages and few buyers.",
+  "earns": "A share of what is sold, or a clearance fee.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "House clearance firms value, collect and resell everything in one visit.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One visit, one offer, everything gone the same day.",
+  "against": "Used furniture sells for little, and storage is expensive (C-100).",
+  "reopen": "If a storage firm shares its space.",
+  "evidence": {
+   "demand": [
+    "C-44"
+   ],
+   "market": [
+    "C-44"
+   ],
+   "profit": [
+    "C-100"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 42,
+   "whitespace": 52,
+   "profit": 32,
+   "capital": 45,
+   "operations": 45,
+   "scale": 35,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-082",
+  "name": "Swaps of school uniforms and books",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Parents with several children in private schools",
+  "need": "In a survey 88% of parents felt strain when school fees were due (C-67).",
+  "struggle": "Parents use chat groups that differ for each school.",
+  "earns": "A small fee per item.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Second-hand uniform shops work with schools.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A yearly swap day at each school with an online list.",
+  "against": "Tiny amounts per item, once a year.",
+  "reopen": "If schools want to run it as a service.",
+  "evidence": {
+   "demand": [
+    "C-67",
+    "C-64"
+   ],
+   "market": [
+    "C-64"
+   ]
+  },
+  "ratings": {
+   "demand": 56,
+   "market": 35,
+   "whitespace": 55,
+   "profit": 15,
+   "capital": 80,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-083",
+  "name": "Spare parts for home appliances",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Households and repair firms",
+  "need": "People replace machines because one part cannot be found.",
+  "struggle": "Dealers sell parts slowly and only for their brand.",
+  "earns": "A margin on each part.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Online part shops show the right part by model number.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Find the part from a photo and deliver the next day.",
+  "against": "Thousands of slow-moving items, and imports take weeks.",
+  "reopen": "If repair firms share their part orders.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 42,
+   "whitespace": 52,
+   "profit": 40,
+   "capital": 35,
+   "operations": 45,
+   "scale": 45,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-084",
+  "name": "Food for allergies and special diets",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Families with coeliac disease or allergies",
+  "need": "Families visit several shops to find safe food.",
+  "struggle": "Supermarkets carry a few items and run out.",
+  "earns": "A margin on goods and a monthly box.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Specialist shops sort food by allergy and check labels.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One checked list per allergy, with a monthly box.",
+  "against": "A small market, imported goods and higher shipping costs since the war (C-117).",
+  "reopen": "If a clinic recommends it.",
+  "evidence": {
+   "profit": [
+    "C-117"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 35,
+   "whitespace": 48,
+   "profit": 35,
+   "capital": 45,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-085",
+  "name": "Buying clubs for groceries",
+  "sector": "E-commerce and specialist marketplaces",
+  "customer": "Families in one tower or community",
+  "need": "Prices rose 5.5% a year in May (C-117), and 55% of residents were spending less (C-97).",
+  "struggle": "Wholesale prices need large orders.",
+  "earns": "A small margin on each order.",
+  "abroad": {
+   "country": "India",
+   "model": "Community leaders collect group orders for a commission.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A weekly order per tower with one delivery.",
+  "against": "Very thin margins, and most foreign firms that tried this closed or changed.",
+  "reopen": "If a wholesaler takes the stock risk.",
+  "evidence": {
+   "demand": [
+    "C-97",
+    "C-117"
+   ],
+   "market": [
+    "C-30"
+   ]
+  },
+  "ratings": {
+   "demand": 58,
+   "market": 52,
+   "whitespace": 38,
+   "profit": 15,
+   "capital": 45,
+   "operations": 40,
+   "scale": 35,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-086",
+  "name": "Small events staff on short notice",
+  "sector": "Tourism and hospitality",
+  "customer": "Exhibition stands, caterers and organisers",
+  "need": "Dubai's trade centre hosted 401 events in 2025 (C-109), and each needs hosts and helpers for days.",
+  "struggle": "Agencies are slow and staff often do not turn up.",
+  "earns": "A margin on the hourly rate.",
+  "abroad": {
+   "country": "United States",
+   "model": "Shift apps send checked staff to venues within hours.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A rated pool of people with the right permits, and a replacement within an hour.",
+  "against": "Supplying workers is licensed, and events stop first in a crisis.",
+  "reopen": "When the 2027 event calendar is confirmed.",
+  "evidence": {
+   "demand": [
+    "C-109"
+   ],
+   "market": [
+    "C-109",
+    "C-112"
+   ]
+  },
+  "ratings": {
+   "demand": 56,
+   "market": 50,
+   "whitespace": 35,
+   "profit": 42,
+   "capital": 35,
+   "operations": 40,
+   "scale": 45,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-087",
+  "name": "Exhibition stands that are used again",
+  "sector": "Tourism and hospitality",
+  "customer": "Companies at several trade fairs a year",
+  "need": "Stands are built, used for three days and thrown away.",
+  "struggle": "Builders earn from new stands.",
+  "earns": "Rent per event and storage in between.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Modular stands are stored and rebuilt for each fair.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Store, repair and rebuild the same stand all year.",
+  "against": "Needs storage and carpenters, and travel shocks empty the calendar.",
+  "reopen": "When the 2027 event calendar is confirmed.",
+  "evidence": {
+   "demand": [
+    "C-109"
+   ],
+   "market": [
+    "C-109"
+   ],
+   "profit": [
+    "C-100"
+   ]
+  },
+  "ratings": {
+   "demand": 50,
+   "market": 45,
+   "whitespace": 45,
+   "profit": 42,
+   "capital": 30,
+   "operations": 40,
+   "scale": 40,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-088",
+  "name": "Weekend experiences for residents",
+  "sector": "Tourism and hospitality",
+  "customer": "Residents who stay in the country at weekends",
+  "need": "Visitors fell sharply (C-112), but residents still look for something new.",
+  "struggle": "Operators sell the same desert trips to tourists.",
+  "earns": "A price per person.",
+  "abroad": {
+   "country": "Singapore",
+   "model": "Local hosts sell small workshops and tours to residents.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Small groups with local makers, cooks and guides.",
+  "against": "Tour operators need a licence, and each event is small.",
+  "reopen": "When visitor numbers recover.",
+  "evidence": {
+   "demand": [
+    "C-112",
+    "C-113"
+   ],
+   "market": [
+    "C-113"
+   ]
+  },
+  "ratings": {
+   "demand": 46,
+   "market": 45,
+   "whitespace": 42,
+   "profit": 35,
+   "capital": 70,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 35
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-089",
+  "name": "Room price help for small hotels",
+  "sector": "Tourism and hospitality",
+  "customer": "Hotels with fewer than 100 rooms",
+  "need": "Occupancy moved from 36% to 71% within months (C-114), and small hotels set prices by hand.",
+  "struggle": "Pricing software is made for chains.",
+  "earns": "A monthly fee per hotel, or a share of extra income.",
+  "abroad": {
+   "country": "Spain",
+   "model": "Outsourced revenue managers serve small hotels.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One person watches prices for ten hotels, helped by software.",
+  "against": "Few small independent hotels, and booking sites offer similar tools free.",
+  "reopen": "If five hotels agree to a trial.",
+  "evidence": {
+   "demand": [
+    "C-114"
+   ],
+   "market": [
+    "C-114",
+    "C-112"
+   ]
+  },
+  "ratings": {
+   "demand": 52,
+   "market": 40,
+   "whitespace": 45,
+   "profit": 45,
+   "capital": 78,
+   "operations": 55,
+   "scale": 40,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-090",
+  "name": "Wedding help for Indian families",
+  "sector": "Tourism and hospitality",
+  "customer": "Families planning a wedding in Dubai",
+  "need": "Families abroad cannot check venues, food and permits themselves.",
+  "struggle": "Planners work for very large budgets.",
+  "earns": "A planning fee and commission.",
+  "abroad": {
+   "country": "India",
+   "model": "Online wedding planners sell fixed packages.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Packages for 100 to 200 guests at clear prices.",
+  "against": "Large events stop first in a crisis, and visitor numbers are still low (C-112).",
+  "reopen": "When hotels report firm bookings for the next winter.",
+  "evidence": {},
+  "ratings": {
+   "demand": 42,
+   "market": 48,
+   "whitespace": 35,
+   "profit": 42,
+   "capital": 60,
+   "operations": 40,
+   "scale": 35,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-091",
+  "name": "Travel help for medical visitors",
+  "sector": "Tourism and hospitality",
+  "customer": "Patients who come to Dubai for treatment",
+  "need": "Patients need clinics, visas, a place to stay and follow-up.",
+  "struggle": "Clinics treat, but do not organise the stay.",
+  "earns": "A fee from the clinic or the patient.",
+  "abroad": {
+   "country": "Turkey",
+   "model": "Agencies sell treatment, hotel and transfer as one package.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Only a few treatments with two licensed clinics.",
+  "against": "Prices are higher than in Turkey or India, and visitor numbers are down (C-112).",
+  "reopen": "When visitor numbers recover.",
+  "evidence": {
+   "demand": [
+    "C-112"
+   ],
+   "market": [
+    "C-112"
+   ]
+  },
+  "ratings": {
+   "demand": 38,
+   "market": 42,
+   "whitespace": 38,
+   "profit": 42,
+   "capital": 60,
+   "operations": 40,
+   "scale": 38,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-092",
+  "name": "Emissions records for small suppliers",
+  "sector": "Sustainability and energy",
+  "customer": "Suppliers that larger companies ask for figures",
+  "need": "Breaking the reporting rules costs between AED 50,000 and AED 2,000,000 (C-104).",
+  "struggle": "Consultants serve large firms, and small ones do not know where to start.",
+  "earns": "A yearly fee per company.",
+  "abroad": {
+   "country": "France",
+   "model": "Carbon accounting firms automate the first report for small firms.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A first report from electricity, fuel and flight bills within a week.",
+  "against": "The technical guidance is missing and the deadline is expected to move, so owners wait.",
+  "reopen": "On the day the ministry publishes its guidance.",
+  "evidence": {
+   "demand": [
+    "C-104"
+   ],
+   "regulation": [
+    "C-104"
+   ]
+  },
+  "ratings": {
+   "demand": 55,
+   "market": 50,
+   "whitespace": 50,
+   "profit": 48,
+   "capital": 75,
+   "operations": 55,
+   "scale": 55,
+   "regulation": 35
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-093",
+  "name": "Air conditioning upgrades paid from savings",
+  "sector": "Sustainability and energy",
+  "customer": "Owners of older villas and small buildings",
+  "need": "Old cooling systems use far more power than new ones.",
+  "struggle": "Owners fear the upfront cost and do not trust promised savings.",
+  "earns": "A share of the saving over several years.",
+  "abroad": {
+   "country": "United States",
+   "model": "Energy service firms pay for upgrades and earn from the saving.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Start with controls and sealing, which cost little.",
+  "against": "Needs capital for years, savings are disputed, and energy firms need registration.",
+  "reopen": "If a bank funds the equipment.",
+  "evidence": {
+   "demand": [
+    "C-117"
+   ],
+   "market": [
+    "C-30"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 55,
+   "whitespace": 45,
+   "profit": 42,
+   "capital": 10,
+   "operations": 35,
+   "scale": 45,
+   "regulation": 35
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "HIGH",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-094",
+  "name": "Solar panel cleaning and upkeep",
+  "sector": "Sustainability and energy",
+  "customer": "Villas and warehouses with panels",
+  "need": "Dust cuts output within weeks.",
+  "struggle": "Installers move on to new projects.",
+  "earns": "A yearly contract.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Energy firms combine solar, storage and upkeep in one contract.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Night cleaning rounds in a few communities, with a report on output.",
+  "against": "Few homes have panels, and robots clean large roofs.",
+  "reopen": "When yearly figures on small rooftop systems are found.",
+  "evidence": {},
+  "ratings": {
+   "demand": 45,
+   "market": 42,
+   "whitespace": 45,
+   "profit": 40,
+   "capital": 60,
+   "operations": 50,
+   "scale": 40,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-095",
+  "name": "Collecting used cooking oil",
+  "sector": "Sustainability and energy",
+  "customer": "Restaurants and hotel kitchens",
+  "need": "Kitchens must dispose of used oil safely.",
+  "struggle": "Collectors compete for large kitchens only.",
+  "earns": "Sale of the oil to fuel makers.",
+  "abroad": {
+   "country": "Oman",
+   "model": "Wakud makes biodiesel from used cooking oil. A partner firm collects it from restaurants and caterers.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Regular rounds for small restaurants.",
+  "against": "Waste transport needs a permit, and income depends on the oil price.",
+  "reopen": "If a fuel maker guarantees a price.",
+  "evidence": {
+   "demand": [
+    "C-103"
+   ],
+   "market": [
+    "C-101"
+   ]
+  },
+  "ratings": {
+   "demand": 45,
+   "market": 45,
+   "whitespace": 32,
+   "profit": 38,
+   "capital": 30,
+   "operations": 40,
+   "scale": 40,
+   "regulation": 25
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-096",
+  "name": "Reused office furniture",
+  "sector": "Sustainability and energy",
+  "customer": "Companies that move or grow",
+  "need": "Moving companies throw away good desks and chairs.",
+  "struggle": "Second-hand shops do not measure, deliver or guarantee.",
+  "earns": "A margin on each item.",
+  "abroad": {
+   "country": "Netherlands",
+   "model": "Firms refurbish and rent office furniture.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Buy whole offices, repair, and sell complete workplaces.",
+  "against": "Needs storage, whose rents are rising (C-100), and vans.",
+  "reopen": "If an office mover offers a steady supply.",
+  "evidence": {
+   "demand": [
+    "C-92"
+   ],
+   "market": [
+    "C-92"
+   ],
+   "profit": [
+    "C-100"
+   ]
+  },
+  "ratings": {
+   "demand": 50,
+   "market": 45,
+   "whitespace": 45,
+   "profit": 40,
+   "capital": 30,
+   "operations": 45,
+   "scale": 40,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-097",
+  "name": "Reusable cups for offices and events",
+  "sector": "Sustainability and energy",
+  "customer": "Office cafés and event venues",
+  "need": "Single-use cups are being phased out, and venues need another way.",
+  "struggle": "Washing and collecting is a burden for cafés.",
+  "earns": "A fee per cup used.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Deposit systems lend cups across thousands of cafés.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Closed places first: one office tower or one venue (C-109).",
+  "against": "Cups disappear, washing costs money, and paper cups stay cheap.",
+  "reopen": "If a venue makes reusable cups a rule.",
+  "evidence": {
+   "demand": [
+    "C-109"
+   ],
+   "market": [
+    "C-109"
+   ]
+  },
+  "ratings": {
+   "demand": 42,
+   "market": 40,
+   "whitespace": 52,
+   "profit": 28,
+   "capital": 40,
+   "operations": 40,
+   "scale": 42,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-098",
+  "name": "Arrival package for new residents",
+  "sector": "Services for expatriates",
+  "customer": "Newcomers and the companies that hire them",
+  "need": "Newcomers need a home, a school, a bank account and utilities within weeks.",
+  "struggle": "Relocation firms serve executives, and free advice is out of date.",
+  "earns": "A fixed fee, often paid by the employer.",
+  "abroad": {
+   "country": "Germany",
+   "model": "Relocation platforms guide new hires through every office.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A fixed price for mid-level staff, in their own language.",
+  "against": "Many free guides, and hiring slowed in 2026 (C-115).",
+  "reopen": "When companies report rising headcount.",
+  "evidence": {
+   "demand": [
+    "C-13",
+    "C-92"
+   ],
+   "market": [
+    "C-13"
+   ]
+  },
+  "ratings": {
+   "demand": 54,
+   "market": 50,
+   "whitespace": 40,
+   "profit": 42,
+   "capital": 80,
+   "operations": 55,
+   "scale": 40,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-099",
+  "name": "Closing down a life in Dubai",
+  "sector": "Services for expatriates",
+  "customer": "Residents who leave the country",
+  "need": "Leavers must end the lease, loans, visas, utilities and school places in the right order.",
+  "struggle": "Each office explains only its own step, and mistakes can block travel.",
+  "earns": "A fixed fee per household.",
+  "abroad": {
+   "country": "United Kingdom",
+   "model": "Relocation firms sell departure packages.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A dated checklist, someone who does the visits, and the house clearance.",
+  "against": "People who leave are careful with money, and demand depends on crises.",
+  "reopen": "If companies send home larger groups.",
+  "evidence": {
+   "demand": [
+    "C-44"
+   ],
+   "market": [
+    "C-13"
+   ]
+  },
+  "ratings": {
+   "demand": 50,
+   "market": 42,
+   "whitespace": 58,
+   "profit": 42,
+   "capital": 85,
+   "operations": 50,
+   "scale": 35,
+   "regulation": 60
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "LOW",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-100",
+  "name": "Moving pets in and out of the country",
+  "sector": "Services for expatriates",
+  "customer": "Residents who relocate with a cat or dog",
+  "need": "Papers, tests and flights must fit together, and mistakes mean quarantine.",
+  "struggle": "Few firms, high prices and little information on the way.",
+  "earns": "A fee per animal.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Pet travel firms handle papers, crates and flights.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Fixed prices for the five most common routes.",
+  "against": "Flights can stop in a crisis, and a mistake becomes a public complaint.",
+  "reopen": "When airline rules are stable again.",
+  "evidence": {
+   "demand": [
+    "C-111"
+   ],
+   "market": [
+    "C-111"
+   ]
+  },
+  "ratings": {
+   "demand": 52,
+   "market": 38,
+   "whitespace": 48,
+   "profit": 48,
+   "capital": 70,
+   "operations": 45,
+   "scale": 35,
+   "regulation": 45
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "HIGH",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-101",
+  "name": "Papers made valid for use in Dubai",
+  "sector": "Services for expatriates",
+  "customer": "Newcomers who need degrees and certificates accepted",
+  "need": "Certificates need several stamps in several countries.",
+  "struggle": "Typing centres and couriers each do one part.",
+  "earns": "A fixed fee per document.",
+  "abroad": {
+   "country": "India",
+   "model": "Attestation agencies collect documents and visit each office.",
+   "basis": "general knowledge"
+  },
+  "dubai": "One price, with pick-up in India and delivery in Dubai.",
+  "against": "Many agencies compete on price, and offices are moving online.",
+  "reopen": "If employers want one supplier for all new staff.",
+  "evidence": {
+   "demand": [
+    "C-13"
+   ],
+   "market": [
+    "C-13"
+   ]
+  },
+  "ratings": {
+   "demand": 52,
+   "market": 48,
+   "whitespace": 25,
+   "profit": 38,
+   "capital": 80,
+   "operations": 55,
+   "scale": 35,
+   "regulation": 50
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-102",
+  "name": "Money and tax help for Indians in Dubai",
+  "sector": "Services for expatriates",
+  "customer": "Indian residents with income or property at home",
+  "need": "Two tax systems and changing rules confuse people who earn abroad.",
+  "struggle": "Indian advisers do not know Dubai, and Dubai advisers do not know India.",
+  "earns": "A yearly fee.",
+  "abroad": {
+   "country": "India",
+   "model": "Tax firms for Indians abroad work online.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Work with licensed Indian accountants, and give no investment advice.",
+  "against": "Financial advice needs a licence, and many Indian firms sell the same online.",
+  "reopen": "Before each Indian filing date.",
+  "evidence": {},
+  "ratings": {
+   "demand": 55,
+   "market": 55,
+   "whitespace": 32,
+   "profit": 48,
+   "capital": 80,
+   "operations": 50,
+   "scale": 45,
+   "regulation": 35
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "HIGH",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-103",
+  "name": "Cooling clothes for outdoor work",
+  "sector": "Niche consumer products",
+  "customer": "Contractors, delivery firms and event crews",
+  "need": "Outdoor workers suffer in summer heat.",
+  "struggle": "Cheap cooling vests stop working after an hour.",
+  "earns": "A margin per item, sold to employers.",
+  "abroad": {
+   "country": "Japan",
+   "model": "Clothes with small fans are common on building sites.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Test products on site and sell only what works, with cleaning and repair.",
+  "against": "Easy to import by anyone, and sales stop in winter.",
+  "reopen": "Before each summer.",
+  "evidence": {
+   "demand": [
+    "C-73"
+   ],
+   "market": [
+    "C-73"
+   ]
+  },
+  "ratings": {
+   "demand": 54,
+   "market": 48,
+   "whitespace": 48,
+   "profit": 42,
+   "capital": 45,
+   "operations": 60,
+   "scale": 35,
+   "regulation": 70
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-104",
+  "name": "Modest sportswear",
+  "sector": "Niche consumer products",
+  "customer": "Women who want covered, breathable clothes",
+  "need": "Large brands offer few pieces, often in the wrong lengths.",
+  "struggle": "Local shops sell fashion, not performance.",
+  "earns": "A margin per item, online.",
+  "abroad": {
+   "country": "Malaysia",
+   "model": "Modest activewear brands sell across Asia.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Made for heat, with sizes tested by local clubs.",
+  "against": "Needs stock in many sizes, and big brands watch the trend.",
+  "reopen": "If a sports club orders for a team.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 48,
+   "whitespace": 40,
+   "profit": 40,
+   "capital": 30,
+   "operations": 50,
+   "scale": 45,
+   "regulation": 80
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "LOW",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-105",
+  "name": "Shower filters and care for hard water",
+  "sector": "Niche consumer products",
+  "customer": "Residents unhappy with hair and skin",
+  "need": "Many residents blame the water for dry skin and hair.",
+  "struggle": "Filters are sold without proof.",
+  "earns": "A margin on the filter and refills every three months.",
+  "abroad": {
+   "country": "United States",
+   "model": "Shower filter brands live from refill subscriptions.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Publish a water test and send refills on time.",
+  "against": "The effect is hard to prove, adverts are watched by the authority, and copies are cheap.",
+  "reopen": "If a laboratory confirms a measurable effect.",
+  "evidence": {},
+  "ratings": {
+   "demand": 48,
+   "market": 42,
+   "whitespace": 32,
+   "profit": 45,
+   "capital": 55,
+   "operations": 60,
+   "scale": 40,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-106",
+  "name": "Gift boxes for local holidays",
+  "sector": "Niche consumer products",
+  "customer": "Companies that send gifts to staff and clients",
+  "need": "Companies search each year for gifts for Ramadan, Eid and Diwali.",
+  "struggle": "Suppliers offer the same boxes and miss delivery dates.",
+  "earns": "A margin per box.",
+  "abroad": {
+   "country": "Kuwait",
+   "model": "Floward sells flowers and gifts online and grew from Kuwait into other Gulf countries.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "Order once a year for all holidays, with names and addresses kept.",
+  "against": "Sales come in a few weeks, stock spoils, and many rivals appear each season.",
+  "reopen": "Three months before Ramadan.",
+  "evidence": {
+   "demand": [
+    "C-28"
+   ],
+   "market": [
+    "C-28"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 45,
+   "whitespace": 28,
+   "profit": 40,
+   "capital": 50,
+   "operations": 55,
+   "scale": 32,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-107",
+  "name": "Cooling and travel gear for pets",
+  "sector": "Niche consumer products",
+  "customer": "Dog owners in summer",
+  "need": "Pavements burn paws, and dogs overheat.",
+  "struggle": "Pet shops sell general goods.",
+  "earns": "A margin per item.",
+  "abroad": {
+   "country": "Australia",
+   "model": "Brands sell boots and cooling mats for hot climates.",
+   "basis": "general knowledge"
+  },
+  "dubai": "A small range tested by local vets.",
+  "against": "A small market and simple products that large shops can copy.",
+  "reopen": "If a vet chain sells it.",
+  "evidence": {
+   "demand": [
+    "C-111"
+   ],
+   "market": [
+    "C-111"
+   ]
+  },
+  "ratings": {
+   "demand": 42,
+   "market": 28,
+   "whitespace": 40,
+   "profit": 35,
+   "capital": 60,
+   "operations": 60,
+   "scale": 30,
+   "regulation": 75
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-108",
+  "name": "Filters and small home supplies by subscription",
+  "sector": "Subscriptions and aggregation",
+  "customer": "Households with several air conditioners",
+  "need": "Filters are forgotten until the air smells.",
+  "struggle": "Shops do not remind people, and sizes are confusing.",
+  "earns": "A box every three months.",
+  "abroad": {
+   "country": "United States",
+   "model": "Filter subscriptions send the right size on time.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Measure once, then send and swap. A technician visit costs extra.",
+  "against": "A cleaning visit costs from AED 99 (C-77), so a box must be very cheap.",
+  "reopen": "As an extra for the mould cleaner's customers.",
+  "evidence": {
+   "demand": [
+    "C-79"
+   ],
+   "market": [
+    "C-30"
+   ],
+   "profit": [
+    "C-77"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 48,
+   "whitespace": 45,
+   "profit": 35,
+   "capital": 60,
+   "operations": 60,
+   "scale": 40,
+   "regulation": 80
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-109",
+  "name": "Rental of toys and baby gear",
+  "sector": "Subscriptions and aggregation",
+  "customer": "Parents and visiting grandparents",
+  "need": "Babies outgrow things in months, and homes are small.",
+  "struggle": "Second-hand items come without cleaning or checks.",
+  "earns": "A monthly fee, or a price per day for visitors.",
+  "abroad": {
+   "country": "United States",
+   "model": "Baby gear rental serves travelling families.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Clean, checked items delivered to homes and hotels.",
+  "against": "Few births (C-119), high cleaning cost and fewer visitors (C-112).",
+  "reopen": "When visitor numbers recover.",
+  "evidence": {
+   "demand": [
+    "C-119",
+    "C-112"
+   ],
+   "market": [
+    "C-119",
+    "C-118"
+   ]
+  },
+  "ratings": {
+   "demand": 45,
+   "market": 35,
+   "whitespace": 50,
+   "profit": 35,
+   "capital": 45,
+   "operations": 42,
+   "scale": 38,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "MEDIUM",
+   "regulation": "LOW",
+   "money": "MEDIUM",
+   "delivery": "MEDIUM",
+   "shock": "HIGH"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-110",
+  "name": "One pass for children's activities",
+  "sector": "Subscriptions and aggregation",
+  "customer": "Parents of children from 3 to 12",
+  "need": "Parents pay for a term before knowing whether a child likes a class.",
+  "struggle": "Each club has its own price and booking.",
+  "earns": "A monthly pass, shared with the clubs.",
+  "abroad": {
+   "country": "United States",
+   "model": "Activity passes sell credits for many clubs.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Fill empty places in weekday classes.",
+  "against": "Clubs give only bad hours, and heavy users cost more than they pay.",
+  "reopen": "If 20 clubs offer empty places.",
+  "evidence": {
+   "demand": [
+    "C-64",
+    "C-67"
+   ],
+   "market": [
+    "C-64"
+   ]
+  },
+  "ratings": {
+   "demand": 54,
+   "market": 50,
+   "whitespace": 40,
+   "profit": 30,
+   "capital": 45,
+   "operations": 45,
+   "scale": 52,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-111",
+  "name": "One calendar for every renewal and fine",
+  "sector": "Subscriptions and aggregation",
+  "customer": "Families and very small companies",
+  "need": "Visas, cars, leases and licences all expire on different dates, and each lapse costs a fine.",
+  "struggle": "Each authority sends its own message, or none.",
+  "earns": "A small monthly fee, or commission on renewals.",
+  "abroad": {
+   "country": "United States",
+   "model": "Apps track bills and subscriptions and cancel what is not needed.",
+   "basis": "general knowledge"
+  },
+  "dubai": "Read the dates from photos of documents and remind the family on WhatsApp.",
+  "against": "Government apps already remind people, and few will pay for reminders.",
+  "reopen": "As a free extra for another service.",
+  "evidence": {
+   "demand": [
+    "C-13"
+   ],
+   "market": [
+    "C-13"
+   ]
+  },
+  "ratings": {
+   "demand": 48,
+   "market": 50,
+   "whitespace": 35,
+   "profit": 18,
+   "capital": 70,
+   "operations": 60,
+   "scale": 50,
+   "regulation": 55
+  },
+  "risks": {
+   "demand": "HIGH",
+   "competition": "HIGH",
+   "regulation": "MEDIUM",
+   "money": "LOW",
+   "delivery": "LOW",
+   "shock": "LOW"
+  },
+  "dossier": null
+ },
+ {
+  "id": "O-112",
+  "name": "Fitness classes under one pass",
+  "sector": "Subscriptions and aggregation",
+  "customer": "Residents who try many studios",
+  "need": "People want variety without several memberships.",
+  "struggle": "Large foreign passes already work in Dubai.",
+  "earns": "A monthly pass.",
+  "abroad": {
+   "country": "Bahrain",
+   "model": "Malaeb lets people find and book sports pitches in one app. It grew into other Gulf countries.",
+   "basis": "search result, page not opened"
+  },
+  "dubai": "None that the existing pass does not offer.",
+  "against": "The world's largest pass is already here.",
+  "reopen": "If the leader leaves the market.",
+  "evidence": {},
+  "ratings": {
+   "demand": 52,
+   "market": 50,
+   "whitespace": 8,
+   "profit": 25,
+   "capital": 20,
+   "operations": 40,
+   "scale": 45,
+   "regulation": 65
+  },
+  "risks": {
+   "demand": "MEDIUM",
+   "competition": "HIGH",
+   "regulation": "LOW",
+   "money": "HIGH",
+   "delivery": "MEDIUM",
+   "shock": "MEDIUM"
+  },
+  "dossier": null
+ }
+]

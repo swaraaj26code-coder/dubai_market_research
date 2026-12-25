@@ -1,0 +1,146 @@
+# Gives growing companies an experienced finance manager for a few days a month.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Part-time finance manager for growing firms"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 4200, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 2000, unit = "AED", basis = "illustrative" }
+churn = { value = 0.04, unit = "share", basis = "illustrative" }
+cac = { value = 3500, unit = "AED", basis = "illustrative" }
+volume = { value = 1.5, unit = "count", basis = "illustrative" }
+ramp_months = { value = 8, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 60, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 6000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 500, unit = "AED", basis = "illustrative" }
+technology = { value = 1000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 1500, unit = "AED", basis = "illustrative" }
+insurance = { value = 500, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 6000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.8, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 3150, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 1900, unit = "AED", basis = "illustrative" }
+churn = { value = 0.07, unit = "share", basis = "illustrative" }
+cac = { value = 5000, unit = "AED", basis = "illustrative" }
+volume = { value = 1, unit = "count", basis = "illustrative" }
+ramp_months = { value = 12, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 5250, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 2200, unit = "AED", basis = "illustrative" }
+churn = { value = 0.025, unit = "share", basis = "illustrative" }
+cac = { value = 2500, unit = "AED", basis = "illustrative" }
+volume = { value = 2.5, unit = "count", basis = "illustrative" }
+ramp_months = { value = 5, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 130, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 45
+differentiation = 30
+
+[[risks]]
+category = "market"
+description = "Owners value the advice but do not pay every month"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell a fixed result first, then the monthly service"
+owner = "Founder"
+residual = "Slow decisions"
+warning_sign = "Fewer than one new client a month"
+critical = true
+stress = "S-1"
+
+[[risks]]
+category = "execution"
+description = "The service depends on one or two senior people"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Write every step down and let two people know each client"
+owner = "Founder"
+residual = "Clients follow the person"
+warning_sign = "A senior person gives notice"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Trust has to be earned, so each sale takes months"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work with bookkeepers and business groups"
+owner = "Founder"
+residual = "Sales stay slow"
+warning_sign = "Cost per client above AED 5,000"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "competition"
+description = "Bookkeeping firms add the same service (C-18)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Work with them as their senior partner"
+owner = "Founder"
+residual = "Prices fall for simple work"
+warning_sign = "A bookkeeper offers advice free"
+critical = false
+stress = "S-6"
+
+[[risks]]
+category = "regulatory"
+description = "Some advice may need an approval"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Leave tax and investment advice to licensed partners"
+owner = "Founder"
+residual = "The line is not always clear"
+warning_sign = "A client asks for a tax opinion"
+critical = false
+stress = "S-7"
+
+[[risks]]
+category = "cash_flow"
+description = "Few clients carry all the costs"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Keep the fixed costs near zero until ten clients pay"
+owner = "Founder"
+residual = "One lost client hurts"
+warning_sign = "Cash below six months of costs"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "supplier"
+description = "Senior people cost more than planned"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Agree a price per day before selling"
+owner = "Founder"
+residual = "Good people have other offers"
+warning_sign = "Day rates rise by a tenth"
+critical = false
+stress = "S-5"

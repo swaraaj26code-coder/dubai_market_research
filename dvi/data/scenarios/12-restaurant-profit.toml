@@ -1,0 +1,145 @@
+# Shows restaurants each week which dishes and offers lose money on delivery apps.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Delivery profit checks for restaurants"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 630, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 160, unit = "AED", basis = "illustrative" }
+churn = { value = 0.045, unit = "share", basis = "illustrative" }
+cac = { value = 900, unit = "AED", basis = "illustrative" }
+volume = { value = 8, unit = "count", basis = "illustrative" }
+ramp_months = { value = 7, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 350, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 14000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 900, unit = "AED", basis = "illustrative" }
+technology = { value = 3000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2000, unit = "AED", basis = "illustrative" }
+insurance = { value = 300, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 15000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.4, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 420, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 170, unit = "AED", basis = "illustrative" }
+churn = { value = 0.07, unit = "share", basis = "illustrative" }
+cac = { value = 1300, unit = "AED", basis = "illustrative" }
+volume = { value = 5, unit = "count", basis = "illustrative" }
+ramp_months = { value = 10, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 945, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 180, unit = "AED", basis = "illustrative" }
+churn = { value = 0.03, unit = "share", basis = "illustrative" }
+cac = { value = 700, unit = "AED", basis = "illustrative" }
+volume = { value = 13, unit = "count", basis = "illustrative" }
+ramp_months = { value = 5, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 650, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 55
+differentiation = 40
+
+[[risks]]
+category = "market"
+description = "Restaurants stop paying for software first when money is short (C-120)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Charge a share of the saving in the first months"
+owner = "Founder"
+residual = "Many restaurants close each year"
+warning_sign = "More than one in ten branches cancels in a month"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "supplier"
+description = "The delivery apps close or change the access to order data"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Work with files that the restaurant exports itself"
+owner = "Founder"
+residual = "Dependence on the apps stays"
+warning_sign = "An export button disappears"
+critical = true
+stress = "S-5"
+
+[[risks]]
+category = "competition"
+description = "The apps offer the same report free of charge"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Compare all apps with each other, which no single app will do"
+owner = "Founder"
+residual = "No lasting protection"
+warning_sign = "An app announces a profit report"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "customer_acquisition"
+description = "Owners are busy and distrust new software"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Bring the result of a free check to the first meeting"
+owner = "Founder"
+residual = "Sales stay slow"
+warning_sign = "Cost per branch above AED 1,300"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "cash_flow"
+description = "A data specialist is paid long before enough branches sign up"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Do the work by hand until 30 branches pay"
+owner = "Founder"
+residual = "The base case needs more than AED 500,000"
+warning_sign = "Fewer than eight new branches a month"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "operational"
+description = "A wrong figure leads to a bad menu decision"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Show the calculation for each dish and let the owner confirm the food cost"
+owner = "Founder"
+residual = "Food costs change every week"
+warning_sign = "An owner finds an error"
+critical = false
+
+[[risks]]
+category = "execution"
+description = "The founder must understand kitchens and data"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Work with a former restaurant manager"
+owner = "Founder"
+residual = "Dependence on that person"
+warning_sign = "Owners do not follow the advice"
+critical = false
+stress = "S-1"

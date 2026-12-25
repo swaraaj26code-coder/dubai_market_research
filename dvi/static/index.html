@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai Venture Intelligence</title>
+<meta name="description" content="Business ideas for Dubai, tested against evidence and a full cash forecast">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 4c3 0 3 8 6 8s4-10 8-10' fill='none' stroke='%23647c9b' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<aside class="side">
+  <a class="brand" href="#overview">Dubai Venture Intelligence</a>
+  <nav aria-label="Pages"></nav>
+</aside>
+<header class="top">
+  <a class="brand" href="#overview">Dubai Venture Intelligence</a>
+  <form id="search" role="search"><input type="search" aria-label="Search the ideas" placeholder="Search the ideas"></form>
+  <fieldset id="currency"><legend>Show amounts in</legend>
+    <label><input type="radio" name="currency" value="AED" checked>AED</label>
+    <label title="1 AED = 26 rupees, the rate you set"><input type="radio" name="currency" value="INR">Rupees</label>
+  </fieldset>
+  <a id="todo" class="pill wait" href="#evidence"></a>
+  <span id="asof" class="muted"></span>
+</header>
+<main>
+  <div id="message" role="status" aria-live="polite"></div>
+  <div id="view" tabindex="-1"><p class="loading">Running the forecasts and ranking the ideas</p></div>
+</main>
+<footer>A calculation, not legal, tax or investment advice. <span id="rate"></span></footer>
+<dialog id="drawer" aria-labelledby="drawer-title"></dialog>
+<noscript><p>This page needs JavaScript.</p></noscript>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

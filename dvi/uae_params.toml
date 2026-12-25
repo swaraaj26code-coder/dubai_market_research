@@ -1,0 +1,81 @@
+# UAE rules used by the engine. Give the table a new version whenever a value changes.
+# status: PRIMARY_READ = official text read in full. PRIMARY_EXTRACT = official text seen as an extract.
+#         UNVERIFIED = not confirmed from an official source. The report lists every value that is not PRIMARY_READ.
+version = "2026-12-25"
+
+[vat_rate]
+label = "the VAT rate"
+id = "P-01"
+value = 0.05
+status = "PRIMARY_READ"
+source = "https://mof.gov.ae/en/public-finance/tax/vat/"
+
+[vat_mandatory_threshold]
+label = "the sales that make VAT registration a duty"
+id = "P-01"
+value = 375000
+status = "PRIMARY_READ"
+source = "https://mof.gov.ae/en/public-finance/tax/vat/"
+
+[vat_lookback_months]
+label = "the twelve months counted for VAT registration"
+id = "P-02"
+value = 12
+status = "UNVERIFIED"
+source = "Secondary guide. Tax authority text still to be read. The forward 30-day test is applied too."
+
+[vat_period_months]
+label = "paying VAT every three months"
+id = "P-13"
+value = 3
+status = "UNVERIFIED"
+source = "General knowledge: quarterly returns, paid in the month after the quarter ends."
+
+[ct_rate]
+label = "the corporate tax rate"
+id = "P-03"
+value = 0.09
+status = "PRIMARY_EXTRACT"
+source = "Cabinet Decision 116 of 2022"
+
+[ct_zero_band]
+label = "the income free of corporate tax"
+id = "P-03"
+value = 375000
+status = "PRIMARY_EXTRACT"
+source = "Cabinet Decision 116 of 2022"
+
+[ct_payment_delay_months]
+label = "when corporate tax is due"
+id = "P-14"
+value = 9
+status = "UNVERIFIED"
+source = "General knowledge: tax is due within nine months of the end of the tax period."
+
+[sbr_revenue_limit]
+label = "the sales limit for Small Business Relief"
+id = "P-04"
+value = 3000000
+status = "PRIMARY_READ"
+source = "Ministerial Decision 131 of 2026"
+
+[sbr_last_period_end_year]
+label = "the last year of Small Business Relief"
+id = "P-04"
+value = 2029
+status = "PRIMARY_READ"
+source = "Ministerial Decision 131 of 2026 (tax periods ending on or before 31 December 2029)"
+
+[loss_offset_cap]
+label = "how much of an earlier loss lowers the tax"
+id = "P-06"
+value = 0.75
+status = "PRIMARY_EXTRACT"
+source = "Federal Decree-Law 47 of 2022, Article 37"
+
+[usd_to_aed]
+label = "the dollar rate"
+id = "P-15"
+value = 3.6725
+status = "UNVERIFIED"
+source = "General knowledge: the dirham's fixed rate to the US dollar. Central Bank text still to be read."

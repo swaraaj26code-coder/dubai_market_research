@@ -1,0 +1,784 @@
+{
+ "prices": [
+  {
+   "service": "Monthly bookkeeping",
+   "idea": "1-e-invoicing",
+   "rows": [
+    {
+     "who": "BesTax, up to 10 transactions",
+     "price": "From AED 550 a month",
+     "claim": "C-16"
+    },
+    {
+     "who": "Meydan Free Zone, up to 100 transactions",
+     "price": "AED 1,000 a month",
+     "claim": "C-15"
+    },
+    {
+     "who": "Usual range, according to mazeed",
+     "price": "AED 750 to AED 5,000 a month",
+     "claim": "C-18"
+    },
+    {
+     "who": "BesTax, software set-up",
+     "price": "AED 1,000, paid once",
+     "claim": "C-17"
+    },
+    {
+     "who": "Tally, software to do it yourself",
+     "price": "AED 2,340 for a Silver licence",
+     "claim": "C-19"
+    }
+   ],
+   "lesson": "Bookkeeping alone is cheap. A new firm must sell the change to e-invoicing, not only the books."
+  },
+  {
+   "service": "Money-laundering compliance",
+   "idea": "6-aml-service",
+   "rows": [
+    {
+     "who": "Outsourced, mid-sized firm",
+     "price": "AED 60,000 to AED 180,000 a year",
+     "claim": "C-54"
+    },
+    {
+     "who": "Own compliance officer, mid-sized firm",
+     "price": "AED 350,000 to AED 600,000 a year",
+     "claim": "C-54"
+    }
+   ],
+   "lesson": "No price was found for very small offices, although a typical broker's office is very small (C-50)."
+  },
+  {
+   "service": "Collecting unpaid invoices",
+   "idea": "7-invoice-chasing",
+   "rows": [
+    {
+     "who": "Oddcoll",
+     "price": "19.5% of the money recovered",
+     "claim": "C-57"
+    }
+   ],
+   "lesson": "Rivals are paid only when they succeed. A monthly fee has to prove that it brings money in sooner."
+  },
+  {
+   "service": "Home inspection",
+   "idea": "5-home-inspection",
+   "rows": [
+    {
+     "who": "Inside Realty, new studio",
+     "price": "From AED 1,500",
+     "claim": "C-37"
+    },
+    {
+     "who": "Guide price, apartment",
+     "price": "AED 800 to AED 2,500",
+     "claim": "C-38"
+    },
+    {
+     "who": "Guide price, villa",
+     "price": "AED 2,000 to AED 6,000 or more",
+     "claim": "C-38"
+    }
+   ],
+   "lesson": "The same work has very different prices. The cautious case uses the lowest one and never pays back."
+  },
+  {
+   "service": "Looking after a rented home",
+   "idea": "8-property-management",
+   "rows": [
+    {
+     "who": "Usual share of the yearly rent",
+     "price": "5% to 8%",
+     "claim": "C-41"
+    },
+    {
+     "who": "Engel & Völkers",
+     "price": "5% to 7% of the rent collected",
+     "claim": "C-42"
+    },
+    {
+     "who": "Fixed yearly plan for lower rents",
+     "price": "AED 3,950 to AED 5,000",
+     "claim": "C-43"
+    }
+   ],
+   "lesson": "A fee tied to the rent falls when rents fall. A fixed fee does not."
+  },
+  {
+   "service": "Private tutoring",
+   "idea": "9-tutoring",
+   "rows": [
+    {
+     "who": "First price asked of one parent",
+     "price": "AED 500 an hour",
+     "claim": "C-62"
+    },
+    {
+     "who": "Price the same parent agreed",
+     "price": "AED 350 an hour",
+     "claim": "C-62"
+    }
+   ],
+   "lesson": "This is one parent's story, not an average. It shows that the price was open to bargaining."
+  },
+  {
+   "service": "Mould and air ducts",
+   "idea": "13-mould-cleaning",
+   "rows": [
+    {
+     "who": "Urban Company, filter and vent",
+     "price": "From AED 99",
+     "claim": "C-77"
+    },
+    {
+     "who": "Urban Company, ducts of one air conditioner",
+     "price": "From AED 349",
+     "claim": "C-78"
+    }
+   ],
+   "lesson": "A large app already sells the simple job. Only a proven result can carry a higher price."
+  },
+  {
+   "service": "Yearly home maintenance",
+   "idea": "3-home-maintenance",
+   "rows": [
+    {
+     "who": "Home with 1 bedroom",
+     "price": "AED 3,000 to AED 4,000 a year",
+     "claim": "C-75"
+    },
+    {
+     "who": "Studio",
+     "price": "From AED 2,000 a year",
+     "claim": "C-76"
+    }
+   ],
+   "lesson": "Single visits start at AED 99 (C-77), so customers can do without a contract."
+  },
+  {
+   "service": "Home charger for an electric car",
+   "idea": "10-ev-chargers",
+   "rows": [
+    {
+     "who": "Usual range, fitted",
+     "price": "AED 2,500 to AED 7,000",
+     "claim": "C-70"
+    }
+   ],
+   "lesson": "The plan loses money at a price inside this range, because too few chargers are sold each month."
+  },
+  {
+   "service": "Commission on home services",
+   "idea": "4-services-marketplace",
+   "rows": [
+    {
+     "who": "Urban Company outside India, one quarter",
+     "price": "₹75 crore kept of ₹267 crore booked",
+     "claim": "C-81"
+    }
+   ],
+   "lesson": "That is about 28% of each booking. Even so, its margin was only 2.0% of bookings (C-82)."
+  },
+  {
+   "service": "Parcel delivery",
+   "idea": "2-pet-shop",
+   "sells": false,
+   "rows": [
+    {
+     "who": "Quiqup, next day, one emirate",
+     "price": "AED 22 for a standard parcel",
+     "claim": "C-21"
+    }
+   ],
+   "lesson": "The page is older than 30 days, so this price counts as out of date."
+  },
+  {
+   "service": "Corporate tax return",
+   "idea": "O-040",
+   "rows": [
+    {
+     "who": "BCL Globiz, small company",
+     "price": "AED 500 plus VAT",
+     "claim": "C-90"
+    },
+    {
+     "who": "Finanshels, revenue under AED 1 million",
+     "price": "Free",
+     "claim": "C-91"
+    }
+   ],
+   "lesson": "Given away to win other work. It is a way in, not a business."
+  },
+  {
+   "service": "Used-car check",
+   "idea": "O-073",
+   "rows": [
+    {
+     "who": "Usual price at a workshop",
+     "price": "AED 199 to AED 400",
+     "claim": "C-74"
+    }
+   ],
+   "lesson": "Low for a job that needs a trip each time."
+  },
+  {
+   "service": "Dog grooming in a van",
+   "idea": "O-070",
+   "rows": [
+    {
+     "who": "Urban Company",
+     "price": "From AED 189",
+     "claim": "C-106"
+    }
+   ],
+   "lesson": "A large app already comes to the home."
+  },
+  {
+   "service": "Weight-loss pills",
+   "idea": "O-026",
+   "rows": [
+    {
+     "who": "Average in the UAE",
+     "price": "About USD 150 a month",
+     "claim": "C-85"
+    }
+   ],
+   "lesson": "Selling medicine probably needs a licensed clinic. This was not checked. The idea covers only the support next to it."
+  }
+ ],
+ "shared_costs": [
+  {
+   "what": "Licence in one free zone",
+   "price": "From AED 12,500",
+   "claim": "C-10"
+  },
+  {
+   "what": "First year in a free zone, set-up included",
+   "price": "AED 35,000 to AED 50,000",
+   "claim": "C-11"
+  },
+  {
+   "what": "Work permit",
+   "price": "AED 250 to AED 3,450",
+   "claim": "C-12"
+  },
+  {
+   "what": "Payment by a UAE card",
+   "price": "2.9% plus AED 1.00",
+   "claim": "C-20"
+  },
+  {
+   "what": "VAT",
+   "price": "5%",
+   "claim": "C-05"
+  },
+  {
+   "what": "VAT registration",
+   "price": "Once sales pass AED 375,000",
+   "claim": "C-04"
+  },
+  {
+   "what": "Corporate tax",
+   "price": "9% of income above AED 375,000",
+   "claim": "C-06"
+  }
+ ],
+ "problems": [
+  {
+   "problem": "Brokers and dealers break money-laundering rules and are fined",
+   "who": "Property brokers, gold dealers and similar firms",
+   "claims": [
+    "C-52",
+    "C-51",
+    "C-53"
+   ],
+   "strength": "Official count, and the guidance itself was read."
+  },
+  {
+   "problem": "Tenants and landlords fall out",
+   "who": "Tenants and landlords",
+   "claims": [
+    "C-46"
+   ],
+   "strength": "Official count, read in a newspaper. It does not say what the cases were about."
+  },
+  {
+   "problem": "Shoppers complain to the city",
+   "who": "Consumers of all kinds",
+   "claims": [
+    "C-96"
+   ],
+   "strength": "Official count, read in a newspaper. It covers every category together."
+  },
+  {
+   "problem": "Electronic invoices become a duty, with fines",
+   "who": "Companies that sell to other companies",
+   "claims": [
+    "C-01",
+    "C-02"
+   ],
+   "strength": "Official rule, read in full. That small companies find it hard is Claude's view."
+  },
+  {
+   "problem": "Invoices are paid late",
+   "who": "Small companies that give credit",
+   "claims": [
+    "C-56",
+    "C-87"
+   ],
+   "strength": "Two surveys, one by a credit insurer and one of only 188 owners."
+  },
+  {
+   "problem": "New customers are hard to find",
+   "who": "Owners of small companies",
+   "claims": [
+    "C-86"
+   ],
+   "strength": "A survey of 188 owners by a payments firm that sells to them."
+  },
+  {
+   "problem": "School fees hurt when they fall due",
+   "who": "Families with children in private school",
+   "claims": [
+    "C-67"
+   ],
+   "strength": "A survey by a pay-later app of its own users, which gains from this answer."
+  },
+  {
+   "problem": "Households are cutting back",
+   "who": "Residents",
+   "claims": [
+    "C-97"
+   ],
+   "strength": "An online survey of 800 residents in April 2026. It speaks against anything people can do without."
+  },
+  {
+   "problem": "Pupils need help outside school",
+   "who": "Families of older pupils",
+   "claims": [
+    "C-61"
+   ],
+   "strength": "A study, read in a newspaper. The year of the study is not stated."
+  },
+  {
+   "problem": "Banks lend little to small companies",
+   "who": "Small and medium companies",
+   "claims": [
+    "C-94"
+   ],
+   "strength": "One newspaper figure that names no source. Another report says up to a tenth."
+  },
+  {
+   "problem": "Delivery orders bring restaurants less",
+   "who": "Restaurants on delivery apps",
+   "claims": [
+    "C-102",
+    "C-101"
+   ],
+   "strength": "Till data from one software firm's own customers."
+  },
+  {
+   "problem": "Many owners cannot look after their homes",
+   "who": "Investors who live abroad",
+   "claims": [
+    "C-40",
+    "C-39"
+   ],
+   "strength": "Official count of where owners live. That they struggle is Claude's view."
+  },
+  {
+   "problem": "Buyers have little time to find faults",
+   "who": "Buyers of new homes",
+   "claims": [
+    "C-35",
+    "C-36"
+   ],
+   "strength": "The number of homes is a property firm's forecast. The problem itself is Claude's view."
+  },
+  {
+   "problem": "Mould and dirty ducts after the summer",
+   "who": "People in older or closed-up homes",
+   "claims": [
+    "C-79"
+   ],
+   "strength": "One company's word about its own requests."
+  },
+  {
+   "problem": "Companies miss their target for hiring Emiratis",
+   "who": "Companies above the size the law sets",
+   "claims": [
+    "C-93"
+   ],
+   "strength": "The fine was read in a newspaper. How many companies miss the target is not known."
+  }
+ ],
+ "market": [
+  "C-115",
+  "C-116",
+  "C-117",
+  "C-13",
+  "C-30",
+  "C-28",
+  "C-92",
+  "C-35",
+  "C-45",
+  "C-39",
+  "C-64",
+  "C-68",
+  "C-112",
+  "C-113",
+  "C-114"
+ ],
+ "conflicts": [
+  {
+   "topic": "State of the economy",
+   "says": [
+    {
+     "text": "Dubai's economy shrank 2.3% in the first half of 2026",
+     "claim": "C-115"
+    },
+    {
+     "text": "Companies were growing in November, at 54.2 on the activity index",
+     "claim": "C-116"
+    }
+   ],
+   "used": "Both can be true, because they cover different months."
+  },
+  {
+   "topic": "Homes finished in 2027",
+   "says": [
+    {
+     "text": "Over 60,000",
+     "claim": "C-35"
+    },
+    {
+     "text": "Up to 162,500",
+     "claim": null
+    }
+   ],
+   "used": "The lower figure."
+  },
+  {
+   "topic": "Price of a home inspection",
+   "says": [
+    {
+     "text": "From AED 1,500 for a studio",
+     "claim": "C-37"
+    },
+    {
+     "text": "AED 800 to AED 2,500 for an apartment",
+     "claim": "C-38"
+    }
+   ],
+   "used": "The base case uses the first, the cautious case the lowest."
+  },
+  {
+   "topic": "Size of the pet market",
+   "says": [
+    {
+     "text": "USD 237 million for pet food",
+     "claim": "C-31"
+    },
+    {
+     "text": "USD 285 million for all pet care",
+     "claim": "C-111"
+    }
+   ],
+   "used": "Pet food only. Both come from the same firm, which does not explain its method."
+  },
+  {
+   "topic": "Short-let homes in Dubai",
+   "says": [
+    {
+     "text": "33,795 active listings, 10.2% more than a year before",
+     "claim": "C-47"
+    },
+    {
+     "text": "18,902 listings, 65.6% fewer than a year before",
+     "claim": null
+    },
+    {
+     "text": "13,224 listings",
+     "claim": null
+    }
+   ],
+   "used": "None. The idea stays low in the list, and one funded operator reportedly planned to stop (C-48)."
+  },
+  {
+   "topic": "Bank loans to small companies",
+   "says": [
+    {
+     "text": "About 4% of outstanding loans",
+     "claim": "C-94"
+    },
+    {
+     "text": "Up to 10%",
+     "claim": null
+    }
+   ],
+   "used": "4%, marked as second-hand."
+  },
+  {
+   "topic": "Companies registered for corporate tax",
+   "says": [
+    {
+     "text": "About 640,000",
+     "claim": "C-89"
+    },
+    {
+     "text": "651,000",
+     "claim": null
+    }
+   ],
+   "used": "The first. The difference changes nothing."
+  },
+  {
+   "topic": "Use of AI by small companies",
+   "says": [
+    {
+     "text": "57% of owners asked use it",
+     "claim": "C-88"
+    },
+    {
+     "text": "12% of companies pay for it",
+     "claim": null
+    }
+   ],
+   "used": "Both warn the same way: using a free tool is not paying for a service."
+  },
+  {
+   "topic": "Restaurants in Dubai",
+   "says": [
+    {
+     "text": "13,000",
+     "claim": null
+    },
+    {
+     "text": "More than 15,000",
+     "claim": null
+    }
+   ],
+   "used": "None. The restaurant dossier shows no market size."
+  },
+  {
+   "topic": "Used-car sales in the UAE",
+   "says": [
+    {
+     "text": "USD 5.79 billion a year",
+     "claim": null
+    },
+    {
+     "text": "USD 20.55 billion a year",
+     "claim": null
+    }
+   ],
+   "used": "None. Two research firms differ by more than three times."
+  }
+ ],
+ "assumptions": [
+  {
+   "text": "What it costs to win a customer, how many leave and how many buy",
+   "inputs": [
+    "cac",
+    "acquisition",
+    "churn",
+    "volume",
+    "gmv"
+   ]
+  },
+  {
+   "text": "How fast sales build up and how many customers can be reached at all",
+   "inputs": [
+    "ramp_months",
+    "reachable_volume"
+   ]
+  },
+  {
+   "text": "What it costs to serve one customer or make one sale",
+   "inputs": [
+    "variable_cost",
+    "unit_cost"
+   ]
+  },
+  {
+   "text": "Salaries, rent, marketing and the founder's own pay",
+   "inputs": [
+    "staff",
+    "office_warehouse",
+    "fixed_marketing",
+    "founder_pay"
+   ]
+  },
+  {
+   "text": "How long a licence takes. No activity or approval was confirmed with an authority",
+   "inputs": [
+    "weeks_to_licence"
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "sector": "Property services",
+   "read": "Homes finished and sold, rents, investors, disputes, management fees and inspection prices",
+   "missing": "How many buyers pay for an inspection. The land department's website reportedly allows personal use only."
+  },
+  {
+   "sector": "Construction and infrastructure",
+   "read": "Only the number of homes being finished",
+   "missing": "Builders, labour costs, tenders and machine prices. This is the weakest sector here."
+  },
+  {
+   "sector": "Business buying and procurement",
+   "read": "One Saudi platform and restaurant delivery figures",
+   "missing": "What small companies pay their suppliers today."
+  },
+  {
+   "sector": "Logistics and supply chain",
+   "read": "Delivery companies, the new rule for bikes, warehouse rents and one parcel price",
+   "missing": "Prices for storing and packing, and which bike devices will be approved."
+  },
+  {
+   "sector": "Healthcare and wellness",
+   "read": "Home-care licences, older residents and the price of weight-loss pills",
+   "missing": "Prices for home nursing and therapy. The sites that list them do not allow automated reading."
+  },
+  {
+   "sector": "Education and training",
+   "read": "Pupils, tutoring, the strain on parents and the tutor permit",
+   "missing": "Fees and results by school. The regulator's data may not be used for profit."
+  },
+  {
+   "sector": "Financial and professional services",
+   "read": "E-invoicing, tax, money-laundering fines, and prices of bookkeeping and debt recovery",
+   "missing": "Compliance prices for very small firms, and the number of companies by size."
+  },
+  {
+   "sector": "Help for small companies",
+   "read": "New companies, one survey of owners and the fine for missing hiring targets",
+   "missing": "What owners pay today for help with customers and paperwork."
+  },
+  {
+   "sector": "AI, software and automation",
+   "read": "One survey of owners on their use of AI",
+   "missing": "Proof that small companies here pay for it."
+  },
+  {
+   "sector": "Food and grocery",
+   "read": "Growth of delivery, food waste, one funding round and one closed start-up",
+   "missing": "The number of restaurants. The figures found contradict each other."
+  },
+  {
+   "sector": "Home services",
+   "read": "Bookings and prices of one listed company, maintenance contracts and a rise in mould requests",
+   "missing": "Reviews of providers. Google's rules forbid keeping them."
+  },
+  {
+   "sector": "Automotive and mobility",
+   "read": "Electric cars, public chargers, and prices of chargers and car checks",
+   "missing": "How many used cars change hands."
+  },
+  {
+   "sector": "E-commerce and specialist marketplaces",
+   "read": "Pet food, second-hand electronics in Europe, delivery and card fees",
+   "missing": "Search interest, and the sales of local competitors."
+  },
+  {
+   "sector": "Tourism and hospitality",
+   "read": "Visitors, hotel occupancy and events",
+   "missing": "Room rates and ticket prices. A new shock would change every idea here."
+  },
+  {
+   "sector": "Sustainability and energy",
+   "read": "Food waste and the fines in the climate law",
+   "missing": "What a small company pays for an emissions record, and any solar figure."
+  },
+  {
+   "sector": "Services for expatriates",
+   "read": "Population, new companies and rental contracts",
+   "missing": "How many people arrive and leave each year."
+  },
+  {
+   "sector": "Niche consumer products",
+   "read": "The pet care market and the number of delivery companies",
+   "missing": "Any sales figure for these products."
+  },
+  {
+   "sector": "Subscriptions and aggregation",
+   "read": "Households, residents, visitors and births",
+   "missing": "Proof that people here pay for such subscriptions."
+  }
+ ],
+ "unavailable": [
+  {
+   "what": "Search trends (Google Trends)",
+   "why": "The data service takes applications only",
+   "instead": "Surveys and official counts. Search interest was not measured."
+  },
+  {
+   "what": "Reviews on Google, app stores and forums",
+   "why": "Their rules forbid collecting or keeping them",
+   "instead": "Official counts of complaints and rental disputes. No review analysis was done."
+  },
+  {
+   "what": "Reddit, X, TikTok and Facebook",
+   "why": "Closed to new projects, or paid",
+   "instead": "Nothing. Social media was not used."
+  },
+  {
+   "what": "Counting competitors on a map (OpenStreetMap)",
+   "why": "Three public servers did not answer in time",
+   "instead": "Named competitors only. Market shares are not known."
+  },
+  {
+   "what": "GitHub",
+   "why": "Only search results were read, and part of the searches hit the limit",
+   "instead": "Nothing. No code or dataset from GitHub is used."
+  },
+  {
+   "what": "Dubai's open data portal",
+   "why": "It refused an automated visit",
+   "instead": "Totals published by the Dubai Media Office and newspapers."
+  },
+  {
+   "what": "Market data tools connected to Claude",
+   "why": "None is connected here",
+   "instead": "Web search, reading pages and Python."
+  },
+  {
+   "what": "Official news agency (WAM)",
+   "why": "Its pages show no text without a browser",
+   "instead": "The Dubai Media Office and newspapers."
+  },
+  {
+   "what": "Ministry of Human Resources and the Dubai law portal",
+   "why": "Both sites did not answer in time",
+   "instead": "The federal government portal and newspapers."
+  },
+  {
+   "what": "Federal Tax Authority",
+   "why": "Its terms allow non-commercial use only",
+   "instead": "The Ministry of Finance, and a newspaper for the number of firms."
+  },
+  {
+   "what": "Schools regulator and land department data",
+   "why": "Their terms do not allow use for profit",
+   "instead": "Media office announcements and newspapers."
+  },
+  {
+   "what": "The electricity company's guide to chargers",
+   "why": "The document is locked against copying",
+   "instead": "A car website's price range."
+  },
+  {
+   "what": "Paid databases such as Statista or PitchBook",
+   "why": "No account",
+   "instead": "Published summaries only. Funding rounds come from news sites."
+  },
+  {
+   "what": "Academic papers",
+   "why": "None was opened. One study on tutoring was read through a newspaper",
+   "instead": "The newspaper, marked as second-hand."
+  }
+ ]
+}

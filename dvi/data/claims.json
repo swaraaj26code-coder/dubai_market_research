@@ -1,0 +1,3931 @@
+[
+ {
+  "id": "C-01",
+  "scenarios": [
+   "1-e-invoicing",
+   "15-first-year-package"
+  ],
+  "text": "Businesses with revenue below AED 50,000,000 must appoint an e-invoicing provider by 31 March 2027 and start by 1 July 2027.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+    "sha256": "bed76e6cab7f3893a6ff9b0c190a15f8775e20cfcf893339e1bb75a861f7c5fb",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "2 Person < AED 50,000,000 31st March 2027 1st July 2027",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The ministry's table gives the same two dates.",
+    "page": 20
+   },
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+    "sha256": "cfa0801ac93569b108b7af100ffef22b23f934314e78357655d8a7ceae68e32b",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "(b) A Person subject to the Electronic Invoicing System and whose Revenue is less than AED 50,000,000 shall appoint an Accredited Service Provider by 31 March 2027 and shall implement the Electronic Invoicing System by 1 July 2027.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "second search",
+    "stance": "SUPPORTS",
+    "reason": "The decision itself sets both dates.",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "C-02",
+  "scenarios": [
+   "1-e-invoicing"
+  ],
+  "text": "Missing the e-invoicing deadline costs AED 5,000 at first and AED 5,000 for each further month, up to AED 50,000 in twelve months.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/",
+    "sha256": "b3d3bd5651605b656c6b0c3740b9ce2cf8088e30720bf08dc14db3bc3ff845f3",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "a penalty of AED 5,000 applies for the initial violation, followed by AED 5,000 for each month or part thereof during which the non-compliance continues, subject to a maximum aggregate penalty of AED 50,000 for these violations in any twelve consecutive months.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "States the amounts and the limit."
+   }
+  ]
+ },
+ {
+  "id": "C-03",
+  "scenarios": [
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "13-mould-cleaning"
+  ],
+  "text": "Sales to consumers do not need an electronic invoice.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+    "sha256": "bed76e6cab7f3893a6ff9b0c190a15f8775e20cfcf893339e1bb75a861f7c5fb",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "There is no obligation for the supplier or the agent to issue an Electronic Invoice in relation to a supply that is made to a consumer.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Says so directly.",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "C-04",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "13-mould-cleaning",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "A business must register for VAT once taxable supplies and imports exceed AED 375,000.",
+  "value": "375000",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/",
+    "sha256": "004ab36ca2cc8dc5f81879308f3b644c1436aa5bd26fba0897b2d61a2e2e0f6f",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "A business must register for VAT if their taxable supplies and imports exceed the mandatory registration threshold of AED 375,000.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "States the threshold."
+   }
+  ]
+ },
+ {
+  "id": "C-05",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "13-mould-cleaning",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "The standard VAT rate is 5%.",
+  "value": "5",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/",
+    "sha256": "004ab36ca2cc8dc5f81879308f3b644c1436aa5bd26fba0897b2d61a2e2e0f6f",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "was introduced across the UAE on 1st January 2018 at a standard rate of 5%.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "States the rate."
+   }
+  ]
+ },
+ {
+  "id": "C-06",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "13-mould-cleaning",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "Taxable income above AED 375,000 is taxed at 9%.",
+  "value": "9",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf",
+    "sha256": "7f753bb433b491f90d78a23e00dbac8bcd5273156340d6a0b7ce52f9f24cee06",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "the Taxable Income of a Taxable Person that exceeds the amount of (375,000) three hundred seventy-five thousand dirhams shall be subject to Corporate Tax at (9%) nine percent in the relevant Tax Period.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The decision itself sets the rate.",
+    "page": 2
+   },
+   {
+    "source_id": "SRC-031",
+    "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+    "sha256": "d4233246630dae31e35579900bd6ff80cf3f2c83193e8d4b4e72ddd7bce71c8c",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "9 per cent for taxable income above AED 375,000",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "second search",
+    "stance": "SUPPORTS",
+    "reason": "The government portal gives the same rate."
+   }
+  ]
+ },
+ {
+  "id": "C-07",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "13-mould-cleaning",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "Small Business Relief covers tax periods that end on or before 31 December 2029.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+    "sha256": "6200cfa6196d94630100f8ae820ad3c359d25f661cc0358ac4fb182c96c0d755",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-29",
+    "excerpt": "such threshold shall continue to apply to subsequent Tax Periods that end on or before 31 December 2029.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The amended rule gives this end date.",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "C-08",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "13-mould-cleaning",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "Small Business Relief ends on 31 December 2026.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CONTEXT",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+    "sha256": "6200cfa6196d94630100f8ae820ad3c359d25f661cc0358ac4fb182c96c0d755",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-29",
+    "excerpt": "such threshold shall continue to apply to subsequent Tax Periods that end on or before 31 December 2029.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "REPLACED",
+    "reason": "Many guides still give the old date. Decision 131 of 2026 extended it.",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "C-09",
+  "scenarios": [
+   "1-e-invoicing"
+  ],
+  "text": "Cabinet Decision 106 of 2025 sets the e-invoicing fines.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CONTEXT",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/",
+    "sha256": "b3d3bd5651605b656c6b0c3740b9ce2cf8088e30720bf08dc14db3bc3ff845f3",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "replacing the Cabinet Decision No. (106) of 2025.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "REPLACED",
+    "reason": "A newer decision replaced it and added a yearly limit."
+   }
+  ]
+ },
+ {
+  "id": "C-10",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "4-services-marketplace",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "A Meydan Free Zone licence starts at AED 12,500.",
+  "value": "12500",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "FEE",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-032",
+    "url": "https://www.meydanfz.ae/blog/low-cost-business-setup-in-dubai",
+    "sha256": "3c1ff69c7a092a9b3abd56103f72138049a6158513c99678e6ac182e3203fd4a",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Meydan Free Zone offers some of the best business setup offers in Dubai, starting from AED 12,500.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The free zone's own price."
+   }
+  ]
+ },
+ {
+  "id": "C-11",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "4-services-marketplace",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "Setting up in a Dubai free zone typically costs AED 35,000 to AED 50,000 in the first year, according to DMCC.",
+  "value": "35000",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "FEE",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-033",
+    "url": "https://dmcc.ae/blog/dubai-freezone-company-setup-cost",
+    "sha256": "7a54dd681e8ca92522b87a0a771cfda8a941588c8104d1303e856a55955e2155",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Setting up a company in Dubai typically costs between AED 35,000 and AED 50,000 in the first year.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "DMCC's own figure, including a desk."
+   }
+  ]
+ },
+ {
+  "id": "C-12",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "9-tutoring",
+   "10-ev-chargers",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "13-mould-cleaning",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "A work permit costs AED 250 to AED 3,450, depending on the company's classification.",
+  "value": "3450",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "FEE",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-031",
+    "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+    "sha256": "5c9a91a32fac9a35377ea61d1ad4d52a3d625b9a273e1edf693423ae6c1af392",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "The cost of issuing and renewing a work permit ranges from AED 250 to AED 3,450, and it depends on the company’s classification: A, B or C.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "States the range. Medical test, ID and entry permit are extra."
+   }
+  ]
+ },
+ {
+  "id": "C-13",
+  "scenarios": [
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace"
+  ],
+  "text": "Dubai had 4,847,096 residents at the end of November.",
+  "value": "4847096",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "November 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/uae/dubai-population-nears-485-million-after-adding-nearly-267000-residents-in-2026-1.500767766",
+    "sha256": "be639f4f2eb8e896b8f4c842688dfcb1237d92cbb01697aa178bd01caf65b1e4",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-01",
+    "excerpt": "showed that the emirate’s population reached 4,847,096 at the end of November, up from 4,580,300 at the end of 2025.",
+    "geography": "DUBAI",
+    "original": "Dubai Data and Statistics Establishment",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Quotes the official count, but is a newspaper."
+   }
+  ]
+ },
+ {
+  "id": "C-14",
+  "scenarios": [
+   "1-e-invoicing",
+   "11-booking-desk"
+  ],
+  "text": "Small and medium companies are about 95% of all companies in the UAE.",
+  "value": "95",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/business/markets/uae-small-business-licences-jump-over-900-in-two-decades-1.500664805",
+    "sha256": "3d1561ba08c4a8cc391ed7d1740c5b39ce8a40d60b395db200fa71e02ccd13cd",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "SMEs, which account for about 95% of all companies operating in the country and more than 85% of private-sector jobs.",
+    "geography": "UAE",
+    "original": "Ministry of Economy and Tourism",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A newspaper quoting the ministry."
+   }
+  ]
+ },
+ {
+  "id": "C-15",
+  "scenarios": [
+   "1-e-invoicing",
+   "15-first-year-package"
+  ],
+  "text": "Meydan charges AED 1,000 a month for bookkeeping of up to 100 transactions.",
+  "value": "1000",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-032",
+    "url": "https://www.meydanfz.ae/meydan-plus/maccounting/bookkeeping",
+    "sha256": "391443b862b60861500aaa85a4bafc17925ff47d49334440587f4d71fc615ed7",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Basic Plan AED 1,000 per month Up to 100 transactions",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A competitor's own price."
+   }
+  ]
+ },
+ {
+  "id": "C-16",
+  "scenarios": [
+   "1-e-invoicing",
+   "12-restaurant-profit",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "BesTax bookkeeping starts at AED 550 a month for up to 10 transactions.",
+  "value": "550",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-035",
+    "url": "https://bestaxca.com/pricing/",
+    "sha256": "f180d51ed3a7aa0cf0cde5bf299bd69723c08e974e2c5ab5cf9b0f4f68184e6a",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Starting fromAED 550per month The starting price covers: One company, one bank account and up to 10 transactions a month.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A competitor's own price."
+   }
+  ]
+ },
+ {
+  "id": "C-17",
+  "scenarios": [
+   "1-e-invoicing"
+  ],
+  "text": "BesTax sets up accounting software for AED 1,000, paid once.",
+  "value": "1000",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-035",
+    "url": "https://bestaxca.com/pricing/",
+    "sha256": "f180d51ed3a7aa0cf0cde5bf299bd69723c08e974e2c5ab5cf9b0f4f68184e6a",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Accounting Software Setup Starting fromAED 1,000one-time setup",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A competitor's own price."
+   }
+  ]
+ },
+ {
+  "id": "C-18",
+  "scenarios": [
+   "1-e-invoicing",
+   "16-finance-manager"
+  ],
+  "text": "Outsourced bookkeeping in Dubai costs AED 750 to AED 5,000 a month for most businesses.",
+  "value": "750",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-039",
+    "url": "https://mazeed.com/blog/accounting-and-bookkeeping-services-in-dubai/",
+    "sha256": "1f64b14a6c49c4c89209fa73b7fa85d184c47f0f98d6d2487a066de78ceae763",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Outsourced bookkeeping in Dubai costs between AED 750 and AED 5,000 per month for most businesses.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "An accounting firm's own estimate, with no method given."
+   }
+  ]
+ },
+ {
+  "id": "C-19",
+  "scenarios": [
+   "1-e-invoicing",
+   "5-home-inspection",
+   "6-aml-service",
+   "7-invoice-chasing",
+   "8-property-management",
+   "11-booking-desk",
+   "12-restaurant-profit",
+   "14-aml-courses",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "Tally's example budget puts its Silver licence at AED 2,340 with 0 extra charge for the e-invoicing provider.",
+  "value": "2340",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-036",
+    "url": "https://tallysolutions.com/mena/uae-vat/e-invoicing-implementation-cost-uae-smes/",
+    "sha256": "c27469d76013e7e0afc6e68a4cf8f680aa109451487fe90bb67049d16233b6fc",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Software licence (TallyPrime Silver) 2,340 Additional ASP charges 0",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Tally's own licence price. Software makers include e-invoicing, so it is hard to charge for it alone."
+   }
+  ]
+ },
+ {
+  "id": "C-20",
+  "scenarios": [
+   "1-e-invoicing",
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "5-home-inspection",
+   "9-tutoring",
+   "10-ev-chargers",
+   "13-mould-cleaning",
+   "14-aml-courses"
+  ],
+  "text": "Stripe charges 2.9% plus AED 1.00 for each payment with a UAE card.",
+  "value": "2.9",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-037",
+    "url": "https://stripe.com/ae/pricing",
+    "sha256": "010558ac8290531fcc55ca80b1bc81851b7b2d2382bc2006bb3724f324f40e07",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "2.9% + AED 1.00per successful transaction for domestic cards",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Stripe's own price."
+   }
+  ]
+ },
+ {
+  "id": "C-21",
+  "scenarios": [
+   "2-pet-shop"
+  ],
+  "text": "Quiqup charges AED 22 to deliver a standard parcel the next day within one emirate.",
+  "value": "22",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-038",
+    "url": "https://www.quiqup.com/terms-of-service/quiqup-services-and-fees-schedule---self-service-26-07-15",
+    "sha256": "f973f584b778dd481a013b6cc9331f73da910380efd6e4860cb0a9a5d94a5957",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-15",
+    "excerpt": "4 HOUR Same Emirate NEXT DAY Same Emirate NEXT DAY Other Emirate THREE DAYS Remote Areas Default p ick-up and drop off AED 35 for distance up to 22 km and +AED 1 per additional km AED 22 AED 22 1 AED 37 1",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Second column of its price table."
+   }
+  ]
+ },
+ {
+  "id": "C-28",
+  "scenarios": [
+   "1-e-invoicing",
+   "7-invoice-chasing",
+   "11-booking-desk",
+   "16-finance-manager"
+  ],
+  "text": "The Dubai Chamber of Commerce had 292,486 active member companies at the end of the year.",
+  "value": "292486",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "End of 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/february/17-02/dubai-chamber-of-commerce-2025",
+    "sha256": "64f97b0dda56563211f8278b5412f3422d15e9d4f0fbe041e98a1b2db74e9397",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-02-17",
+    "excerpt": "active membership climbed to 292,486 by the end of the year, up from 258,318 in 2024 and representing annual growth of 13.2%.",
+    "geography": "DUBAI",
+    "original": "Dubai Chamber of Commerce",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The chamber's own annual figure, published by the government."
+   }
+  ]
+ },
+ {
+  "id": "C-29",
+  "scenarios": [
+   "1-e-invoicing",
+   "7-invoice-chasing",
+   "11-booking-desk",
+   "15-first-year-package",
+   "16-finance-manager"
+  ],
+  "text": "Active membership of the Dubai Chamber of Commerce grew 13.2% in a year.",
+  "value": "13.2",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "2025 against 2024",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/february/17-02/dubai-chamber-of-commerce-2025",
+    "sha256": "64f97b0dda56563211f8278b5412f3422d15e9d4f0fbe041e98a1b2db74e9397",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-02-17",
+    "excerpt": "active membership climbed to 292,486 by the end of the year, up from 258,318 in 2024 and representing annual growth of 13.2%.",
+    "geography": "DUBAI",
+    "original": "Dubai Chamber of Commerce",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The chamber's own annual figure, published by the government."
+   }
+  ]
+ },
+ {
+  "id": "C-30",
+  "scenarios": [
+   "2-pet-shop",
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "13-mould-cleaning"
+  ],
+  "text": "Dubai had 858,000 households, 7.9% more than a year before.",
+  "value": "858000",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "End of 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/uae/dubai-population-rises-by-226885-since-start-of-2026-1.500692623",
+    "sha256": "dbabb0be0e72247901bb7c8882bd90030cb326d26b7e660b01c46809c2639ddd",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "taking the total to 858,000 from 795,200 in 2024, an increase of 7.9 per cent.",
+    "geography": "DUBAI",
+    "original": "Dubai Data and Statistics Establishment",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Quotes the official count, but is a newspaper."
+   }
+  ]
+ },
+ {
+  "id": "C-31",
+  "scenarios": [
+   "2-pet-shop"
+  ],
+  "text": "One research firm estimates the UAE pet food market at USD 237 million.",
+  "value": "237000000",
+  "unit": "USD",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "MARKET",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-045",
+    "url": "https://www.kenresearch.com/industry-reports/uae-pet-food-market.md",
+    "sha256": "def4d9b76f9ef6983a55222078b3c64197630da58f938f31780ca3c294ad0289",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "The UAE Pet Food Market is estimated at USD 237 million in 2025.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "An estimate. The method is not explained, and other firms publish much lower figures."
+   }
+  ]
+ },
+ {
+  "id": "C-32",
+  "scenarios": [
+   "2-pet-shop"
+  ],
+  "text": "The same firm expects the UAE pet food market to grow 7.22% a year.",
+  "value": "7.22",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2025 to 2032",
+  "method": null,
+  "kind": "MARKET",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-045",
+    "url": "https://www.kenresearch.com/industry-reports/uae-pet-food-market.md",
+    "sha256": "def4d9b76f9ef6983a55222078b3c64197630da58f938f31780ca3c294ad0289",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "projected to expand from USD 237 million in 2025 to USD 386 million by 2032, representing a 7.22% CAGR.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A forecast by a research firm, not a measured figure."
+   }
+  ]
+ },
+ {
+  "id": "C-33",
+  "scenarios": [
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "13-mould-cleaning"
+  ],
+  "text": "Justlife, a home services app, says it has passed 10 million bookings.",
+  "value": "10000000",
+  "unit": "COUNT",
+  "geography": "OTHER",
+  "period": "Up to November 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-046",
+    "url": "https://mid-east.info/justlife-crosses-10-million-bookings-strengthening-its-role-in-the-uaes-service-economy/",
+    "sha256": "5a237fadef341c67559ff7118422c3503109cd826116a5d5f85c65cc2c6fc52f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-11-28",
+    "excerpt": "has surpassed 10 million bookings",
+    "geography": "OTHER",
+    "original": "Justlife",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own press release. Not audited, and covers more than the UAE."
+   }
+  ]
+ },
+ {
+  "id": "C-34",
+  "scenarios": [
+   "1-e-invoicing"
+  ],
+  "text": "The Ministry of Finance lists 93 accredited e-invoicing providers.",
+  "value": "93",
+  "unit": "COUNT",
+  "geography": "UAE",
+  "period": "List read on 25 December 2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+    "sha256": "565632089db2ac414308bedb183fb91cce935bdb66104c26da7a9e363767a72c",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "93 Zoho Software Trading LLC 121988",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The last numbered entry on the ministry's list."
+   }
+  ]
+ },
+ {
+  "id": "C-35",
+  "scenarios": [
+   "3-home-maintenance",
+   "5-home-inspection",
+   "8-property-management",
+   "13-mould-cleaning"
+  ],
+  "text": "About 55,600 homes are expected to be finished in Dubai this year, the most since 2008, and over 60,000 more in 2027.",
+  "value": "55600",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2026 and 2027",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/dubai-set-for-highest-annual-home-deliveries-since-2008-as-new-launches-slow",
+    "sha256": "f8e0ed6142fe7b6a9c9cc5d28e4329eee41e41d8c973851b675e7c69ac5a1f7f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-20",
+    "excerpt": "bringing total deliveries for the year to approximately 55,600 units – the highest annual completion volume since 2008. A further 60,000-plus units are projected to be delivered in 2027.",
+    "geography": "DUBAI",
+    "original": "Cushman & Wakefield Core",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. It is an expectation, and earlier years often fell short."
+   }
+  ]
+ },
+ {
+  "id": "C-36",
+  "scenarios": [
+   "5-home-inspection"
+  ],
+  "text": "Of 96,585 homes due for handover in 2026, 82.9% have already been sold.",
+  "value": "82.9",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/business/property/dubai-has-96585-homes-entering-the-market-in-2026-83-are-already-sold-1.500647675",
+    "sha256": "29ab8e400ea41b6fcc593ebdb43d71e40a648751997857ec73e5785ea9f692b1",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-21",
+    "excerpt": "Of the 96,585 homes due for handover in 2026, 80,127, or 82.9%, have already been sold.",
+    "geography": "DUBAI",
+    "original": "fäm Properties",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. It counts planned handovers, far more than the 55,600 expected in C-35."
+   }
+  ]
+ },
+ {
+  "id": "C-37",
+  "scenarios": [
+   "5-home-inspection"
+  ],
+  "text": "Inside Realty charges from AED 1,500 to inspect a new studio before handover.",
+  "value": "1500",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "November 2026",
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "EXCLUDED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-051",
+    "url": "https://insiderealty.ae/en/consulting/snagging/cost",
+    "sha256": "42be8a81cd40362a5be0d7348e9989656600ea39edefc92037b58ce75b133ad1",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "From AED 1,500 for a studio to AED 4,995 for a 5-bedroom villa with a majlis. Villas over 5,000 sq ft are priced by area. Every price includes the PDF report and one follow-up visit after the repairs.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own price list. VAT is added."
+   }
+  ]
+ },
+ {
+  "id": "C-38",
+  "scenarios": [
+   "5-home-inspection"
+  ],
+  "text": "Professional snagging in Dubai costs roughly AED 800–2,500 for an apartment and AED 2,000–6,000 or more for a villa.",
+  "value": "800",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "EXCLUDED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-052",
+    "url": "https://realestateclubdubai.com/blog/property-management/best-snagging-inspection-companies-dubai-2026",
+    "sha256": "3778930a0df77bd8f553cbb76fde32d595280374b37ec1d12ba54857cae947ac",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-06",
+    "excerpt": "Professional snagging costs roughly AED 800–2,500 for apartments and AED 2,000–6,000+ for villas, depending on size and the company — plus 5% VAT.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A company's guide, so a rough range and not a survey."
+   }
+  ]
+ },
+ {
+  "id": "C-39",
+  "scenarios": [
+   "8-property-management"
+  ],
+  "text": "About 193,100 people and companies invested in Dubai property in a year, 24% more than the year before.",
+  "value": "193100",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/january/12-01/dubais-real-estate-market-records-new-historic-milestone",
+    "sha256": "1882dc8c24d4ca0c867f3105f687370ae017b6bc250af42bd2dbd3cf4fcad3ae",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-01-12",
+    "excerpt": "The investor base continued to expand, reaching around 193.1 thousand, an increase of 24%, including 129.6 thousand new investors, representing 23% growth. Resident investors accounted for 56.6% of the total.",
+    "geography": "DUBAI",
+    "original": "Dubai Land Department",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-40",
+  "scenarios": [
+   "5-home-inspection",
+   "8-property-management"
+  ],
+  "text": "Residents were 56.6% of Dubai's property investors, so more than four in ten live elsewhere.",
+  "value": "56.6",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/january/12-01/dubais-real-estate-market-records-new-historic-milestone",
+    "sha256": "1882dc8c24d4ca0c867f3105f687370ae017b6bc250af42bd2dbd3cf4fcad3ae",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-01-12",
+    "excerpt": "Resident investors accounted for 56.6% of the total.",
+    "geography": "DUBAI",
+    "original": "Dubai Land Department",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement. The rest is worked out from it."
+   }
+  ]
+ },
+ {
+  "id": "C-41",
+  "scenarios": [
+   "8-property-management"
+  ],
+  "text": "Managing a long-term rental in Dubai typically costs 5–8% of the yearly rent.",
+  "value": "5",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-052",
+    "url": "https://realestateclubdubai.com/blog/property-management/property-management-fees-dubai-2026-percentage-whats-included",
+    "sha256": "6b4e6f0fba9f760bc983d0af1cd10cd34d7efe2693d39bb75cf0052884e33af9",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-06-11",
+    "excerpt": "Long-term residential management in Dubai typically costs 5–8% of the gross annual rent; commercial units run 7–10%, and short-term/holiday-home management jumps to 15–25% of revenue.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A company's guide, so a rough range and not a survey."
+   }
+  ]
+ },
+ {
+  "id": "C-42",
+  "scenarios": [
+   "8-property-management"
+  ],
+  "text": "Engel & Völkers puts residential management fees at 5% to 7% of the rent collected.",
+  "value": "5",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-053",
+    "url": "https://www.engelvoelkers.com/ae/en/resources/property-management-fee-structure",
+    "sha256": "fa113118a4651c3898f8fa2993a3697427bd34ce487ead56f463c1c441956b9e",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-08-13",
+    "excerpt": "The residential property management fee structure in Dubai typically ranges from 5% to 7% of the monthly rent collected.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A company's guide, so a rough range and not a survey."
+   }
+  ]
+ },
+ {
+  "id": "C-43",
+  "scenarios": [
+   "8-property-management"
+  ],
+  "text": "Fixed management plans for homes with lower rent cost roughly AED 3,950–5,000 a year.",
+  "value": "5000",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-052",
+    "url": "https://realestateclubdubai.com/blog/property-management/property-management-fees-dubai-2026-percentage-whats-included",
+    "sha256": "6b4e6f0fba9f760bc983d0af1cd10cd34d7efe2693d39bb75cf0052884e33af9",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-06-11",
+    "excerpt": "Fixed-fee plans of roughly AED 3,950–5,000 per year exist for lower-rent units",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A company's guide, so a rough range and not a survey."
+   }
+  ]
+ },
+ {
+  "id": "C-44",
+  "scenarios": [
+   "5-home-inspection"
+  ],
+  "text": "New rental contracts in Dubai rose 48.6% in one quarter and 13.7% in a year.",
+  "value": "13.7",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "July to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/business/property/dubai-tenants-are-switching-homes-to-cut-rent-but-where-are-they-moving-1.500759285",
+    "sha256": "bbc9a7220b0591baae5835a1b21e1f2af8aeb2b73e9047a89f49419b5fddde18",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-25",
+    "excerpt": "it reports a 48.6 per cent jump in new lease registrations in Q3 vs Q2. They have also seen a rise of 13.7 per cent year-on-year",
+    "geography": "DUBAI",
+    "original": "JLL",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. Part of the jump is the usual summer moving season."
+   }
+  ]
+ },
+ {
+  "id": "C-45",
+  "scenarios": [
+   "8-property-management"
+  ],
+  "text": "Rent went down in 21.4% of Dubai rental deals, up from 4.8% two quarters earlier.",
+  "value": "21.4",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "July to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/dubai-rents-1-in-5-tenants-now-pays-less-than-before-as-rentals-ease-on-new-supply",
+    "sha256": "1f4503a7eb2b40edb8f8617fdb80d65352329a4b0c5ffc1d0742a83a9cf7dbc5",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-02",
+    "excerpt": "In the third quarter of 2026, 21.4 per cent of rental transactions recorded a rent reduction compared with the prior contract, up from just 4.8 per cent in the first quarter.",
+    "geography": "DUBAI",
+    "original": "Cavendish Maxwell",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-46",
+  "scenarios": [
+   "5-home-inspection"
+  ],
+  "text": "Dubai's rental disputes centre settled 2,350 cases worth AED 401 million in nine months.",
+  "value": "2350",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "January to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": "COMPLAINT",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/uae/legal/dubai-rental-disputes-settled-six-days-average-2026",
+    "sha256": "bb8ee98f61bd19c58faa89b6a119c701de165405f7fe223473957f35d363452f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-10",
+    "excerpt": "The Rental Disputes Center said it concluded 2,350 amicable settlement cases between January and the end of September, involving a combined value of Dh401 million.",
+    "geography": "DUBAI",
+    "original": "Rental Disputes Center",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. It does not say how many cases were about deposits or damage."
+   }
+  ]
+ },
+ {
+  "id": "C-47",
+  "scenarios": [],
+  "text": "Dubai had 33,795 active short-let listings, 10.2% more than a year before.",
+  "value": "33795",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "April to June 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/property/dubai-short-term-rentals-show-resilience-as-longer-stays-support-market",
+    "sha256": "40b10ac7881bdccdca542996a4dc8347876a9451012aa9ebc0696aad771c852c",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-29",
+    "excerpt": "Dubai’s short-term rental market ended the quarter with 33,795 active listings, 10.2 per cent higher than a year earlier",
+    "geography": "DUBAI",
+    "original": "First Class Property Management",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. The study comes from a company that manages such homes."
+   }
+  ]
+ },
+ {
+  "id": "C-48",
+  "scenarios": [],
+  "text": "Silkhaus, a short-let start-up that raised over $10 million, reportedly planned to stop managing holiday homes in the UAE on 11 November.",
+  "value": "10000000",
+  "unit": "USD",
+  "geography": "UAE",
+  "period": "November 2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-057",
+    "url": "https://www.arageek.com/en/silkhaus-to-cease-uae-operations-amidst-uncertainty-in-regional-proptech-scene",
+    "sha256": "691defbfb1c18762970ed63263fe02436834c1a12318a9e70832fbc2b5ef552e",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-28",
+    "excerpt": "Silkhaus reportedly plans to end UAE holiday-home operations on 11 November. Staff posts, owner notices and booking limits all point to a shutdown. The startup raised over $10 million",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One start-up news site. The company had not confirmed it."
+   }
+  ]
+ },
+ {
+  "id": "C-49",
+  "scenarios": [
+   "6-aml-service",
+   "8-property-management",
+   "14-aml-courses"
+  ],
+  "text": "Dubai had 9,785 registered real estate brokerage offices.",
+  "value": "9785",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "End of 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/march/09-03/dubai-brokerage-sector-strengthens-its-role-as-a-key-driver-of-market-growth-in-2025",
+    "sha256": "6d83e2d62560de8f20f4a463c3436775cef0ee38913a0e7770d2ab276e04213f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-03-09",
+    "excerpt": "the number of registered real estate brokerage offices reached 9,785, operating within a framework that balances measured expansion with assurance of service quality.",
+    "geography": "DUBAI",
+    "original": "Dubai Land Department",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-50",
+  "scenarios": [
+   "6-aml-service",
+   "14-aml-courses"
+  ],
+  "text": "Dubai had 32,294 registered real estate brokers, so a typical office is very small.",
+  "value": "32294",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "End of 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/march/09-03/dubai-brokerage-sector-strengthens-its-role-as-a-key-driver-of-market-growth-in-2025",
+    "sha256": "6d83e2d62560de8f20f4a463c3436775cef0ee38913a0e7770d2ab276e04213f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-03-09",
+    "excerpt": "out of a total of 32,294 registered real estate brokers by the end of 2025.",
+    "geography": "DUBAI",
+    "original": "Dubai Land Department",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-51",
+  "scenarios": [
+   "6-aml-service"
+  ],
+  "text": "Inspectors found 1,063 breaches of money-laundering rules in one half-year and fined companies over AED 42 million.",
+  "value": "1063",
+  "unit": "COUNT",
+  "geography": "UAE",
+  "period": "January to June 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-006",
+    "url": "https://www.moet.gov.ae/en/-/ministry-of-economy-and-tourism-announces-h1-2025-inspection-results-on-private-sector-compliance-with-anti-money-laundering-laws",
+    "sha256": "794508f317e674b8a7930e119253bdc9fc5d47aba3f207bb6bc367cac6fffbe0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-07-24",
+    "excerpt": "uncovering 1,063 compliance violations and imposing fines exceeding AED 42 million on non-compliant designated non-financial businesses and professions (DNFBPs).",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The ministry's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-52",
+  "scenarios": [
+   "6-aml-service",
+   "14-aml-courses"
+  ],
+  "text": "Real estate brokerages alone had 495 breaches and AED 18.5 million in fines.",
+  "value": "495",
+  "unit": "COUNT",
+  "geography": "UAE",
+  "period": "January to June 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-006",
+    "url": "https://www.moet.gov.ae/en/-/ministry-of-economy-and-tourism-announces-h1-2025-inspection-results-on-private-sector-compliance-with-anti-money-laundering-laws",
+    "sha256": "794508f317e674b8a7930e119253bdc9fc5d47aba3f207bb6bc367cac6fffbe0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-07-24",
+    "excerpt": "real estate brokerages were responsible for 495 violations, incurring penalties totaling AED 18.5 million.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The ministry's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-53",
+  "scenarios": [
+   "6-aml-service",
+   "14-aml-courses"
+  ],
+  "text": "Real estate brokers must have written money-laundering procedures, including an independent compliance officer.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-006",
+    "url": "https://www.moet.gov.ae/documents/20121/4623433/Supplemental+Guidance+for+Real+Estate+Agents+%26+Brokers+-+2026-en.pdf",
+    "sha256": "abf8de797476c9909cb8b66637246ec6264a4bab0ade86fbb1fcafc7d2a53141",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-03-14",
+    "excerpt": "Procedures must address customer onboarding, identification verification, ongoing monitoring, suspicious transactions reporting, staff training, record keeping, and appointment of the independent Compliance Officer.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The ministry's own guidance for brokers. The law behind it was not read.",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "C-54",
+  "scenarios": [
+   "6-aml-service",
+   "14-aml-courses"
+  ],
+  "text": "Outsourcing money-laundering compliance costs a mid-sized firm AED 60,000–180,000 a year, against AED 350,000–600,000 for its own officer.",
+  "value": "60000",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": true,
+  "evidence": [
+   {
+    "source_id": "SRC-058",
+    "url": "https://adzuae.com/aml-compliance/in-house-mlro-vs-outsourced-aml-compliance-in-uae/",
+    "sha256": "3d79f364bc364fdd5d9a63d2f52eef86644d4627411d3b79f09da9129a7e6387",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-04-27",
+    "excerpt": "Annual cost (mid-sized DNFBP) AED 350,000–600,000 AED 60,000–180,000",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A provider's own comparison, which favours its service."
+   }
+  ]
+ },
+ {
+  "id": "C-55",
+  "scenarios": [],
+  "text": "In the UK, 194 agents were fined over £1 million in six months for the same kind of failure.",
+  "value": "194",
+  "unit": "COUNT",
+  "geography": "OTHER",
+  "period": "October 2024 to March 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-063",
+    "url": "https://www.propertymark.co.uk/resource/further-tranche-of-agents-hit-with-penalties-for-aml-failures.html",
+    "sha256": "4e69cd86a6d58e224bf8d960306e4a5457f3dbcd7d262bca0e5460df85094ff9",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "194 agents have incurred penalties totalling over £1 million for breaches identified by HM Revenue and Customs between October 2024 and March 2025.",
+    "geography": "OTHER",
+    "original": "HM Revenue and Customs",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The trade body's report of official fines."
+   }
+  ]
+ },
+ {
+  "id": "C-56",
+  "scenarios": [
+   "7-invoice-chasing",
+   "16-finance-manager"
+  ],
+  "text": "About two in five business invoices in the UAE are paid late.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": "COMPLAINT",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-048",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/29/dubai-businessman-says-late-payments-are-leaving-smes-desperate/",
+    "sha256": "e7955700215c7c060b6201e324ee2fab4f0677260825c791173942e8e696108d",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-29",
+    "excerpt": "About two in five business-to-business invoices in the UAE are paid late, a 2026 survey by credit insurer Atradius found.",
+    "geography": "UAE",
+    "original": "Atradius",
+    "method": "Survey of companies by a credit insurer",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. The survey itself sits on a site that refuses automated reading."
+   }
+  ]
+ },
+ {
+  "id": "C-57",
+  "scenarios": [
+   "7-invoice-chasing"
+  ],
+  "text": "Oddcoll takes 19.5% of what it recovers from late payers in the UAE.",
+  "value": "19.5",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-060",
+    "url": "https://oddcoll.com/debt-collection/united-arab-emirates/",
+    "sha256": "449a137c67e6c9c183eb7ddfa597c1befd6945188a6109e0463e5a9442580301",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-05-23",
+    "excerpt": "We manage all out-of-court collections on a No Cure No Pay basis, including in the UAE. We charge 19.5% commission.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own price."
+   }
+  ]
+ },
+ {
+  "id": "C-58",
+  "scenarios": [
+   "7-invoice-chasing"
+  ],
+  "text": "Collecting debts for others needs a licence in Dubai.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-032",
+    "url": "https://www.meydanfz.ae/activity-hub/bill-or-debt-collection-services-license-in-dubai",
+    "sha256": "210138d709244be6a121cd266aab3241a98a60640a2a5dbd87010273a12bb20c",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-06-03",
+    "excerpt": "Debt collection is a licensed activity in Dubai. Running this service without approval puts your contracts and your name at risk.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A free zone's own guide. The rule itself was not read."
+   }
+  ]
+ },
+ {
+  "id": "C-59",
+  "scenarios": [
+   "7-invoice-chasing"
+  ],
+  "text": "OCTA, which automates invoice collection for small companies in the UAE, raised $2.25 million.",
+  "value": "2250000",
+  "unit": "USD",
+  "geography": "UAE",
+  "period": "October 2024",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/2024/10/uae-octa-raises-2-25-million-pre-seed",
+    "sha256": "08e34660b3d5b4697fe83ea909a0e9d45e049bd2e503fb282f2c6051531b297f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2024-10-10",
+    "excerpt": "UAE-based fintech OCTA has closed a $2.25 million pre-Seed round.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Based on the company's press release."
+   }
+  ]
+ },
+ {
+  "id": "C-60",
+  "scenarios": [],
+  "text": "Ebra, a Saudi debt collection platform, raised $2 million.",
+  "value": "2000000",
+  "unit": "USD",
+  "geography": "OTHER",
+  "period": "February 2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-061",
+    "url": "https://www.menabytes.com/ebra-seed/",
+    "sha256": "7b2b44220fc1f01b4c2c06ab2f7889208c80ad1a435d831dd2ac371128ee0ea0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-02-12",
+    "excerpt": "Saudi fintech Ebra raises $ 2 million seed for its debt collection platform",
+    "geography": "OTHER",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One start-up news site."
+   }
+  ]
+ },
+ {
+  "id": "C-61",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "In a study, 63% of final-year school pupils in Dubai had private tutoring.",
+  "value": "63",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "CRITICAL",
+  "signal": "MARKET_TRANSACTION",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-048",
+    "url": "https://www.thenationalnews.com/news/uae/2026/01/13/private-tutoring-could-put-school-pupils-mental-health-at-risk-experts-say/",
+    "sha256": "151601cd21447c9f560ac98c4a8daa99d22335dd43393d4a0d04f02bc971f25a",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-01-13",
+    "excerpt": "36 per cent of Grade 8 pupils in the UAE receive private tutoring, sharply to 63 per cent among Grade 12 pupils in Dubai",
+    "geography": "DUBAI",
+    "original": "Mark Bray",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. The study's year and size are not given."
+   }
+  ]
+ },
+ {
+  "id": "C-62",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "One Dubai parent was asked for AED 500 an hour and agreed on AED 350.",
+  "value": "350",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "OPINION",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-048",
+    "url": "https://www.thenationalnews.com/news/uae/2026/01/13/private-tutoring-could-put-school-pupils-mental-health-at-risk-experts-say/",
+    "sha256": "151601cd21447c9f560ac98c4a8daa99d22335dd43393d4a0d04f02bc971f25a",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-01-13",
+    "excerpt": "She said tutors initially asked for Dh500 an hour, before she negotiated the rate down to Dh350.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One parent's words, not a market price."
+   }
+  ]
+ },
+ {
+  "id": "C-63",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "Tutors need a permit, which is free and lasts two years. Working without one is fined.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-031",
+    "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/work-permits",
+    "sha256": "93b7fd7adc578834b802502cf0719bf87032a30b7d882242bd66e773c8b6435a",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "The permit is granted free of charge for two years. Individuals offering private tutoring without a permit from MOHRE will be subject to fines and penalties outlined in the applicable laws.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own guidance. It covers a person teaching alone, not a company."
+   }
+  ]
+ },
+ {
+  "id": "C-64",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "Dubai's private schools have 406,563 pupils, 4.6% more than a year before.",
+  "value": "406563",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2026-27 school year",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/uae/education/khda-dubai-schools-to-add-18000-affordable-seats-as-student-numbers-climb-to-406563-1.500694714",
+    "sha256": "44b097f04f3b95f9d47d67aabc768df52ead9e3f872234ba52bd329c4e412173",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-01",
+    "excerpt": "student numbers climb to 406,563 Dubai’s private school enrolment up 4.6% as 26 new institutions open this year",
+    "geography": "DUBAI",
+    "original": "Knowledge and Human Development Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-65",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "One research firm puts private tutoring in the UAE at USD 565.0 million a year.",
+  "value": "565000000",
+  "unit": "USD",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "MARKET",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-045",
+    "url": "https://www.kenresearch.com/uae-private-tutoring-market",
+    "sha256": "7acd7e617b5571340a61ae8940bccaa0c62f7e0a8a66924639996a60cdea5ae0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-25",
+    "excerpt": "The UAE Private Tutoring Market is projected to increase from USD 565.0 million in 2025 to USD 925.2 million by 2031.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "It does not explain how it counts."
+   }
+  ]
+ },
+ {
+  "id": "C-66",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "The same firm expects tutoring in the UAE to grow 8.57% a year.",
+  "value": "8.57",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2026 to 2031",
+  "method": null,
+  "kind": "MARKET",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-045",
+    "url": "https://www.kenresearch.com/uae-private-tutoring-market",
+    "sha256": "7acd7e617b5571340a61ae8940bccaa0c62f7e0a8a66924639996a60cdea5ae0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-25",
+    "excerpt": "The forecast implies an 8.57% CAGR, compared with 6.26% during 2020-2025.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A forecast without a stated method."
+   }
+  ]
+ },
+ {
+  "id": "C-67",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "In a survey of 2,814 UAE parents, 88% felt financial strain when school fees were due.",
+  "value": "88",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OPINION",
+  "criticality": "MATERIAL",
+  "signal": "COMPLAINT",
+  "vat": "UNSTATED",
+  "promotional": true,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/uae/uae-school-fees-pressure-parents-struggle-upfront-payments",
+    "sha256": "bea8610041f0d435e53a247f309de1e6784f4aeab0957ddc3906bc339590c043",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-05-21",
+    "excerpt": "with 88% of parents reporting financial strain when school fees are due, according to a survey by a financial services app. The study by Tabby, based on responses from 2,814 parents, found that half struggle to pay",
+    "geography": "UAE",
+    "original": "Tabby",
+    "method": "Survey of the app's users",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. The firm sells payment plans, so it gains from this result."
+   }
+  ]
+ },
+ {
+  "id": "C-68",
+  "scenarios": [
+   "10-ev-chargers"
+  ],
+  "text": "Dubai had 47,944 registered electric cars, 27.9% more than a year before.",
+  "value": "47944",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "End of 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-064",
+    "url": "https://emobilityplus.com/2026/02/20/dewa-expands-ev-charging-network-as-dubai-records-27-9-growth-in-electric-vehicles/",
+    "sha256": "3903a5faeae472a3e0e8ddbc530edcf023e2d584ab7abfe1d7e3d6b4a28997b2",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-02-20",
+    "excerpt": "the number of EVs registered in Dubai reached 47,944, up from 37,486 in 2024—an increase of more than 10,000 vehicles, representing 27.9% growth year-on-year.",
+    "geography": "DUBAI",
+    "original": "Dubai Electricity and Water Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-69",
+  "scenarios": [
+   "10-ev-chargers"
+  ],
+  "text": "The number of electric cars in Dubai grew 27.9% in a year.",
+  "value": "27.9",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-064",
+    "url": "https://emobilityplus.com/2026/02/20/dewa-expands-ev-charging-network-as-dubai-records-27-9-growth-in-electric-vehicles/",
+    "sha256": "3903a5faeae472a3e0e8ddbc530edcf023e2d584ab7abfe1d7e3d6b4a28997b2",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-02-20",
+    "excerpt": "an increase of more than 10,000 vehicles, representing 27.9% growth year-on-year.",
+    "geography": "DUBAI",
+    "original": "Dubai Electricity and Water Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-70",
+  "scenarios": [
+   "10-ev-chargers"
+  ],
+  "text": "Installing a home charger in Dubai costs between AED 2,500 and AED 7,000.",
+  "value": "2500",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-065",
+    "url": "https://www.zigwheels.ae/car-news/home-ev-charging-in-dubai-cost-installation-guide",
+    "sha256": "cd81334e3af3b80250ac977a7a9ebed4e6117fac2b1bce93d1160bd8af973772",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-11-26",
+    "excerpt": "What is the average cost of installing a home EV charger in Dubai? Between AED 2,500 and AED 7,000, depending on charger type and installation complexity.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A car website's guide, so a rough range."
+   }
+  ]
+ },
+ {
+  "id": "C-71",
+  "scenarios": [
+   "10-ev-chargers"
+  ],
+  "text": "Dubai's public charging network has more than 1,860 charging points.",
+  "value": "1860",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "January 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/january/19-01/saeed-mohammed-al-tayer-1860-charging-points-in-dubai",
+    "sha256": "ea9c3c65f2e4572e63ae988b079ae9cd3a140f2f21c80d57684025a695149cf2",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-01-19",
+    "excerpt": "announced that the EV Green Charger network has grown to more than 1,860 charging points across Dubai",
+    "geography": "DUBAI",
+    "original": "Dubai Electricity and Water Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-72",
+  "scenarios": [],
+  "text": "Delivery motorcycles in Dubai must carry smart monitoring devices after June 2027.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "DUBAI",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/uae/transport/dubai-to-make-smart-monitoring-mandatory-for-delivery-motorcycles-after-june-2027-1.500732983",
+    "sha256": "e1f309795f2ee7e7361db9724bd484ea7300dc74f068770ba8e8322bb89e1ee0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-02",
+    "excerpt": "The system will initially be voluntary for delivery companies until the end of June 2027, after which it will become mandatory, the authority said.",
+    "geography": "DUBAI",
+    "original": "Roads and Transport Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-73",
+  "scenarios": [],
+  "text": "Dubai has 2,948 delivery companies, around 18% more than a year ago.",
+  "value": "2948",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business-technology-review/dubais-last-mile-revolution-scaling-electric-delivery-for-a-growing-city",
+    "sha256": "fa87061b22fd48ac2b7633f4134db35356d59e1a298aaff4ff56cfb617f00382",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-09-06",
+    "excerpt": "The city now has 2,948 delivery companies, around 18% more than a year ago, according to the Roads and Transport Authority (RTA).",
+    "geography": "DUBAI",
+    "original": "Roads and Transport Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-74",
+  "scenarios": [],
+  "text": "A full check of a used car typically costs AED 199 to AED 400.",
+  "value": "199",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/living-in-uae/transport/used-cars-uae-checks-before-you-buy-1.500662693",
+    "sha256": "be864a6b6a34bde00f647aeb4ce72786729f5da28eec54dc3849bda4e6f62374",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-09-04",
+    "excerpt": "A comprehensive vehicle pre-purchase inspection typically costs between Dh199 and Dh400, depending on the workshop and what is included.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. A workshop chain gave the figures."
+   }
+  ]
+ },
+ {
+  "id": "C-75",
+  "scenarios": [
+   "3-home-maintenance"
+  ],
+  "text": "A yearly maintenance contract costs about AED 3,000–4,000 for a home with 1 bedroom.",
+  "value": "3000",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-052",
+    "url": "https://realestateclubdubai.com/blog/property-management/annual-maintenance-contract-amc-dubai-costs-coverage-best-providers-2026",
+    "sha256": "9e61494559f55af264914747c49bfeda53280dc2d21d7c06077605cdb1aaa4e3",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-04-20",
+    "excerpt": "AED 2,000–3,000 for a studio, AED 3,000–4,000 for a 1-bedroom, AED 4,000–6,000 for a 2-bedroom, and AED 6,000–12,000 for a villa — depending on provider and scope.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A company's guide, so a rough range and not a survey."
+   }
+  ]
+ },
+ {
+  "id": "C-76",
+  "scenarios": [
+   "3-home-maintenance"
+  ],
+  "text": "For a studio, a yearly maintenance contract starts at about AED 2,000.",
+  "value": "2000",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-052",
+    "url": "https://realestateclubdubai.com/blog/property-management/annual-maintenance-contract-amc-dubai-costs-coverage-best-providers-2026",
+    "sha256": "9e61494559f55af264914747c49bfeda53280dc2d21d7c06077605cdb1aaa4e3",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-04-20",
+    "excerpt": "AED 2,000–3,000 for a studio, AED 3,000–4,000 for a 1-bedroom, AED 4,000–6,000 for a 2-bedroom, and AED 6,000–12,000 for a villa — depending on provider and scope.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A company's guide, so a rough range and not a survey."
+   }
+  ]
+ },
+ {
+  "id": "C-77",
+  "scenarios": [
+   "3-home-maintenance",
+   "13-mould-cleaning"
+  ],
+  "text": "Urban Company cleans an air conditioner's filter and vent from AED 99.",
+  "value": "99",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "December 2026",
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-056",
+    "url": "https://www.urbancompany.com/dubai-ac-service-repair",
+    "sha256": "bdd4fe4147bec8027a721d6c160c00ecd1d0273add792fb109339456d0ff821c",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Basic AC cleaning (Filter + vent) 4.76 (3K reviews) Starts at AED99",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own price page."
+   }
+  ]
+ },
+ {
+  "id": "C-78",
+  "scenarios": [
+   "13-mould-cleaning"
+  ],
+  "text": "Urban Company cleans an air conditioner's ducts from AED 349.",
+  "value": "349",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "December 2026",
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-056",
+    "url": "https://www.urbancompany.com/dubai-ac-service-repair",
+    "sha256": "bdd4fe4147bec8027a721d6c160c00ecd1d0273add792fb109339456d0ff821c",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Deep AC cleaning (Filter + duct) 4.82 (2K reviews) Starts at AED349",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own price page."
+   }
+  ]
+ },
+ {
+  "id": "C-79",
+  "scenarios": [
+   "13-mould-cleaning"
+  ],
+  "text": "One Dubai firm says requests for duct cleaning and mould removal doubled over the summer.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "DUBAI",
+  "period": "May to August 2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": "STATED_INTENT",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/uae/dubai-home-uae-summer-vacation-ac-maintenance-repairs",
+    "sha256": "683501e0a594d551ae5e7691abfa292e07b092e0d3624f8ac6edce7f00fc3960",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-20",
+    "excerpt": "Requests for AC duct cleaning and mould remediation at another firm doubled between May and August.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One firm's words. Summer is always the busiest season."
+   }
+  ]
+ },
+ {
+  "id": "C-80",
+  "scenarios": [
+   "3-home-maintenance",
+   "4-services-marketplace",
+   "13-mould-cleaning"
+  ],
+  "text": "Home services booked outside India through Urban Company grew 66% in a year to ₹267 crore a quarter.",
+  "value": "66",
+  "unit": "PERCENT",
+  "geography": "OTHER",
+  "period": "July to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "CRITICAL",
+  "signal": "MARKET_TRANSACTION",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-066",
+    "url": "https://www.freepressjournal.in/business/urban-company-q2-revenue-jumps-41-to-537-crore-board-approves-2500-crore-fundraise",
+    "sha256": "5ae9c9be0359a9d066d754ced1fafb669caf57e2f7750c23374cdd0ec211a4c0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-16",
+    "excerpt": "International NTV increased 66% YoY to ₹267 crore, with net revenue up 82% YoY to ₹75 crore.",
+    "geography": "OTHER",
+    "original": "Urban Company",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A newspaper's report of the listed company's results. It covers the UAE and Singapore together."
+   }
+  ]
+ },
+ {
+  "id": "C-81",
+  "scenarios": [
+   "4-services-marketplace"
+  ],
+  "text": "Urban Company kept ₹75 crore of the ₹267 crore booked outside India in one quarter.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "OTHER",
+  "period": "July to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-066",
+    "url": "https://www.freepressjournal.in/business/urban-company-q2-revenue-jumps-41-to-537-crore-board-approves-2500-crore-fundraise",
+    "sha256": "5ae9c9be0359a9d066d754ced1fafb669caf57e2f7750c23374cdd0ec211a4c0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-16",
+    "excerpt": "International NTV increased 66% YoY to ₹267 crore, with net revenue up 82% YoY to ₹75 crore.",
+    "geography": "OTHER",
+    "original": "Urban Company",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A newspaper's report of the listed company's results. It covers the UAE and Singapore together."
+   }
+  ]
+ },
+ {
+  "id": "C-82",
+  "scenarios": [
+   "4-services-marketplace"
+  ],
+  "text": "Even at that size, Urban Company's profit margin outside India was only 2.0% of bookings.",
+  "value": "2.0",
+  "unit": "PERCENT",
+  "geography": "OTHER",
+  "period": "July to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-066",
+    "url": "https://www.freepressjournal.in/business/urban-company-q2-revenue-jumps-41-to-537-crore-board-approves-2500-crore-fundraise",
+    "sha256": "5ae9c9be0359a9d066d754ced1fafb669caf57e2f7750c23374cdd0ec211a4c0",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-16",
+    "excerpt": "Margins expanded by 190 basis points YoY to 2.0% of NTV.",
+    "geography": "OTHER",
+    "original": "Urban Company",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A newspaper's report of the listed company's results. NTV is the value of booked services."
+   }
+  ]
+ },
+ {
+  "id": "C-83",
+  "scenarios": [],
+  "text": "Licensed home healthcare companies in Dubai rose from 203 to 249 in a year.",
+  "value": "249",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "June 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/lifestyle/health/dubai-home-healthcare-facilities-rise-227percent-first-half-of-2026",
+    "sha256": "bdc68e635d42a759d62431bd9e0601ad1c071da3b2e9eccb0e99ba2b2f845bff",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-16",
+    "excerpt": "the number of licensed facilities rising 22.7 per cent to 249, up from 203 in the same period last year.",
+    "geography": "DUBAI",
+    "original": "Dubai Health Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. It counts companies, not patients."
+   }
+  ]
+ },
+ {
+  "id": "C-84",
+  "scenarios": [],
+  "text": "Dubai had 144,032 residents aged 60 and above, only 3.15% of the population.",
+  "value": "144032",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/uae/dubais-population-boom-more-than-four-in-five-residents-are-aged-between-20-and-59-1.500688538",
+    "sha256": "da1758236423cf90cc500b57722a0fe883926dbd468177b885fb110b08085adf",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-09-26",
+    "excerpt": "Dubai had 144,032 residents aged 60 and above in 2025, representing 3.15 per cent of the population.",
+    "geography": "DUBAI",
+    "original": "Dubai Health Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-85",
+  "scenarios": [],
+  "text": "Weight-loss pills cost about $150 a month in the UAE.",
+  "value": "150",
+  "unit": "USD",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-048",
+    "url": "https://www.thenationalnews.com/news/uae/2026/08/05/uae-wegovy-weight-loss-pills-demand/",
+    "sha256": "62516753d4ee4a3ab1ae447c3e07bb06dc6e6ab0eb44303d67e90b0e30d8d4a5",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-05",
+    "excerpt": "On average, pens cost around $200 a month, while oral pills cost around $150 a month.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-86",
+  "scenarios": [
+   "11-booking-desk"
+  ],
+  "text": "Finding new customers is the challenge small companies name most, at 75% of those asked.",
+  "value": "75",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "October and November 2026",
+  "method": null,
+  "kind": "OPINION",
+  "criticality": "MATERIAL",
+  "signal": "COMPLAINT",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/2026/12/ziina-research-shows-stronger-sme-performance-uae-2026",
+    "sha256": "ae0ea153bbc5fa63fb1cf65f275c36d5278009049e1c7039fed206923bd51c2b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-23",
+    "excerpt": "Finding new customers emerged as the most widely cited business challenge, identified by 75% of survey respondents, followed by rising costs (42%), cash flow management (36%)",
+    "geography": "UAE",
+    "original": "Ziina",
+    "method": "Survey of 188 business owners",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A payment firm's survey of 188 owners, so a small sample."
+   },
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/majority-uae-small-businesses-improved-performance-2026-survey",
+    "sha256": "1699c0dc0fada8555d01367fb90d94127bfa59cfa762bb4e60270ce7070489f1",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-22",
+    "excerpt": "Finding new customers emerged as the most widely cited business challenge, identified by 75 per cent of survey respondents",
+    "geography": "UAE",
+    "original": "Ziina",
+    "method": "Survey of 188 business owners",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The same survey, so it counts once."
+   }
+  ]
+ },
+ {
+  "id": "C-87",
+  "scenarios": [
+   "7-invoice-chasing",
+   "16-finance-manager"
+  ],
+  "text": "Managing cash flow is a challenge for 36% of small companies asked.",
+  "value": "36",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "October and November 2026",
+  "method": null,
+  "kind": "OPINION",
+  "criticality": "MATERIAL",
+  "signal": "COMPLAINT",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/2026/12/ziina-research-shows-stronger-sme-performance-uae-2026",
+    "sha256": "ae0ea153bbc5fa63fb1cf65f275c36d5278009049e1c7039fed206923bd51c2b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-23",
+    "excerpt": "followed by rising costs (42%), cash flow management (36%), managing daily operations (31%), competition (30%) and customer retention (29%).",
+    "geography": "UAE",
+    "original": "Ziina",
+    "method": "Survey of 188 business owners",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A payment firm's survey of 188 owners, so a small sample."
+   }
+  ]
+ },
+ {
+  "id": "C-88",
+  "scenarios": [
+   "11-booking-desk"
+  ],
+  "text": "Already 57% of small business owners asked use AI in their business.",
+  "value": "57",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "October and November 2026",
+  "method": null,
+  "kind": "OPINION",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/2026/12/ziina-research-shows-stronger-sme-performance-uae-2026",
+    "sha256": "ae0ea153bbc5fa63fb1cf65f275c36d5278009049e1c7039fed206923bd51c2b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-23",
+    "excerpt": "57% of surveyed business owners are already using AI in their businesses, with 38% using it regularly",
+    "geography": "UAE",
+    "original": "Ziina",
+    "method": "Survey of 188 business owners",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A payment firm's survey of 188 owners, so a small sample."
+   }
+  ]
+ },
+ {
+  "id": "C-89",
+  "scenarios": [],
+  "text": "About 640,000 firms are registered for UAE corporate tax.",
+  "value": "640000",
+  "unit": "COUNT",
+  "geography": "UAE",
+  "period": "October 2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/business/corporate-tax/640000-firms-now-under-uae-corporate-tax-as-fta-reports-record-compliance-1.500295210",
+    "sha256": "1caff7cf4a31f6c3dfb5a85f513136c762da9cb7046f7a91528a43f3abcae9d7",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-10-05",
+    "excerpt": "640,000 firms now under UAE corporate tax as FTA reports record compliance",
+    "geography": "UAE",
+    "original": "Federal Tax Authority",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-90",
+  "scenarios": [],
+  "text": "BCL Globiz files a small company's corporate tax return for AED 500 plus VAT.",
+  "value": "500",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "EXCLUDED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-059",
+    "url": "https://bcl.ae/pricing-for-corporate-tax/",
+    "sha256": "2a1cea81963636ca3e343f30c51a99e741028d24a35d4ded71f3f8712e85f31c",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-04-23",
+    "excerpt": "For small businesses claiming Small Business Relief. AED 500 + 5% VAT · One-time filing support",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own price page, dated April 2025."
+   }
+  ]
+ },
+ {
+  "id": "C-91",
+  "scenarios": [],
+  "text": "Finanshels files corporate tax returns free for companies under AED 1 million in revenue.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": true,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/gn-focus/finanshels-offers-free-corporate-tax-filing-for-businesses-under-dh1-million-1.500532240",
+    "sha256": "3c1c98d462864b2da7baaf6480e4524e16a52195a4cd05e8d7a695916599be94",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-05-07",
+    "excerpt": "Finanshels offers free corporate tax filing for businesses under Dh1 Million",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A paid article, so the offer may have limits."
+   }
+  ]
+ },
+ {
+  "id": "C-92",
+  "scenarios": [
+   "11-booking-desk",
+   "15-first-year-package"
+  ],
+  "text": "In the first 9 months of 2026, 37,373 companies joined the Dubai Chamber of Commerce.",
+  "value": "37373",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "January to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/37373-companies-join-dubai-chamber-of-commerce-in-first-9-months-of-2026",
+    "sha256": "d4678b8dfd3479aa17c95cccdb1805654c100c53cd69316bfda36d6c1a307c27",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-18",
+    "excerpt": "37,373 companies join Dubai Chamber of Commerce in first 9 months of 2026",
+    "geography": "DUBAI",
+    "original": "Dubai Chambers",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-93",
+  "scenarios": [],
+  "text": "Companies that miss their target for hiring Emiratis pay AED 108,000 for each unfilled job.",
+  "value": "108000",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/uae/dh108000-fine-per-unfilled-job-uae-moves-to-penalise-companies-missing-emiratisation-targets-1.500396465",
+    "sha256": "a94c3cb6c0efa4f7d83ceba40dc5cc1c94f7544cf7969e064a0cc25eed19ebd2",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-01-02",
+    "excerpt": "Dh108,000 fine per unfilled job: UAE moves to penalise companies missing Emiratisation targets",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened. It applies to companies with 50 workers or more."
+   }
+  ]
+ },
+ {
+  "id": "C-94",
+  "scenarios": [
+   "7-invoice-chasing",
+   "16-finance-manager"
+  ],
+  "text": "Only about 4% of outstanding bank loans in the UAE go to small and medium companies.",
+  "value": "4",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/how-digital-lending-beyond-banks-is-rewriting-the-rules-of-financial-inclusion-in-the-uae",
+    "sha256": "f2ce427a70bed13926958a5f931b80fa19a34b4bfce8040cd4c91b38a8bb4da6",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-06-18",
+    "excerpt": "Ironically, only about 4 per cent of all outstanding bank loans go to them",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "An opinion article that names no source."
+   }
+  ]
+ },
+ {
+  "id": "C-95",
+  "scenarios": [
+   "15-first-year-package"
+  ],
+  "text": "Late corporate tax registration costs AED 10,000.",
+  "value": "10000",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-002",
+    "url": "https://mof.gov.ae/en/news/aed10000-penalty-for-late-corporate-tax-registration/",
+    "sha256": "e2959a22db8f86f43f838aa358e3c6007e84411aa792aaa253578dda66eaa3fa",
+    "fetched_on": "2026-12-25",
+    "published_on": "2024-02-27",
+    "excerpt": "AED10,000 Penalty for Late Corporate Tax Registration",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The ministry's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-96",
+  "scenarios": [],
+  "text": "Dubai's consumer protection office received almost 65,000 complaints in half a year.",
+  "value": "65000",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "January to June 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": "COMPLAINT",
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/business/retail/bought-faulty-school-supplies-in-dubai-here-is-how-parents-can-file-a-complaint-1.500645538",
+    "sha256": "517df834322a9171631e03a99505550006f813b1a6194c5c86c1d0495709d059",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-20",
+    "excerpt": "Dubai Consumer Protection received almost 65,000 consumer complaints across all categories during the first half of 2026.",
+    "geography": "DUBAI",
+    "original": "Dubai Corporation for Consumer Protection and Fair Trade",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-97",
+  "scenarios": [
+   "9-tutoring"
+  ],
+  "text": "In a survey, 57% of UAE residents were switching to cheaper options and 55% were spending less.",
+  "value": "57",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "April 2026",
+  "method": null,
+  "kind": "OPINION",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-054",
+    "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-05/Understand%20consumer%20shifts%20in%20the%20UAE%20report%20%28May%202026%29%20.pdf",
+    "sha256": "d319c5fab29c4c5ddc2f0780313e7698927bd211661b590ab046997b6e55ef2b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-05-19",
+    "excerpt": "73% FOCUS ON ESSENTIAL PURCHASE 57% SWITCH TO CHEAPER OPTIONS 55% REDUCE THEIR SPENDING",
+    "geography": "UAE",
+    "original": null,
+    "method": "Online survey of 800 residents",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The survey firm's own report. It was taken weeks after the war began."
+   }
+  ]
+ },
+ {
+  "id": "C-98",
+  "scenarios": [],
+  "text": "Businesses are 40% of the customers of Storage.ae, a self-storage company.",
+  "value": "40",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": true,
+  "evidence": [
+   {
+    "source_id": "SRC-041",
+    "url": "https://gulfnews.com/business/dubais-booming-business-of-storing-other-peoples-stuff-1.500741205",
+    "sha256": "287ecafab9ec53274f0edd5f260c027d8198e99ec58167b3400cb5cdadffef6f",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-11",
+    "excerpt": "Businesses now account for 40 per cent of Storage.ae’s customers, using its facilities to store merchandise, stock, archives, office furniture and equipment.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The owner's words in a business article."
+   }
+  ]
+ },
+ {
+  "id": "C-100",
+  "scenarios": [],
+  "text": "Warehouse rents in Dubai rose 5.9% in a year.",
+  "value": "5.9",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "July to September 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/uae-warehouses-near-full-occupancy-despite-59-rise-in-dubai-rents",
+    "sha256": "5c3972b1202dcbd3cb97cdc3365765b4d4a984e27d4b4492c42c37df5f65e7ff",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-11",
+    "excerpt": "UAE warehouses near full occupancy despite 5.9% rise in Dubai rents",
+    "geography": "DUBAI",
+    "original": "JLL",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-101",
+  "scenarios": [
+   "12-restaurant-profit"
+  ],
+  "text": "Restaurant delivery orders in the UAE rose 17% in a summer while fewer people ate out.",
+  "value": "17",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "Summer 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business-technology-review/delivery-takes-a-bigger-bite-of-the-uae-restaurant-business",
+    "sha256": "bdb604ff1efb97841d61c24afb061d7209831f118c4e64254e3fe1ce919f8343",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-02",
+    "excerpt": "during a summer when fewer customers were dining out. Delivery order volumes rose 17% year-on-year in summer 2026, according to new transaction data from restaurant management software provider Syrve Mena.",
+    "geography": "UAE",
+    "original": "Syrve Mena",
+    "method": "Orders of the restaurants that use its software",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-102",
+  "scenarios": [
+   "12-restaurant-profit"
+  ],
+  "text": "A delivery order brings a restaurant roughly 30% less than a meal eaten in.",
+  "value": "30",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "Summer 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business-technology-review/delivery-takes-a-bigger-bite-of-the-uae-restaurant-business",
+    "sha256": "bdb604ff1efb97841d61c24afb061d7209831f118c4e64254e3fe1ce919f8343",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-02",
+    "excerpt": "A delivery order brings in roughly 30% less at the till than a dine-in order.",
+    "geography": "UAE",
+    "original": "Syrve Mena",
+    "method": "Orders of the restaurants that use its software",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-103",
+  "scenarios": [],
+  "text": "Of 1.3 million tonnes of food wasted in the UAE, food service caused 24%.",
+  "value": "24",
+  "unit": "PERCENT",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/uae/13-million-tonnes-of-food-wasted-in-uae-in-2025-households-accounted-for-more-than-half",
+    "sha256": "746e285eca0c6b3b41f9fcaedf856d8ca99926e6e153b5b4cc205c99b831b430",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-07",
+    "excerpt": "Of the 1.3 million tonnes of food wasted across households, food service establishments and retailers: Households accounted for 57 per cent Food service accounted for 24 per cent",
+    "geography": "UAE",
+    "original": "National Food Loss and Waste Baseline Study",
+    "method": "Measured by farmers, retailers and households",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-104",
+  "scenarios": [],
+  "text": "Breaking the climate law's reporting rules costs between AED 50,000 and AED 2,000,000.",
+  "value": "50000",
+  "unit": "AED",
+  "geography": "UAE",
+  "period": null,
+  "method": null,
+  "kind": "LAW",
+  "criticality": "CRITICAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-055",
+    "url": "https://www.ropesgray.com/en/insights/alerts/2026/04/preparing-for-new-uae-ghg-emissions-reporting-and-reduction-requirements",
+    "sha256": "c9b33f397ddbbb2c639ea21290cbc2390f600b08111c843b8d16be0aa0f20b8b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-04-10",
+    "excerpt": "Violations of emissions measurement, reporting, and recordkeeping requirements are punishable by a fine of between AED 50,000 and AED 2,000,000",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "A law firm's note. The ministry's technical guidance was still missing."
+   }
+  ]
+ },
+ {
+  "id": "C-105",
+  "scenarios": [],
+  "text": "BRKZ, a Saudi platform for buying building materials, secured $31 million.",
+  "value": "31000000",
+  "unit": "USD",
+  "geography": "OTHER",
+  "period": "September 2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/en/2026/09/brkz-secures-31-million-scale-ai-powered-construction-procurement",
+    "sha256": "fb3e96693c75500f8658897dba24e8bfb58b89636007bf617fcbd0c74cdcde1d",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-09-14",
+    "excerpt": "Saudi Arabia-based construction technology startup BRKZ has secured $31 million in new capital",
+    "geography": "OTHER",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Based on the company's press release."
+   }
+  ]
+ },
+ {
+  "id": "C-106",
+  "scenarios": [],
+  "text": "Urban Company grooms a dog in its van from AED 189.",
+  "value": "189",
+  "unit": "AED",
+  "geography": "DUBAI",
+  "period": "December 2026",
+  "method": null,
+  "kind": "PRICE",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-056",
+    "url": "https://www.urbancompany.com/dubai-pet-grooming",
+    "sha256": "09f70583f35d480d1e911963cd064aa5041c71cf71bfe1bfd5baa8a261718b69",
+    "fetched_on": "2026-12-25",
+    "published_on": null,
+    "excerpt": "Dog: Basic Van Grooming Starts at AED189",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The company's own price page."
+   }
+  ]
+ },
+ {
+  "id": "C-107",
+  "scenarios": [],
+  "text": "Back Market, a European shop for used electronics, sold goods worth over 3.5 billion euros in 2025, 32% more than a year before.",
+  "value": "32",
+  "unit": "PERCENT",
+  "geography": "OTHER",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-062",
+    "url": "https://ecommercenews.eu/back-markets-gmv-increased-32-in-2025/",
+    "sha256": "77d9ce81a51b2773a2f88902dbb20c7958b42d38ed8c08044388a341008b65ab",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-03-05",
+    "excerpt": "has reached a gross merchandise value (GMV) of more than 3.5 billion euros in 2025. This is an increase of 32 percent, compared to a year earlier.",
+    "geography": "OTHER",
+    "original": "Back Market",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Trade news based on the company's figures."
+   }
+  ]
+ },
+ {
+  "id": "C-108",
+  "scenarios": [],
+  "text": "Calo, a Saudi meal-plan company, raised $39 million.",
+  "value": "39000000",
+  "unit": "USD",
+  "geography": "OTHER",
+  "period": "July 2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/2025/07/calo-raises-39-milliion-series-b-extension-boost-global-growth",
+    "sha256": "e035b423c96bb8c88dd71d3eaaed1c2c63f5ca4c8129ec96b569a9d81ae03d29",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-07-29",
+    "excerpt": "Calo, the Saudi Arabia-headquartered foodtech startup, secured $39 million in a Series B extension",
+    "geography": "OTHER",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Based on the company's press release."
+   }
+  ]
+ },
+ {
+  "id": "C-109",
+  "scenarios": [],
+  "text": "Dubai's trade centre hosted 401 events in a year, 6% more than before.",
+  "value": "401",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/april/07-04/dwtc-in-2025",
+    "sha256": "0d931edfda5a2a546b07d6e8e8815a2d953c70a1cdcdae2ab1764447e5ff1bdd",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-04-07",
+    "excerpt": "The performance was driven by a diverse calendar of 401 events, up 6% annually, spanning international exhibitions, conferences, business and consumer events.",
+    "geography": "DUBAI",
+    "original": "Dubai World Trade Centre",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement. It describes the year before the war."
+   }
+  ]
+ },
+ {
+  "id": "C-111",
+  "scenarios": [
+   "2-pet-shop"
+  ],
+  "text": "One research firm puts the UAE pet care market at USD 285 million a year.",
+  "value": "285000000",
+  "unit": "USD",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "MARKET",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-045",
+    "url": "https://www.kenresearch.com/industry-reports/uae-pet-care-market",
+    "sha256": "dbe5d8c3e162faa7ab2df51161a9bbe538d070737d50fcaf6add69aa5f0042b8",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-09",
+    "excerpt": "The UAE Pet Care Market worth USD 285 million in 2025 is growing at a CAGR of 5.52% to reach USD 393 million by 2031.",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "It does not explain how it counts. The same firm gives a far larger figure for online pet supplies in the Gulf, so its numbers do not fit together."
+   }
+  ]
+ },
+ {
+  "id": "C-112",
+  "scenarios": [],
+  "text": "Dubai received 9.68 million international visitors in the first 10 months of 2026.",
+  "value": "9680000",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "January to October 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-049",
+    "url": "https://www.emirates247.com/business/issam-kazim-dubai-attracts-968-million-international-visitors-in-first-10-months-of-2026/8096",
+    "sha256": "285de4bccafcac54dd5bf99057f180e5e135bd129eb30e728ece2daa0957a0e5",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-24",
+    "excerpt": "Dubai attracts 9.68 million international visitors in first 10 months of 2026",
+    "geography": "DUBAI",
+    "original": "Dubai Department of Economy and Tourism",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-113",
+  "scenarios": [],
+  "text": "In all of 2025 Dubai received 19.59 million international visitors.",
+  "value": "19590000",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-044",
+    "url": "https://www.mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year",
+    "sha256": "1789112fd367f5f76e032b264d606bf0a11243bdd4607b0bae79699811dfa932",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-02-09",
+    "excerpt": "Dubai’s tourism industry achieves third successive record-breaking year with 19.59 million international visitors in 2025, up 5% YoY",
+    "geography": "DUBAI",
+    "original": "Dubai Department of Economy and Tourism",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The government's own announcement."
+   }
+  ]
+ },
+ {
+  "id": "C-114",
+  "scenarios": [],
+  "text": "Hotel occupancy in Dubai recovered to 71% in October from 36% in March.",
+  "value": "71",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "October 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-049",
+    "url": "https://www.emirates247.com/business/issam-kazim-dubai-attracts-968-million-international-visitors-in-first-10-months-of-2026/8096",
+    "sha256": "285de4bccafcac54dd5bf99057f180e5e135bd129eb30e728ece2daa0957a0e5",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-11-24",
+    "excerpt": "hotel occupancy in Dubai rose to 71% in October, compared with 36% in March, an increase of 35 percentage points.",
+    "geography": "DUBAI",
+    "original": "Dubai Department of Economy and Tourism",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-115",
+  "scenarios": [],
+  "text": "Dubai's economy shrank 2.3% in the first half of 2026.",
+  "value": "2.3",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "January to June 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/dubais-gdp-reaches-dh473-billion-in-first-half-of-2026",
+    "sha256": "a04e9fd1ec841e754c2bd919b95e048c21bc8e880fae85a1363c3230fe234173",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-10-19",
+    "excerpt": "reached approximately Dh473 billion in the first half of 2026, down 2.3 per cent compared to the same period last year",
+    "geography": "DUBAI",
+    "original": "Dubai Data and Statistics Establishment",
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-116",
+  "scenarios": [
+   "11-booking-desk"
+  ],
+  "text": "Private companies in Dubai were growing in November, with a business activity index of 54.2, slightly below October.",
+  "value": "54.2",
+  "unit": "COUNT",
+  "geography": "DUBAI",
+  "period": "November 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-047",
+    "url": "https://www.khaleejtimes.com/business/uae-businesses-see-strongest-demand-in-almost-three-years-as-price-pressures-ease",
+    "sha256": "23d751f58d7820169cf03514feb9a5a91f8f88625eae8c6ba7d80e90976d794b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-07",
+    "excerpt": "The Dubai PMI stood at 54.2 in November, down from 54.6 in October and a three-month low, but still pointing to a robust improvement in conditions.",
+    "geography": "DUBAI",
+    "original": "S&P Global",
+    "method": "Monthly survey of companies, above 50 means growth",
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-117",
+  "scenarios": [],
+  "text": "Prices in Dubai were rising 5.5% a year in May.",
+  "value": "5.5",
+  "unit": "PERCENT",
+  "geography": "DUBAI",
+  "period": "May 2026",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-048",
+    "url": "https://www.thenationalnews.com/news/uae/2026/07/19/uae-price-rise-supermarkets/",
+    "sha256": "304b6b220349cfb5ec2f22028b93e70bf06b7bf38974c3d901f74f8eee748f48",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-07-19",
+    "excerpt": "Dubai inflation reached 5.5 per cent in May, driven by elevated fuel, transport and imported food prices linked to the conflict.",
+    "geography": "DUBAI",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-118",
+  "scenarios": [],
+  "text": "The UAE had 11,513,149 residents.",
+  "value": "11513149",
+  "unit": "COUNT",
+  "geography": "UAE",
+  "period": "2025",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-013",
+    "url": "https://api.worldbank.org/v2/country/ARE/indicator/SP.POP.TOTL?format=json&mrv=1",
+    "sha256": "0a3b077846c837c9033ba72af7ad73ae7fb8aa0c30043f52cae2d4d0695d86c2",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-16",
+    "excerpt": "\"date\":\"2025\",\"value\":11513149",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The World Bank's open data service. The date is its last update."
+   }
+  ]
+ },
+ {
+  "id": "C-119",
+  "scenarios": [],
+  "text": "There are 9.819 births a year for each 1,000 residents of the UAE.",
+  "value": "9.819",
+  "unit": "COUNT",
+  "geography": "UAE",
+  "period": "2024",
+  "method": null,
+  "kind": "STATISTIC",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-013",
+    "url": "https://api.worldbank.org/v2/country/ARE/indicator/SP.DYN.CBRT.IN?format=json&mrv=1",
+    "sha256": "98f0322fba6b172bc48b46609ca27c74c9418d8b9c075e88b45a2bda997e618b",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-12-16",
+    "excerpt": "\"value\":\"Birth rate, crude (per 1,000 people)\"},\"country\":{\"id\":\"AE\",\"value\":\"United Arab Emirates\"},\"countryiso3code\":\"ARE\",\"date\":\"2024\",\"value\":9.819",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The World Bank's open data service. The date is its last update."
+   }
+  ]
+ },
+ {
+  "id": "C-120",
+  "scenarios": [
+   "12-restaurant-profit"
+  ],
+  "text": "jalebi.io, a UAE start-up that sold software for managing restaurants, closed for good.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": "August 2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-067",
+    "url": "https://jawlah.co/en/61711",
+    "sha256": "c967aa180d3b71b692b339cb5b7f7dc284d6c66a8f707ea2bd332ea30feca3bf",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-04",
+    "excerpt": "Jalebi.io, the UAE-based foodtech startup, announced it is permanently shutting down after a journey that began in 2021",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One news site. The company gave no reason."
+   },
+   {
+    "source_id": "SRC-067",
+    "url": "https://jawlah.co/en/61711",
+    "sha256": "c967aa180d3b71b692b339cb5b7f7dc284d6c66a8f707ea2bd332ea30feca3bf",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-04",
+    "excerpt": "jalebi.io developed an intelligent operating system for managing restaurant and food chain operations",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "The same report says what it sold."
+   }
+  ]
+ },
+ {
+  "id": "C-121",
+  "scenarios": [],
+  "text": "Low cost and ease of use are driving demand for weight-loss pills in the UAE, a newspaper reports.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "UAE",
+  "period": "2026",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-048",
+    "url": "https://www.thenationalnews.com/news/uae/2026/08/05/uae-wegovy-weight-loss-pills-demand/",
+    "sha256": "62516753d4ee4a3ab1ae447c3e07bb06dc6e6ab0eb44303d67e90b0e30d8d4a5",
+    "fetched_on": "2026-12-25",
+    "published_on": "2026-08-05",
+    "excerpt": "Three months since UAE launch of oral GLP-1, low cost and ease of use are driving demand",
+    "geography": "UAE",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "One newspaper report. The original was not opened."
+   }
+  ]
+ },
+ {
+  "id": "C-122",
+  "scenarios": [],
+  "text": "Calo also works in the UAE, Bahrain, Qatar and Kuwait.",
+  "value": null,
+  "unit": "NONE",
+  "geography": "OTHER",
+  "period": "July 2025",
+  "method": null,
+  "kind": "OTHER",
+  "criticality": "MATERIAL",
+  "signal": null,
+  "vat": "UNSTATED",
+  "promotional": false,
+  "evidence": [
+   {
+    "source_id": "SRC-050",
+    "url": "https://www.wamda.com/2025/07/calo-raises-39-milliion-series-b-extension-boost-global-growth",
+    "sha256": "e035b423c96bb8c88dd71d3eaaed1c2c63f5ca4c8129ec96b569a9d81ae03d29",
+    "fetched_on": "2026-12-25",
+    "published_on": "2025-07-29",
+    "excerpt": "The company currently operates in the Kingdom of Saudi Arabia, the United Arab Emirates, Bahrain, Qatar, and Kuwait",
+    "geography": "OTHER",
+    "original": null,
+    "method": null,
+    "found_by": "first search",
+    "stance": "SUPPORTS",
+    "reason": "Based on the company's press release."
+   }
+  ]
+ }
+]

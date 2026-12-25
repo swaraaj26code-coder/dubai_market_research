@@ -1,0 +1,145 @@
+# Answers calls and messages for small service firms and books the job, for a monthly fee.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Answering and booking service for small service firms"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 840, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 300, unit = "AED", basis = "illustrative" }
+churn = { value = 0.05, unit = "share", basis = "illustrative" }
+cac = { value = 800, unit = "AED", basis = "illustrative" }
+volume = { value = 8, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 300, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 700, unit = "AED", basis = "illustrative" }
+technology = { value = 2500, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2500, unit = "AED", basis = "illustrative" }
+insurance = { value = 300, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.6, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 630, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 320, unit = "AED", basis = "illustrative" }
+churn = { value = 0.08, unit = "share", basis = "illustrative" }
+cac = { value = 1200, unit = "AED", basis = "illustrative" }
+volume = { value = 5, unit = "count", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 1260, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 330, unit = "AED", basis = "illustrative" }
+churn = { value = 0.035, unit = "share", basis = "illustrative" }
+cac = { value = 600, unit = "AED", basis = "illustrative" }
+volume = { value = 12, unit = "count", basis = "illustrative" }
+ramp_months = { value = 4, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 500, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 50
+differentiation = 30
+
+[[risks]]
+category = "technology"
+description = "AI software answers as well as people, at a much lower price"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Use that software and sell the set-up, the follow-up and the result"
+owner = "Founder"
+residual = "Prices keep falling"
+warning_sign = "Prospects name a product below AED 300 a month"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "market"
+description = "Small firms cancel quickly when money is short"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Show the booked jobs and their value every week"
+owner = "Founder"
+residual = "Many firms stay less than a year"
+warning_sign = "More than eight in a hundred firms leave in a month"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "customer_acquisition"
+description = "The cost of winning a firm is a guess"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Start with one trade in one district"
+owner = "Founder"
+residual = "Visits take the founder's time"
+warning_sign = "Cost per firm above AED 1,200"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "A wrong answer about a price or a treatment causes harm"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Use approved answers only, and pass the rest to the firm"
+owner = "Founder"
+residual = "Some mistakes will happen"
+warning_sign = "A firm complains twice in a month"
+critical = true
+
+[[risks]]
+category = "competition"
+description = "Marketing agencies add the same service to their packages"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Work for agencies as their answering desk"
+owner = "Founder"
+residual = "No lasting protection"
+warning_sign = "An agency offers it free"
+critical = false
+stress = "S-1"
+
+[[risks]]
+category = "cash_flow"
+description = "A team for evenings and weekends is needed before there are many clients"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Start with office hours and extend later"
+owner = "Founder"
+residual = "Losses in the first year"
+warning_sign = "Cash below six months of costs"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "regulatory"
+description = "Handling customers' messages brings data protection duties"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Keep messages in the firm's own account"
+owner = "Founder"
+residual = "The detailed rules were not found"
+warning_sign = "A client asks for a data agreement"
+critical = false
+stress = "S-7"

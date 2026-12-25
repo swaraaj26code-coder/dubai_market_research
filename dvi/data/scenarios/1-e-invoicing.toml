@@ -1,0 +1,169 @@
+# Small companies must start e-invoicing by 1 July 2027. This service sets them up and keeps their books.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "E-invoicing and monthly bookkeeping for small companies"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 1000, unit = "AED incl. VAT", basis = "evidence", claim = "C-15", note = "Meydan's basic plan. It does not say whether VAT is included, so it is treated as included, the cautious reading" }
+variable_cost = { value = 380, unit = "AED", basis = "illustrative" }
+churn = { value = 0.03, unit = "share", basis = "illustrative" }
+cac = { value = 900, unit = "AED", basis = "illustrative" }
+volume = { value = 6, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 250, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 9000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 700, unit = "AED", basis = "illustrative" }
+technology = { value = 1000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2000, unit = "AED", basis = "illustrative" }
+insurance = { value = 300, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.7, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 550, unit = "AED incl. VAT", basis = "evidence", claim = "C-16", note = "BesTax's starting price, treated as including VAT" }
+variable_cost = { value = 300, unit = "AED", basis = "illustrative" }
+churn = { value = 0.05, unit = "share", basis = "illustrative" }
+cac = { value = 1300, unit = "AED", basis = "illustrative" }
+volume = { value = 4, unit = "count", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 1300, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 400, unit = "AED", basis = "illustrative" }
+churn = { value = 0.02, unit = "share", basis = "illustrative" }
+cac = { value = 700, unit = "AED", basis = "illustrative" }
+volume = { value = 8, unit = "count", basis = "illustrative" }
+ramp_months = { value = 4, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 500, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 45
+differentiation = 25
+
+[[risks]]
+category = "competition"
+description = "Accounting software includes e-invoicing, so customers may not pay for help (C-19)"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Sell bookkeeping and clean-up work, with e-invoicing as the reason to start"
+owner = "Founder"
+residual = "Price pressure stays"
+warning_sign = "Prospects ask only for software"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "market"
+description = "Demand falls once the 1 July 2027 deadline has passed (C-01)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Monthly contracts instead of one-off set-up fees"
+owner = "Founder"
+residual = "Slower new sales after mid-2027"
+warning_sign = "New enquiries fall two months in a row"
+critical = false
+stress = "S-1"
+
+[[risks]]
+category = "regulatory"
+description = "Giving tax advice may need its own approval"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Confirm the licence activity before selling"
+owner = "Founder"
+residual = "Some work may need a registered tax agent"
+warning_sign = "The licensing authority asks for more approvals"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "customer_acquisition"
+description = "The cost of winning a customer is a guess and has not been tested"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Sell to ten companies by hand before paying for adverts"
+owner = "Founder"
+residual = "Referrals may dry up"
+warning_sign = "Cost per customer above plan for two months"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "Each bookkeeper can serve only so many customers"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Use one standard chart of accounts and one software package"
+owner = "Founder"
+residual = "Quality slips in busy months"
+warning_sign = "Month-end closes run late"
+critical = false
+stress = "S-5"
+
+[[risks]]
+category = "cash_flow"
+description = "Losses run for more than a year before the business pays for itself"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Release money in stages and set a stopping point"
+owner = "Founder"
+residual = "Money already spent is not recovered"
+warning_sign = "Cash below six months of costs"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "supplier"
+description = "The service depends on an accredited e-invoicing provider that it does not control"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Pick a provider that lets customers move their data"
+owner = "Founder"
+residual = "A provider can change its prices"
+warning_sign = "A price notice from the provider"
+critical = false
+stress = "S-5"
+
+[[risks]]
+category = "technology"
+description = "Customer accounts are sensitive, and a leak would end trust"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "Keep data in established accounting software, with two-step sign-in"
+owner = "Founder"
+residual = "Human error"
+warning_sign = "An unexpected sign-in"
+critical = false
+
+[[risks]]
+category = "execution"
+description = "The plan needs a founder who can both sell and keep accounts to a professional standard"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Hire a qualified accountant first if you are not one"
+owner = "Founder"
+residual = "Dependence on one person"
+warning_sign = "The founder does most of the bookkeeping after month six"
+critical = true
+stress = "S-1"

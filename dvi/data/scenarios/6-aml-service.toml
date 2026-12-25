@@ -1,0 +1,145 @@
+# Handles the money-laundering rules for small property brokers and gold dealers for a fixed monthly fee.
+# Inputs marked evidence point to a claim in claims.json. Every other number is an illustration, not a finding.
+name = "Money-laundering compliance for brokers and gold dealers"
+model = "subscription"
+start = "2027-04"
+
+[profile]
+geography = "DUBAI"
+customers = "B2B"
+
+[inputs.base]
+price = { value = 1050, unit = "AED incl. VAT", basis = "illustrative", note = "about a fifth of the lowest price for mid-sized firms, AED 60,000 a year (C-54), because the target offices are far smaller" }
+variable_cost = { value = 350, unit = "AED", basis = "illustrative" }
+churn = { value = 0.03, unit = "share", basis = "illustrative" }
+cac = { value = 1500, unit = "AED", basis = "illustrative" }
+volume = { value = 4, unit = "count", basis = "illustrative" }
+ramp_months = { value = 6, unit = "months", basis = "illustrative" }
+growth_per_year = { value = 0.05, unit = "share", basis = "illustrative" }
+reachable_volume = { value = 250, unit = "count", basis = "illustrative" }
+office_warehouse = { value = 1500, unit = "AED", basis = "illustrative" }
+staff = { value = 10000, unit = "AED", basis = "illustrative" }
+founder_pay = { value = 15000, unit = "AED", basis = "illustrative" }
+health_insurance = { value = 300, unit = "AED", basis = "illustrative" }
+gratuity = { value = 700, unit = "AED", basis = "illustrative" }
+technology = { value = 2000, unit = "AED", basis = "illustrative" }
+fixed_marketing = { value = 2000, unit = "AED", basis = "illustrative" }
+insurance = { value = 1200, unit = "AED", basis = "illustrative" }
+accounting_audit = { value = 800, unit = "AED", basis = "illustrative" }
+e_invoicing = { value = 195, unit = "AED", basis = "evidence", claim = "C-19", note = "2,340 a year divided by 12, because this business must send e-invoices itself" }
+licence_renewal = { value = 1042, unit = "AED", basis = "evidence", claim = "C-10", note = "12,500 a year divided by 12" }
+fixed_cost_growth_per_year = { value = 0.03, unit = "share", basis = "illustrative" }
+licence_setup = { value = 12500, unit = "AED", basis = "evidence", claim = "C-10" }
+visas_setup = { value = 10000, unit = "AED", basis = "illustrative" }
+other_setup = { value = 12000, unit = "AED", basis = "illustrative" }
+equipment = { value = 8000, unit = "AED", basis = "illustrative" }
+equipment_life_months = { value = 36, unit = "months", basis = "illustrative" }
+contingency_rate = { value = 0.15, unit = "share", basis = "illustrative" }
+receivable_months = { value = 0, unit = "months", basis = "illustrative" }
+vat_share_of_costs = { value = 0.3, unit = "share", basis = "illustrative" }
+weeks_to_licence = { value = 4, unit = "count", basis = "illustrative" }
+fixed_cost_per_doubling = { value = 0.6, unit = "share", basis = "illustrative" }
+
+[inputs.conservative]
+price = { value = 735, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 330, unit = "AED", basis = "illustrative" }
+churn = { value = 0.05, unit = "share", basis = "illustrative" }
+cac = { value = 2200, unit = "AED", basis = "illustrative" }
+volume = { value = 3, unit = "count", basis = "illustrative" }
+ramp_months = { value = 9, unit = "months", basis = "illustrative" }
+
+[inputs.optimistic]
+price = { value = 1575, unit = "AED incl. VAT", basis = "illustrative" }
+variable_cost = { value = 400, unit = "AED", basis = "illustrative" }
+churn = { value = 0.02, unit = "share", basis = "illustrative" }
+cac = { value = 1000, unit = "AED", basis = "illustrative" }
+volume = { value = 7, unit = "count", basis = "illustrative" }
+ramp_months = { value = 4, unit = "months", basis = "illustrative" }
+reachable_volume = { value = 500, unit = "count", basis = "illustrative" }
+
+[ratings]   # 0 to 100, Claude's judgement. Execution is left out because it depends on you.
+unmet_demand = 60
+differentiation = 45
+
+[[risks]]
+category = "regulatory"
+description = "The ministry may not accept an outside person as compliance officer (C-53)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Ask the ministry in writing before selling anything"
+owner = "Founder"
+residual = "The client stays responsible in law"
+warning_sign = "The answer names only employees"
+critical = true
+stress = "S-7"
+
+[[risks]]
+category = "market"
+description = "Small offices may buy a template once and refuse a monthly fee"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Include training and a yearly file check that a template cannot give"
+owner = "Founder"
+residual = "Some clients leave after the first year"
+warning_sign = "More than a third of offices ask only for documents"
+critical = true
+stress = "S-4"
+
+[[risks]]
+category = "competition"
+description = "Advisers for larger firms can add a plan for small offices (C-54)"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Keep one low price and one routine, for brokers only"
+owner = "Founder"
+residual = "Prices fall over time"
+warning_sign = "A rival advertises a plan below AED 1,000 a month"
+critical = true
+stress = "S-6"
+
+[[risks]]
+category = "customer_acquisition"
+description = "The cost of winning an office is a guess"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Visit fifty offices in two towers before paying for adverts"
+owner = "Founder"
+residual = "Visits take the founder's time"
+warning_sign = "Cost per office above AED 2,000"
+critical = true
+stress = "S-2"
+
+[[risks]]
+category = "operational"
+description = "A mistake in a file can lead to a fine for the client"
+likelihood = "LOW"
+likelihood_basis = "judgement"
+mitigation = "A second person checks every file, and liability insurance is in place"
+owner = "Founder"
+residual = "The name suffers even when the loss is insured"
+warning_sign = "An inspector rejects a file"
+critical = true
+
+[[risks]]
+category = "cash_flow"
+description = "Losses run for a long time, because offices are won one by one"
+likelihood = "HIGH"
+likelihood_basis = "judgement"
+mitigation = "Release money in stages and set a stopping point"
+owner = "Founder"
+residual = "Money already spent is not recovered"
+warning_sign = "Fewer than three new offices a month after month six"
+critical = true
+stress = "S-3"
+
+[[risks]]
+category = "execution"
+description = "The service needs an experienced specialist from the first day"
+likelihood = "MEDIUM"
+likelihood_basis = "judgement"
+mitigation = "Agree terms with that person before the first client"
+owner = "Founder"
+residual = "Dependence on one specialist"
+warning_sign = "The specialist gives notice"
+critical = true
+stress = "S-1"
