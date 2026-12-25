@@ -38,7 +38,7 @@ The recommendation comes from [fixed rules](docs/07-calculation-spec.md#returns-
 1. Sign in at [vercel.com/new](https://vercel.com/new) with the GitHub account that owns this repository.
 2. Choose the repository and press Deploy. Keep the default settings. There are no environment variables to set.
 
-After that, every push to `main` updates the site. The app has no sign-in, so anyone with the address can read it. This deployment has not been tried yet.
+After that, every push to `main` updates the site. The app has no sign-in, so anyone with the address can read it. The live site is https://dubai-venture-intelligence.vercel.app, tested on 25 December 2026.
 
 ## Add or update research
 
