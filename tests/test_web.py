@@ -22,7 +22,7 @@ def yes(ids=ALL):
 def test_page_and_overview():
     page = client.get("/")
     assert page.status_code == 200 and "/static/app.js" in page.text
-    for name in ("app.js", "ui.js", "charts.js", "app.css", "inter.woff2"):
+    for name in ("app.js", "ui.js", "charts.js", "app.css", "inter.woff2", "serif.woff2"):
         r = client.get(f"/static/{name}")
         assert r.status_code == 200 and "innerHTML" not in r.text  # outside text is never inserted as HTML
     data = client.post("/api/overview", json={}).json()

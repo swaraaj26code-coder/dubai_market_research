@@ -25,7 +25,7 @@ Three things to know before you use any figure:
 | Rank | Idea | Score | Evidence | Risk | Rank with other weights | Forecast says |
 |---|---|---|---|---|---|---|
 | 1 | E-invoicing and monthly bookkeeping for small companies | 62 | 71 | 42 | 1 to 2 | Small test only |
-| 2 | Home inspections at handover and when tenants move | 62 | 62 | 42 | 1 to 4 | Small test only |
+| 2 | Home inspections at handover and when tenants move | 62 | 63 | 42 | 1 to 4 | Small test only |
 | 3 | Chasing late invoices for small companies | 60 | 66 | 50 | 2 to 4 | Small test only |
 | 4 | Money-laundering compliance for brokers and gold dealers | 60 | 59 | 42 | 2 to 5 | Small test only |
 | 5 | Property management for owners who live abroad | 57 | 55 | 58 | 5 to 8 | Hold: needs more money |
@@ -34,14 +34,14 @@ Three things to know before you use any figure:
 | 8 | Mould and duct cleaning with proof | 56 | 58 | 50 | 5 to 8 | Small test only |
 | 9 | Answering and booking service for small service firms | 52 | 35 | 42 | 9 | Small test only |
 | 10 | Part-time finance manager for growing firms | 50 | 28 | 25 | 10 to 14 | Small test only |
-| 11 | Emissions records for small suppliers | 50 | 12 | 42 | 10 to 17 | Not worked out |
+| 11 | Emissions records for small suppliers | 50 | 13 | 42 | 10 to 17 | Not worked out |
 | 13 | Online courses on money-laundering rules | 49 | 41 | 25 | 10 to 23 | Reject as planned |
 | 14 | Arabic and English papers for property offices | 49 | 30 | 33 | 10 to 20 | Not worked out |
 | 15 | One-day automation visits for small firms | 49 | 28 | 42 | 11 to 19 | Not worked out |
 | 16 | Weight-loss support next to prescribed medicine | 49 | 25 | 67 | 11 to 17 | Not worked out |
-| 17 | Finding and keeping Emirati staff | 49 | 12 | 58 | 11 to 23 | Not worked out |
+| 17 | Finding and keeping Emirati staff | 49 | 13 | 58 | 11 to 23 | Not worked out |
 | 18 | Customer finding paid per finished job | 48 | 28 | 58 | 12 to 22 | Not worked out |
-| 19 | Delivery profit checks for restaurants | 48 | 22 | 50 | 12 to 37 | Hold: needs more money |
+| 19 | Delivery profit checks for restaurants | 48 | 23 | 50 | 12 to 37 | Hold: needs more money |
 | 20 | Monitoring devices for delivery bike fleets | 48 | 18 | 58 | 15 to 26 | Not worked out |
 | 21 | One-stop help for tenants who change homes | 48 | 15 | 50 | 16 to 33 | Not worked out |
 

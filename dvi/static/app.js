@@ -109,6 +109,7 @@ const pages = {
   overview() {
     const list = ranked(), top = list[0], c = caseOf(top), m = top.metrics, [head, why] = conclusion(list), pilot = c.recommendation === "PILOT", keep = ["PROCEED", "PILOT"].includes(c.recommendation);
     const total = list.reduce((n, i) => n + i.inputs, 0), backed = list.reduce((n, i) => n + i.evidence_inputs, 0), open = data.claims.filter(waiting).length;
+    const proved = kind => data.claims.filter(q => (claimKind(q, sources) === "out" ? "out" : q.status === "VERIFIED" ? "fact" : "open") === kind).length;
     return [
       el("section", { className: "lead" }, el("div", {}, el("p", {}, `With ${exact(c.capital)}${c.supplied ? "" : ", an example amount"}`), el("h1", {}, head), el("p", {}, why),
         el("div", { className: "row" }, el("a", { className: "button", href: `#idea/${top.id}/memo` }, "Read the decision memo"), el("a", { className: "button quiet", href: "#compare" }, "Compare the ideas"))),
@@ -118,10 +119,10 @@ const pages = {
         answer("How much is required", "", fig(m.need), el("p", { className: "muted" }, "of it ", fig(m.setup), " before opening. ", pilot && ["A first test is limited to ", fig(m.pilot), "."]), metricMark(m.need, claims, sources)),
         answer("What it could earn", "", fig(m.cash_5), el("p", { className: "muted" }, "after five years in the base case. IRR ", fig(m.irr), " a year."), metricMark(m.cash_5, claims, sources)),
         answer("What it could lose", "bad", aed(c.at_risk), el("p", { className: "muted" }, "at worst if fully funded. ", fig(m.loss_share), " of simulated futures lose money."), metricMark(m.loss_share, claims, sources))),
+      el("section", {}, el("h2", {}, "How far to trust this"), el("div", { className: "card mist grid two" }, el("div", {}, share(`${data.claims.length} claims`, [[proved("fact"), "fact", "verified"], [proved("open"), "open", "partly verified"], [proved("out"), "out", "rejected or out of date"]]), share(`${total} forecast inputs`, [[backed, "fact", "with a source"], [total - backed, "assumption", "assumed"]])), el("ul", {}, el("li", {}, "Most forecast inputs are assumptions, not findings. A rejection is a question to answer, not a final no."), el("li", {}, `${open} claims that could change a decision wait for a person to confirm them. `, el("a", { href: "#evidence" }, "Check them")), el("li", {}, "The simulated losses show how fragile a plan is. They are not real odds."), el("li", {}, "The percentages come from Claude's ratings, weighted as you asked. They are not a chance of success."), el("li", {}, "Claude found the sources and judged what they mean. Code checked the quotes, numbers and dates. Nobody else has reviewed them.")))),
       funnel(list),
-      el("section", {}, el("h2", {}, `${list.length} ideas worked out in full`), el("p", { className: "soft" }, "The seven gates come first, then the percentage from Discover. Select a figure to see its formula and sources."), el("div", { className: "card", style: "margin-top:12px" }, ranking(list))),
+      el("section", {}, el("h2", {}, `${list.length} ideas worked out in full`), el("p", { className: "soft" }, "The seven gates come first, then the score. Evidence shows how much of the score rests on usable sources. Select a figure to see its formula and sources."), el("div", { className: "card", style: "margin-top:12px" }, ranking(list))),
       el("section", {}, el("h2", {}, "Return for the risk taken"), el("div", { className: "grid wide" }, el("div", { className: "card" }, chartOf(list)), el("div", { className: "card" }, el("h3", {}, "Why the next five are behind"), el("ul", { style: "margin-top:8px" }, list.slice(1, 6).map(i => el("li", {}, el("a", { href: `#idea/${i.id}/memo` }, i.name), ": ", rich(caseOf(i).recommendation === "PILOT" ? i.place.against : caseOf(i).reasons[0]))))))),
-      el("section", {}, el("h2", {}, "How far to trust this"), el("div", { className: "card mist" }, el("ul", {}, el("li", {}, `${total - backed} of ${total} business inputs are assumptions, not findings. A rejection is a question to answer, not a final no.`), el("li", {}, `${open} claims that could change a decision wait for a person to confirm them. `, el("a", { href: "#evidence" }, "Check them")), el("li", {}, "The simulated losses show how fragile a plan is. They are not real odds."), el("li", {}, "The percentages come from Claude's ratings, weighted as you asked. They are not a chance of success."), el("li", {}, "Claude found the sources and judged what they mean. Code checked the quotes, numbers and dates. Nobody else has reviewed them.")))),
     ];
   },
   ideas() {
@@ -208,10 +209,12 @@ function funnel(list) {
 const chartOf = list => matrix(list.map(i => ({ id: i.id, name: i.name, short: brief(i.name), x: i.metrics.loss_share.value, y: i.metrics.roi.value, word: wordFor(caseOf(i).recommendation), color: COLOURS[caseOf(i).recommendation] })), id => location.hash = `idea/${id}/memo`);
 const publisher = c => sources[c.evidence[0].source_id]?.organisation;
 const answer = (title, style, value, ...more) => el("div", { className: "card" }, el("h3", {}, title), el("p", { className: `kpi ${style}` }, value), more);
+// How much of a whole is backed. The words carry the meaning, the bar only repeats them.
+const share = (title, parts) => el("div", { className: "share" }, el("h3", {}, title), el("div", { className: "bar", "aria-hidden": "true" }, parts.filter(([n]) => n).map(([n, kind]) => el("span", { className: kind, style: `flex:${n} 1 0` }))), el("p", { className: "legend" }, parts.map(([n, kind, text]) => mark(kind, `${n} ${text}`))));
 function ranking(list) {
   const keys = ["need", "cash_5", "irr", "payback", "loss_share"];
-  return table(["Idea", "Recommendation", ["Score", "n"], ["Money needed", "n"], ["Five-year cash", "n"], ["IRR", "n"], ["Money back", "n"], ["Simulated losses", "n"]],
-    list.map(i => [el("a", { href: `#idea/${i.id}/memo` }, i.name), badge(caseOf(i).recommendation), scoreOf(i.place, `${i.place.percent}%`), ...keys.map(k => fig(i.metrics[k]))]), { sort: list.map(i => [i.name, ORDER.indexOf(caseOf(i).recommendation), i.place.percent, ...keys.map(k => i.metrics[k].value)]) });
+  return table(["Idea", "Recommendation", ["Evidence", "n"], ["Score", "n"], ["Money needed", "n"], ["Five-year cash", "n"], ["IRR", "n"], ["Money back", "n"], ["Simulated losses", "n"]],
+    list.map(i => [el("a", { href: `#idea/${i.id}/memo` }, i.name), badge(caseOf(i).recommendation), `${whole(i.place.confidence)}%`, scoreOf(i.place, `${i.place.percent}%`), ...keys.map(k => fig(i.metrics[k]))]), { sort: list.map(i => [i.name, ORDER.indexOf(caseOf(i).recommendation), i.place.confidence, i.place.percent, ...keys.map(k => i.metrics[k].value)]) });
 }
 const lasts = m => m === null ? "all five years" : m === 0 ? "does not cover opening" : `runs out in month ${m}`;
 const runway = c => `With ${exact(c.capital)}, cash ${["base", "conservative"].map(s => `${c.runway[s] === null ? "lasts " : ""}${lasts(c.runway[s])} in the ${NAMES[s].toLowerCase()} case`).join(" and ")}.`;
@@ -240,6 +243,7 @@ function allocation(list) {
 function ideaPage(id, part) {
   const d = detail, c = caseOf(d), n = Object.keys(changes[id] || {}).length;
   return [el("div", { className: "idea-head" }, el("h1", {}, d.name), badge(c.recommendation)), el("p", { className: "soft" }, `With ${exact(c.capital)}${c.supplied ? "" : ", an example amount"}. `, rich(c.reasons[0])),
+    el("p", { className: "legend", style: "margin:8px 0 0" }, mark("fact", `${d.evidence_inputs} of ${d.inputs} forecast inputs have a source`), mark("assumption", `${d.inputs - d.evidence_inputs} assumed`), mark("calc", `Evidence behind the score: ${whole(data.ideas.find(i => i.id === id).place.confidence)}%`)),
     el("div", { className: "row tight no-print", style: "margin-top:12px" }, button("Save memo as PDF", () => { if (part !== "memo") location.hash = `idea/${id}/memo`; setTimeout(print, 300); }, true), button("Download Excel model", () => busy(async () => save(await call("/api/model.xlsx", { ...mine(), scenario: id, changes: changes[id] || {} }, true), `${id}.xlsx`)), true)),
     n > 0 && el("p", { className: "notice", style: "margin-top:16px" }, `You changed ${n} ${n === 1 ? "number" : "numbers"}. Everything on this idea's pages uses your version. `, el("button", { type: "button", className: "link", onclick: () => change(id, null) }, "Reset to base case")),
     tabs("Parts of the analysis", PARTS, part, `idea/${id}/`), parts[part](d, c, id)];

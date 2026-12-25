@@ -4,15 +4,21 @@ For designers and developers who change the look of the app. The tokens live in 
 
 ## Colour
 
+The direction is institutional soft minimalism with editorial financial type, Scandinavian clarity, a quiet pastel palette, and evidence before results:
+
+- **Evidence first.** The overview shows how much is verified and how much is assumed right after the answer. Each dossier says it under the title, and the ranking has an evidence column.
+- **Editorial.** Headlines and key figures are in a serif. Memo headings stand in a left column on a wide screen, like a printed report.
+- **Few boxes.** The opening of the overview has no panel. The four answers are one ruled strip.
+
 Soft pastel backgrounds with dark, readable text.
 
 | Token | Hex | Use |
 |---|---|---|
 | `--accent` | #647C9B Soft Slate Blue | Active tab, focus ring, sliders |
 | `--brand` / `--brand-dark` | #536A88 / #465B77 | Buttons and links / hover and selected text |
-| `--tint` | #E8EFF7 Powder Blue | Selected page, decision panel, "Pilot only" |
+| `--tint` | #E8EFF7 Powder Blue | Selected page, capital panel, "Pilot only" |
 | `--mist` | #EEEAF7 Mist Lavender | Two secondary panels: the sliders and "How far to trust this" |
-| `--good-bg` / `--mint` | #E5F0E8 Sage Green / #DCEFEA Muted Mint | Passed and verified / the "What it could earn" card |
+| `--good-bg` / `--mint` | #E5F0E8 Sage Green / #DCEFEA Muted Mint | Passed and verified / the "What it could earn" answer |
 | `--wait-bg` | #F8F0D9 Soft Butter | Warnings, waiting for a check |
 | `--bad-bg` | #F5E6E6 Dusty Rose | Losses, failed checks, high risk |
 | `--page` / `--card` | #F8F9FB / #FFFFFF | Background / cards, sidebar, tables |
@@ -52,19 +58,19 @@ Pastels are too pale for thin lines and bars, so charts use muted, deeper versio
 
 ## Type, spacing and shape
 
-Inter, stored in the app so no outside font service is called. [Open Font License](../dvi/static/inter-license.txt).
+Source Serif 4 for page titles, section headings and large figures. Inter for everything else, tables and charts included. The serif has no rupee sign, so that one character may come from another font. Both are stored in the app, so no outside font service is called, and both use the Open Font License ([Inter](../dvi/static/inter-license.txt), [Source Serif](../dvi/static/serif-license.txt)).
 
 | Element | Desktop | Phone | Weight |
 |---|---|---|---|
-| Page title | 28px, 32px on the overview | 24px | 600 |
-| Section heading | 20px | 18px | 600 |
+| Page title, serif | 34px, 42px on the overview | 27px | 500 |
+| Section heading, serif | 24px, 20px in a memo | 21px, 20px in a memo | 500 |
 | Card heading | 15px | 15px | 600 |
-| Main figure | 28 to 30px | 23 to 26px | 600 |
-| Body | 14px | 14px | 400 |
+| Main figure, serif | 28 to 36px | 23 to 30px | 500 |
+| Body | 14px, 15px in a memo | 14px | 400 |
 | Table | 13px | 13px, as cards | 400 |
 | Notes | 12 to 13px | 12px | 400 |
 
-Spacing tokens are `--s1` to `--s12`: 4, 8, 12, 16, 20, 24, 32, 40 and 48px. Corners are 6px for buttons, 8px for inputs, 10px for cards and 12px for large panels. Only the drawer and chart tips have a shadow.
+Spacing tokens are `--s1` to `--s12`: 4, 8, 12, 16, 20, 24, 32, 40 and 48px. Corners are 6px for buttons and cards and 8px for inputs. The answers strip has square corners. Only the drawer and chart tips have a shadow.
 
 ## Layout
 
@@ -90,6 +96,7 @@ In [ui.js](../dvi/static/ui.js) and [charts.js](../dvi/static/charts.js). Each t
 | `table(columns, rows, options)` | `sort` makes headings into sort buttons, `sums` marks total rows, `scroll` keeps a wide table wide |
 | `metric(m)`, `fig(m)` in [app.js](../dvi/static/app.js) | A figure that opens its formula, inputs and sources in the drawer |
 | `aed(n)`, `exact(n)`, `inWords(text)` | Amounts in the chosen currency: short, in full, and inside a sentence |
+| `share(title, parts)` in [app.js](../dvi/static/app.js) | A thin bar with words under it: how much of a whole is backed by evidence |
 | `funnel(ideas)` in [app.js](../dvi/static/app.js) | The path from 112 ideas to a decision, each step a link |
 | `cashCurve`, `matrix`, `tornado`, `spread` | Charts. Each states its area, period, unit, source, method and date. In `matrix`, a name that does not fit is left out and the caption says so |
 
