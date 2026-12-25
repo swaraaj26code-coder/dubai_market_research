@@ -20,7 +20,7 @@ Then open http://127.0.0.1:8000.
 
 | Page | What it is for |
 |---|---|
-| Overview | The answer, risk against return, and how far to trust it. Enter your own capital here |
+| Overview | The whole range, the four strongest ideas, risk against return, and how far to trust it. Enter your own capital here |
 | Dossiers | The 16 ideas worked out in full: decision memo, market, financials with sliders, and risks. Save the memo as PDF or the model as Excel |
 | Compare | Two to six ideas side by side, and what happens if you split your money |
 | Discover | All 112 ideas with their score. Search, and filter by sector, class or country of the model |

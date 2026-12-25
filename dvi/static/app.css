@@ -2,7 +2,7 @@
 @font-face { font-family:Inter; src:url(inter.woff2) format("woff2"); font-weight:400 700; font-display:swap; }
 @font-face { font-family:"Source Serif"; src:url(serif.woff2) format("woff2"); font-weight:200 900; font-display:swap; }
 :root { color-scheme:light; --serif:"Source Serif",Georgia,serif;
-  --brand:#536a88; --brand-dark:#465b77; --accent:#647c9b; --tint:#e8eff7; --mist:#eeeaf7; --mint:#dcefea;
+  --brand:#536a88; --brand-dark:#465b77; --accent:#647c9b; --tint:#e8eff7; --mist:#eeeaf7;
   --page:#f8f9fb; --card:#fff; --raised:#eef0f4; --ink:#344054; --soft:#5b677a; --line:#e8eaf0; --neutral:#8792a3;
   --success:#2f9488; --warning:#b8822f; --danger:#c9686c;
   --good:#3f6b52; --wait:#7a5f1e; --bad:#9a4b4f; --good-bg:#e5f0e8; --wait-bg:#f8f0d9; --bad-bg:#f5e6e6;
@@ -83,10 +83,10 @@ input[type=range] { width:100%; accent-color:var(--accent); height:28px; margin:
 /* Overview */
 .lead { padding:var(--s2) 0 var(--s6); display:grid; gap:var(--s6); } .lead > div:first-child > p { color:var(--soft); } .lead h1 { margin:var(--s2) 0; } .lead .row { margin-top:var(--s4); } .lead form.row { margin-top:0; } .lead .card { background:var(--tint); border-color:#dbe5f0; }
 @media (min-width:1100px) { .lead { padding:var(--s6) 0 var(--s10); grid-template-columns:1fr 340px; gap:var(--s12); align-items:end; } .lead h1 { font-size:42px; line-height:1.14; margin:var(--s3) 0 var(--s4); } .lead > div:first-child > p { font-size:15px; } }
-.answers { display:grid; gap:1px; background:var(--line); border:solid var(--line); border-width:0 1px 1px; border-top:2px solid var(--brand); } .answers .card { margin:0; border:0; border-radius:0; display:flex; flex-direction:column; align-items:flex-start; } .answers h3 { font-size:13px; font-weight:500; color:var(--soft); }
-.answers .kpi { font-size:30px; line-height:1.25; font-weight:500; letter-spacing:-.01em; margin:var(--s1) 0; } .answers .kpi .figure { text-decoration:none; } .answers .kpi.text { font-size:19px; line-height:1.3; letter-spacing:0; margin-bottom:var(--s3); } .answers .mark { margin-top:auto; padding-top:var(--s3); }
-.answers .card:has(.kpi .good) { background:var(--mint); } .answers .card:has(.kpi.bad, .kpi .bad) { background:var(--bad-bg); } .mist { background:var(--mist); border-color:#e0daee; }
-@media (min-width:600px) { .answers { grid-template-columns:1fr 1fr; } } @media (min-width:1200px) { .answers { grid-template-columns:repeat(4,1fr); } .answers .kpi { font-size:36px; } }
+.answers { display:grid; gap:1px; background:var(--line); border:solid var(--line); border-width:0 1px 1px; border-top:2px solid var(--brand); } .answers .card { margin:0; border:0; border-radius:0; display:flex; flex-direction:column; align-items:flex-start; } .answers .kpi { font-size:20px; line-height:1.3; font-weight:500; margin:var(--s1) 0 var(--s3); } .answers .kpi a { color:inherit; text-decoration:none; } .answers .kpi a:hover { text-decoration:underline; }
+.answers dl { width:100%; margin:var(--s4) 0 0; } .answers dl div { display:flex; justify-content:space-between; gap:var(--s3); padding:var(--s2) 0; border-top:1px solid var(--line); } .answers dt { color:var(--soft); font-size:13px; } .answers dd { font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; } .answers .mark { margin-top:auto; padding-top:var(--s3); }
+.mist { background:var(--mist); border-color:#e0daee; }
+@media (min-width:600px) { .answers { grid-template-columns:1fr 1fr; } .answers .kpi { min-height:78px; } } @media (min-width:1200px) { .answers { grid-template-columns:repeat(4,1fr); } }
 .share + .share { margin-top:var(--s5); } .share .legend { margin:var(--s2) 0 0; } .bar { display:flex; gap:2px; height:8px; margin-top:var(--s2); } .bar span { min-width:3px; background:var(--success); } .bar .open { background:var(--warning); } .bar .out { background:var(--danger); } .bar .assumption { background:none; border:1px solid var(--neutral); }
 .funnel { display:grid; background:var(--card); border:1px solid var(--line); border-radius:6px; overflow:hidden; } .funnel a { display:flex; align-items:baseline; gap:var(--s3); padding:var(--s3) var(--s5); color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line); } .funnel a:last-child { border:0; } .funnel a:hover { background:var(--tint); color:var(--ink); } .funnel strong { font-size:22px; line-height:1.4; font-weight:500; color:var(--ink); min-width:44px; font-variant-numeric:tabular-nums; } .funnel a:focus-visible { outline-offset:-3px; }
 @media (min-width:900px) { .funnel { grid-template-columns:repeat(5,1fr); } .funnel a { flex-direction:column; gap:0; border-bottom:0; border-right:1px solid var(--line); } .funnel strong { font-size:30px; } }

@@ -6,9 +6,9 @@ For designers and developers who change the look of the app. The tokens live in 
 
 The direction is institutional soft minimalism with editorial financial type, Scandinavian clarity, a quiet pastel palette, and evidence before results:
 
-- **Evidence first.** The overview shows how much is verified and how much is assumed right after the answer. Each dossier says it under the title, and the ranking has an evidence column.
+- **Evidence first.** The overview opens with the whole range of ideas, never with one of them. How much is verified and how much is assumed comes right after the four strongest. Each dossier says it under the title, and the ranking has an evidence column.
 - **Editorial.** Headlines and key figures are in a serif. Memo headings stand in a left column on a wide screen, like a printed report.
-- **Few boxes.** The opening of the overview has no panel. The four answers are one ruled strip.
+- **Few boxes.** The opening of the overview has no panel. The four strongest ideas are one ruled strip.
 
 Soft pastel backgrounds with dark, readable text.
 
@@ -18,7 +18,7 @@ Soft pastel backgrounds with dark, readable text.
 | `--brand` / `--brand-dark` | #536A88 / #465B77 | Buttons and links / hover and selected text |
 | `--tint` | #E8EFF7 Powder Blue | Selected page, capital panel, "Pilot only" |
 | `--mist` | #EEEAF7 Mist Lavender | Two secondary panels: the sliders and "How far to trust this" |
-| `--good-bg` / `--mint` | #E5F0E8 Sage Green / #DCEFEA Muted Mint | Passed and verified / the "What it could earn" answer |
+| `--good-bg` | #E5F0E8 Sage Green | Passed and verified |
 | `--wait-bg` | #F8F0D9 Soft Butter | Warnings, waiting for a check |
 | `--bad-bg` | #F5E6E6 Dusty Rose | Losses, failed checks, high risk |
 | `--page` / `--card` | #F8F9FB / #FFFFFF | Background / cards, sidebar, tables |
@@ -36,7 +36,7 @@ Words on a pastel pill use `--good` #3F6B52 (5.23), `--wait` #7A5F1E (5.30) and 
 
 Rules:
 
-- Rose is a loss or a failed check. Sage and mint are a result that earns money, or a passed check. They never mean "attractive".
+- Rose is a loss or a failed check. Sage is a result that earns money, or a passed check. It never means "attractive".
 - "Pilot only" is blue, because it is neither a pass nor a fail.
 - A colour never stands alone. Every pill has a word and every chart has a legend and a table.
 - Most cards stay white. Tint one only when the colour says something.
@@ -65,12 +65,12 @@ Source Serif 4 for page titles, section headings and large figures. Inter for ev
 | Page title, serif | 34px, 42px on the overview | 27px | 500 |
 | Section heading, serif | 24px, 20px in a memo | 21px, 20px in a memo | 500 |
 | Card heading | 15px | 15px | 600 |
-| Main figure, serif | 28 to 36px | 23 to 30px | 500 |
+| Main figure, serif | 28 to 32px | 23px | 500 |
 | Body | 14px, 15px in a memo | 14px | 400 |
 | Table | 13px | 13px, as cards | 400 |
 | Notes | 12 to 13px | 12px | 400 |
 
-Spacing tokens are `--s1` to `--s12`: 4, 8, 12, 16, 20, 24, 32, 40 and 48px. Corners are 6px for buttons and cards and 8px for inputs. The answers strip has square corners. Only the drawer and chart tips have a shadow.
+Spacing tokens are `--s1` to `--s12`: 4, 8, 12, 16, 20, 24, 32, 40 and 48px. Corners are 6px for buttons and cards and 8px for inputs. The strip of ideas has square corners. Only the drawer and chart tips have a shadow.
 
 ## Layout
 
